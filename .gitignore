@@ -1,0 +1,19 @@
+# Bağımlılıklar ve build çıktıları
+node_modules
+.nuxt
+.output
+dist
+.data
+.nitro
+.cache
+
+# Ortam değişkenleri ve gizli anahtarlar (ASLA repoya eklenmez)
+.env
+.env.*
+!.env.example
+
+# Sistem ve editör dosyaları
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
