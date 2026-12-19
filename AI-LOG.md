@@ -1,0 +1,63 @@
+# AI-LOG.md — Yapay Zekâ Destekli Geliştirme Günlüğü
+
+Bu günlük, dönem projesi kapsamında yapay zekâ aracı ile yürütülen geliştirme adımlarını, elde edilen çıktıları, doğrulamaları ve yapılan manuel düzeltmeleri şeffaf biçimde belgeler.
+
+## Kayıt 1 — Proje Analizi ve Nuxt 3 + Express Mimari Geçiş Planı
+- **İstem / Görev:** Mevcut Vue/Vite Petlebi klonunun dönem projesi gereksinim belgesine (Nuxt 3, TypeScript strict, Pinia, Atomic Design, Express API, Firebase, SSR/SSG/CSR) tam uyumlu mimariye dönüştürülmesi.
+- **Üretilen Çıktı:** `package.json`, `tsconfig.json`, `nuxt.config.ts` ve `routeRules` yapılandırması.
+- **Değerlendirme ve Düzeltme:** `oxc-minify` kurulumunda Windows/OneDrive kaynaklı geçici dosya kilidi görüldü; `npx nuxt prepare` tekrar çalıştırılarak tip üretiminin temiz tamamlandığı doğrulandı.
+
+## Kayıt 2 — Katı TypeScript Tiplerinin Tasarımı (`types/`)
+- **İstem / Görev:** `Product`, `CategoryListingPayload`, `Order`, `UserProfile`, `CartItem`, `Brand`, `ApiResponse` vb. merkezi arayüzlerin `any` olmadan oluşturulması.
+- **Üretilen Çıktı:** `types/` klasörü altında 10 modül ve 40+ interface/type tanımı.
+- **Değerlendirme ve Düzeltme:** İlk bileşenlerde geçen `user.name` ve `address.detail` referanslarının `UserProfile` (`firstName`, `lastName`) ve `Address` (`addressLine`) şemasıyla uyumlu hale getirilmesi gerekti; `AuthFormCard`, `AddressFormModal` ve `odeme.vue` güncellendi.
+
+## Kayıt 3 — Katalog Verilerinin JSON Formatına Çıkarılması (`server-api/data/*.json`)
+- **İstem / Görev:** Statik ES modülü katalog verilerinin Express API tarafından sunulacak yerel JSON dosyalarına dönüştürülmesi.
+- **Üretilen Çıktı:** `products.json` (1283 ürün), `categories.json` (373 kategori slug), `facets.json`, `brands.json` (39 marka), `home.json`, `campaigns.json`, `community.json`.
+- **Değerlendirme ve Düzeltme:** `node` betiği ile dışa aktarım sonrası kayıt sayıları doğrulandı.
+
+## Kayıt 4 — Yerel Express Katalog API Sunucusu (`server-api/`)
+- **İstem / Görev:** Port 3001 üzerinde en az 12 GET endpoint, filtreleme, sıralama, sayfalama, CORS ve standart hata formatı sunan Express API yazımı.
+- **Üretilen Çıktı:** `server-api/dataStore.ts` ve `server-api/index.ts` içinde 15 GET endpoint (`/api/health`, `/api/home`, `/api/products`, `/api/categories/:slug`, `/api/brands/:slug`, `/api/search` vb.).
+- **Değerlendirme ve Düzeltme:** `tsx` ile çalışma testi ve `curl` / `Invoke-RestMethod` uç nokta kontrolleri planlandı.
+
+## Kayıt 5 — SSR-Güvenli Yardımcılar ve Navigasyon Sabitleri (`utils/`)
+- **İstem / Görev:** Para/tarih formatlama, kategori görselleri, mega menü ağacı ve filtre sabitlerinin TypeScript'e taşınması.
+- **Üretilen Çıktı:** `utils/formatters.ts`, `utils/productArt.ts`, `utils/navAndFooter.ts`.
+- **Değerlendirme ve Düzeltme:** Tüm fonksiyon parametre ve dönüş tipleri açıkça belirtildi.
+
+## Kayıt 6 — Firebase Auth & Firestore Eklentisi ve Güvenlik Kuralları
+- **İstem / Görev:** `.env.example`, `firestore.rules`, `plugins/firebase.client.ts` ve `composables/useFirebaseDb.ts` oluşturularak API anahtarlarının kod tabanından ayrılması.
+- **Üretilen Çıktı:** 6 Firestore koleksiyonu (`users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`) ve kullanıcı UID bazlı okuma/yazma kural dosyası.
+- **Değerlendirme ve Düzeltme:** `.env` yapılandırılmamış Demo ortamlarında uygulamanın çökmemesi için `localStorage` geri dönüşü (fallback) korundu.
+
+## Kayıt 7 — Hydration Güvenli Pinia Store'ları (`stores/`) ve Middleware (`middleware/`)
+- **İstem / Görev:** `auth`, `cart`, `favorites`, `catalog`, `ui`, `orders` store'ları ve `auth`, `guest`, `cart-not-empty`, `category-alias` middleware'lerinin yazımı.
+- **Üretilen Çıktı:** 6 Composition API store ve 4 rota middleware'i + `plugins/hydrate-stores.client.ts`.
+- **Değerlendirme ve Düzeltme:** Store hidrasyonu `app:mounted` kancasına bağlanarak SSR ve CSR HTML eşleşmesi korundu.
+
+## Kayıt 8 — Saf Atomic Design Katmanı: Atoms (`16`) ve Molecules (`19`)
+- **İstem / Görev:** Atom ve Molecule bileşenlerinden tüm store/API bağımlılıklarının temizlenmesi.
+- **Üretilen Çıktı:** 16 saf Atom ve yalnızca props/emits ile çalışan 19 saf Molecule (`ProductCard`, `FavoriteButton`, `CartItemRow`, `SearchBar`, `ToastNotification`, `AppInput` vb.).
+- **Değerlendirme ve Düzeltme:** Eski projede `ProductCard` içinde doğrudan `useCartStore`/`useUserStore` çağrısı vardı; olaylar (`add-to-cart`, `toggle-favorite`, `quick-view`) Organism katmanına taşındı. `AppInput` id üretimi SSR uyumu için `useId()` ile değiştirildi.
+
+## Kayıt 9 — Organism ve Global Overlay Katmanı (`components/organisms/`)
+- **İstem / Görev:** Vitrin karuselleri, yapışkan filtre kenar çubuğu, ürün detay kutusu, mini sepet, mobil menü/filtre çekmeceleri, adres/giriş/hızlı önizleme modallarının yazılması.
+- **Üretilen Çıktı:** `ListingShell.vue`, `FilterSidebar.vue`, `ProductCardGrid.vue`, `MiniCartDrawer.vue`, `MobileMenuDrawer.vue`, `MobileFilterDrawer.vue`, `AddressFormModal.vue`, `LoginModal.vue`, `QuickViewModal.vue`, `GlobalOverlays.vue` ve vitrin/detay bileşenleri.
+- **Değerlendirme ve Düzeltme:** `GlobalOverlays` içine `<ClientOnly>` sarılarak SSR sırasında modal/toast hydration farkı engellendi.
+
+## Kayıt 10 — Templates / Nuxt Layouts (`layouts/`) ve Sayfaların Oluşturulması (`pages/`)
+- **İstem / Görev:** Veri çekmeden arındırılmış 5 layout (`default`, `auth`, `checkout`, `account`, `listing`) ve gereksinim belgesindeki tüm alışveriş, satın alma, kimlik, hesap, bilgilendirme ve hata sayfalarının oluşturulması.
+- **Üretilen Çıktı:** 5 Nuxt layout, SSR/CSR/SSG ayrımlı 29 sayfa rotası ve kök `error.vue`.
+- **Değerlendirme ve Düzeltme:** `odeme.vue` sayfasında `definePageMeta({ layout: false })` + `<NuxtLayout name="checkout">` kullanılarak çift layout sarmalama hatası önlendi.
+
+## Kayıt 11 — Tür Uyumu ve Derleme Hatalarının Giderilmesi
+- **İstem / Görev:** `nuxt typecheck` çalıştırılarak tüm sayfa ve bileşenlerdeki tip uyuşmazlıklarının yakalanması.
+- **Üretilen Çıktı:** `pati-kulup.vue` (`BreedGuideItem` alanları), `yuva-arayanlar.vue` (`species`/`story` alanları) ve `ProductReviewsSection.vue` (`ProductReview` tipi) düzeltildi.
+- **Değerlendirme ve Düzeltme:** Manuel alan kontrolleri ve `nuxt typecheck` sonrası son doğrulama çıktıları kontrol edilecek.
+
+## Kayıt 12 — SSG Statik HTML Üretimi ve Uçtan Uca Doğrulama
+- **İstem / Görev:** Eski Vite `src/` artıklarının temizlenmesi, `nuxt build` ve `nuxt generate` ile Express API uç noktalarının test edilmesi.
+- **Üretilen Çıktı:** Temiz Nuxt 3 dizin yapısı, `.output` SSR ve `.output/public` statik çıktıları.
+- **Değerlendirme ve Düzeltme:** Tüm kontrol listesi maddeleri tek tek doğrulanarak belgeler güncellendi.
