@@ -1,0 +1,616 @@
+{
+  "popularBrands": [
+    {
+      "slug": "royal-canin",
+      "name": "Royal Canin",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_royal-canin-1777282686.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 45,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "hills",
+      "name": "Hill's",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_hills-1777282869.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 62,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "nd-farmina",
+      "name": "N&D",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_nd-1777295354.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 79,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "brit-care",
+      "name": "Brit Care",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_brit-care-1777282904.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 96,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "vets-plus",
+      "name": "Vet's Plus",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_vets-plus-1777283072.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 113,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "advance",
+      "name": "Advance",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_advance-1777299809.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 130,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "nutri",
+      "name": "Nutri",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_nutri-1777295498.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 147,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "rimba",
+      "name": "Rimba",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_rimba-1777283197.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 164,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "pro-plan",
+      "name": "Pro Plan",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_pro-plan-1777468447.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 181,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "gimcat",
+      "name": "GimCat",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_gimcat-1777299375.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 58,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "wanpy",
+      "name": "Wanpy",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_wanpy-1777283243.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 75,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "schesir",
+      "name": "Schesir",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_schesir-1777296940.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 92,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "m-pets",
+      "name": "M-Pets",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_m-pets-1777283147.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 109,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "ever-clean",
+      "name": "Ever Clean",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_ever-clean-1777299016.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 126,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "felicia",
+      "name": "Felicia",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_felicia-1777283095.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 143,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "acana",
+      "name": "Acana",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_acana-1777283010.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 160,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "pro-choice",
+      "name": "ProChoice",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_prochoice-1777296297.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 177,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "orijen",
+      "name": "Orijen",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_orijen-1777295612.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 54,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "exclusion",
+      "name": "Exclusion",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_exclusion-1777283201.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 71,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "reflex",
+      "name": "Reflex",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_reflex-1777296804.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 88,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "me-o",
+      "name": "Me-O",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_me-o-1777294794.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 105,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "lavital",
+      "name": "LaVital",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_lavital-1777300230.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 122,
+      "origin": "Yetkili Satıcı"
+    }
+  ],
+  "brands": [
+    {
+      "slug": "royal-canin",
+      "name": "Royal Canin",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_royal-canin-1777282686.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 45,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "hills",
+      "name": "Hill's",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_hills-1777282869.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 62,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "nd-farmina",
+      "name": "N&D",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_nd-1777295354.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 79,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "brit-care",
+      "name": "Brit Care",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_brit-care-1777282904.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 96,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "vets-plus",
+      "name": "Vet's Plus",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_vets-plus-1777283072.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 113,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "advance",
+      "name": "Advance",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_advance-1777299809.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 130,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "nutri",
+      "name": "Nutri",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_nutri-1777295498.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 147,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "rimba",
+      "name": "Rimba",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_rimba-1777283197.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 164,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "pro-plan",
+      "name": "Pro Plan",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_pro-plan-1777468447.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 181,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "gimcat",
+      "name": "GimCat",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_gimcat-1777299375.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 58,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "wanpy",
+      "name": "Wanpy",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_wanpy-1777283243.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 75,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "schesir",
+      "name": "Schesir",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_schesir-1777296940.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 92,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "m-pets",
+      "name": "M-Pets",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_m-pets-1777283147.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 109,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "ever-clean",
+      "name": "Ever Clean",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_ever-clean-1777299016.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 126,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "felicia",
+      "name": "Felicia",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_felicia-1777283095.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 143,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "acana",
+      "name": "Acana",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_acana-1777283010.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 160,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "pro-choice",
+      "name": "ProChoice",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_prochoice-1777296297.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 177,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "orijen",
+      "name": "Orijen",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_orijen-1777295612.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 54,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "exclusion",
+      "name": "Exclusion",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_exclusion-1777283201.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 71,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "reflex",
+      "name": "Reflex",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_reflex-1777296804.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 88,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "me-o",
+      "name": "Me-O",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_me-o-1777294794.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 105,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "lavital",
+      "name": "LaVital",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_lavital-1777300230.jpg",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 122,
+      "origin": "Yetkili Satıcı"
+    },
+    {
+      "slug": "petlebi",
+      "name": "Petlebi",
+      "color": "#e31e24",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 54,
+      "origin": "Türkiye",
+      "logo": null
+    },
+    {
+      "slug": "reflex-plus",
+      "name": "Reflex Plus",
+      "color": "#dc2626",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 88,
+      "origin": "Türkiye",
+      "logo": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/brands/xs_reflex-1777296804.jpg"
+    },
+    {
+      "slug": "felix",
+      "name": "Felix",
+      "color": "#1e3a8a",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 76,
+      "origin": "Fransa",
+      "logo": null
+    },
+    {
+      "slug": "trixie",
+      "name": "Trixie",
+      "color": "#2563eb",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 210,
+      "origin": "Almanya",
+      "logo": null
+    },
+    {
+      "slug": "sera",
+      "name": "Sera",
+      "color": "#0284c7",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 92,
+      "origin": "Almanya",
+      "logo": null
+    },
+    {
+      "slug": "tetra",
+      "name": "Tetra",
+      "color": "#16a34a",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 84,
+      "origin": "Almanya",
+      "logo": null
+    },
+    {
+      "slug": "versele-laga",
+      "name": "Versele-Laga",
+      "color": "#15803d",
+      "textColor": "#ffffff",
+      "popular": true,
+      "count": 108,
+      "origin": "Belçika",
+      "logo": null
+    },
+    {
+      "slug": "bozita",
+      "name": "Bozita",
+      "color": "#0f766e",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 44,
+      "origin": "İsveç",
+      "logo": null
+    },
+    {
+      "slug": "cat-chow",
+      "name": "Cat Chow",
+      "color": "#ea580c",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 38,
+      "origin": "Macaristan",
+      "logo": null
+    },
+    {
+      "slug": "ferplast",
+      "name": "Ferplast",
+      "color": "#b91c1c",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 72,
+      "origin": "İtalya",
+      "logo": null
+    },
+    {
+      "slug": "kong",
+      "name": "KONG",
+      "color": "#dc2626",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 46,
+      "origin": "ABD",
+      "logo": null
+    },
+    {
+      "slug": "matisse",
+      "name": "Matisse",
+      "color": "#4f46e5",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 34,
+      "origin": "İtalya",
+      "logo": null
+    },
+    {
+      "slug": "purina-one",
+      "name": "Purina One",
+      "color": "#0e7490",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 42,
+      "origin": "İtalya",
+      "logo": null
+    },
+    {
+      "slug": "sanicat",
+      "name": "Sanicat",
+      "color": "#0284c7",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 29,
+      "origin": "İspanya",
+      "logo": null
+    },
+    {
+      "slug": "spectrum",
+      "name": "Spectrum",
+      "color": "#7c3aed",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 36,
+      "origin": "Türkiye",
+      "logo": null
+    },
+    {
+      "slug": "vitakraft",
+      "name": "Vitakraft",
+      "color": "#166534",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 65,
+      "origin": "Almanya",
+      "logo": null
+    },
+    {
+      "slug": "whiskas",
+      "name": "Whiskas",
+      "color": "#7e22ce",
+      "textColor": "#ffffff",
+      "popular": false,
+      "count": 58,
+      "origin": "Polonya",
+      "logo": null
+    }
+  ]
+}

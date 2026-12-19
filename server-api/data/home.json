@@ -1,0 +1,477 @@
+{
+  "heroSlides": [
+    {
+      "id": 1,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796197041_2222.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 1"
+    },
+    {
+      "id": 2,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796115871_7140.webp",
+      "to": "/kedi-mamasi?marka=pro-plan",
+      "alt": "Petlebi Fırsat 2"
+    },
+    {
+      "id": 3,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796070560_445.webp",
+      "to": "/kedi-mamasi?marka=brit-care",
+      "alt": "Petlebi Fırsat 3"
+    },
+    {
+      "id": 4,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796109930_844.webp",
+      "to": "/kedi-mamasi?marka=hills",
+      "alt": "Petlebi Fırsat 4"
+    },
+    {
+      "id": 5,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796072365_6311.webp",
+      "to": "/kedi-mamasi?marka=royal-canin",
+      "alt": "Petlebi Fırsat 5"
+    },
+    {
+      "id": 6,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796068113_2893.webp",
+      "to": "/kedi-kumu",
+      "alt": "Petlebi Fırsat 6"
+    },
+    {
+      "id": 7,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796074549_2790.webp",
+      "to": "/akvaryum-urunleri",
+      "alt": "Petlebi Fırsat 7"
+    },
+    {
+      "id": 8,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796076754_811.webp",
+      "to": "/kedi-mamasi?marka=nd-farmina",
+      "alt": "Petlebi Fırsat 8"
+    },
+    {
+      "id": 9,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796072841_4995.webp",
+      "to": "/kedi-mamasi?marka=orijen",
+      "alt": "Petlebi Fırsat 9"
+    },
+    {
+      "id": 10,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796074064_9119.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 10"
+    },
+    {
+      "id": 11,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796070607_5890.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 11"
+    },
+    {
+      "id": 12,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796073187_9465.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 12"
+    },
+    {
+      "id": 13,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796072293_3715.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 13"
+    },
+    {
+      "id": 14,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1795594749_8595.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 14"
+    },
+    {
+      "id": 15,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796077036_5878.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 15"
+    },
+    {
+      "id": 16,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796071130_8159.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 16"
+    },
+    {
+      "id": 17,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796074906_1698.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 17"
+    },
+    {
+      "id": 18,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796071480_9108.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 18"
+    },
+    {
+      "id": 19,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796114775_7185.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 19"
+    },
+    {
+      "id": 20,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796070811_8563.webp",
+      "to": "/kedi-mamasi?marka=acana",
+      "alt": "Petlebi Fırsat 20"
+    },
+    {
+      "id": 21,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796071751_2946.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 21"
+    },
+    {
+      "id": 22,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796074159_2552.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 22"
+    },
+    {
+      "id": 23,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796072158_7214.webp",
+      "to": "/akvaryum-urunleri",
+      "alt": "Petlebi Fırsat 23"
+    },
+    {
+      "id": 24,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796071131_2441.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 24"
+    },
+    {
+      "id": 25,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1795594834_1639.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 25"
+    },
+    {
+      "id": 26,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796072698_6917.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 26"
+    },
+    {
+      "id": 27,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796073013_7658.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 27"
+    },
+    {
+      "id": 28,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796114843_5340.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 28"
+    },
+    {
+      "id": 29,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796071268_2917.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 29"
+    },
+    {
+      "id": 30,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796073436_4354.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 30"
+    },
+    {
+      "id": 31,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796073140_2196.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 31"
+    },
+    {
+      "id": 32,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796073310_8401.webp",
+      "to": "/kemirgen-urunleri",
+      "alt": "Petlebi Fırsat 32"
+    },
+    {
+      "id": 33,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796074755_7604.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 33"
+    },
+    {
+      "id": 34,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796068308_62.webp",
+      "to": "/kedi-vitamin-ve-ek-besinleri?marka=vets-plus",
+      "alt": "Petlebi Fırsat 34"
+    },
+    {
+      "id": 35,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796070790_9826.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 35"
+    },
+    {
+      "id": 36,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796074448_6608.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 36"
+    },
+    {
+      "id": 37,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796072229_1314.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 37"
+    },
+    {
+      "id": 38,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796073969_4178.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 38"
+    },
+    {
+      "id": 39,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796072999_5131.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 39"
+    },
+    {
+      "id": 40,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796074695_1756.webp",
+      "to": "/kopek-mamasi",
+      "alt": "Petlebi Fırsat 40"
+    },
+    {
+      "id": 41,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1796074213_4738.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 41"
+    },
+    {
+      "id": 42,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796072067_4010.webp",
+      "to": "/kus-urunleri",
+      "alt": "Petlebi Fırsat 42"
+    },
+    {
+      "id": 43,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1795511214_5209.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 43"
+    },
+    {
+      "id": 44,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796073282_170.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 44"
+    },
+    {
+      "id": 45,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796072808_1523.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 45"
+    },
+    {
+      "id": 46,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1792171_1796072366_727.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 46"
+    },
+    {
+      "id": 47,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796073917_8835.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 47"
+    },
+    {
+      "id": 48,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796074346_3083.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 48"
+    },
+    {
+      "id": 49,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1791786356_2069.webp",
+      "to": "/kopek-mamasi",
+      "alt": "Petlebi Fırsat 49"
+    },
+    {
+      "id": 50,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/193942_1792151939_1744.webp",
+      "to": "/kopek-mamasi",
+      "alt": "Petlebi Fırsat 50"
+    },
+    {
+      "id": 51,
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/headline/1628643_1796074806_3755.webp",
+      "to": "/kampanyalar",
+      "alt": "Petlebi Fırsat 51"
+    }
+  ],
+  "featuredBanners": [
+    {
+      "id": "fb-1",
+      "to": "/kedi-mamasi?marka=petlebi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/superb/193942_1777035371_9165.webp",
+      "alt": "Petlebi Ürünleri"
+    },
+    {
+      "id": "fb-2",
+      "to": "/kedi-mamasi?marka=brit-care",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/superb/193942_1781255774_325.webp",
+      "alt": "Brit Care Veterinary"
+    },
+    {
+      "id": "fb-3",
+      "to": "/kedi-vitamin-ve-ek-besinleri?marka=vets-plus",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/superb/193942_1770291739_2027.webp",
+      "alt": "Vet's Plus"
+    }
+  ],
+  "quickCategories": [
+    {
+      "id": 1,
+      "title": "Kedi Maması",
+      "to": "/kedi-mamasi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/category/royal-canin-kedi-mamasi-10kg.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Köpek Maması",
+      "to": "/kopek-mamasi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_hills-yetiskin-kopek-mamasi-6kg-352558792.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Kedi Kumu",
+      "to": "/kedi-kumu",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_ever-clean-dogal-kedi-kumu-352106886.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Kedi Konservesi",
+      "to": "/kedi-konserve-mamasi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_schesir-yetiskin-kedi-konservesi-0kg-26528376.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Köpek Konservesi",
+      "to": "/kopek-konserve-mamasi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_royal-canin-yasli-kopek-konservesi-0kg-74943191.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Kedi Ödül Maması",
+      "to": "/kedi-odul-mamasi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_wanpy-cok-satanlar-138414868.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Köpek Ödül Maması",
+      "to": "/kopek-odul-mamasi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_m-pets-kopek-sivi-oduller-0kg-361944004.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Kedi Vitaminleri ve Ek Besinleri",
+      "to": "/kedi-vitamin-ve-ek-besinleri",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_gimpet-kedi-macun-odulleri-2911012.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Köpek Vitaminleri ve Ek Besinleri",
+      "to": "/kopek-vitamin-ve-ek-besini",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/category/kopek-vitaminleri.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Kuş Ürünleri",
+      "to": "/kus-urunleri",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_gold-wings-muhabbet-kusu-yemi-314958356.jpg"
+    },
+    {
+      "id": 11,
+      "title": "Kemirgen Ürünleri",
+      "to": "/kemirgen-urunleri",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_gold-wings-tavsan-yemi-386116194.jpg"
+    },
+    {
+      "id": 12,
+      "title": "Kedi Oyuncakları",
+      "to": "/kedi-oyuncaklari",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/category/kedi-oyuncagi.jpg"
+    },
+    {
+      "id": 13,
+      "title": "Köpek Oyuncakları",
+      "to": "/kopek-oyuncaklari",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/category/kopek-oyuncaklari.jpg"
+    },
+    {
+      "id": 14,
+      "title": "Kedi Tuvaletleri ve Ekipmanları",
+      "to": "/kedi-tuvaleti",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/category/kedi-tuvaleti.jpg"
+    },
+    {
+      "id": 15,
+      "title": "Kedi Bakım ve Temizlik Ürünleri",
+      "to": "/kedi-bakim-urunleri",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_vet-s-plus-kopek-goz-bakimi-45889644.jpg"
+    },
+    {
+      "id": 16,
+      "title": "Köpek Bakım ve Temizlik Ürünleri",
+      "to": "/kopek-bakim-urunleri",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_pro-one-kopek-goz-bakimi-239969699.jpg"
+    },
+    {
+      "id": 17,
+      "title": "Kedi Mama ve Su Kabı",
+      "to": "/kedi-mama-ve-su-kabi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_rimba-gunun-firsatlari-275786653.jpg"
+    },
+    {
+      "id": 18,
+      "title": "Köpek Mama ve Su Kabı",
+      "to": "/kopek-mama-ve-su-kabi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_ankur-celik-kedi-mama-ve-su-kabi-64172134.jpg"
+    },
+    {
+      "id": 19,
+      "title": "Kedi Tarağı ve Fırçası",
+      "to": "/kedi-tarak-ve-fircalari",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_zampa-kedi-yumusak-firca-ve-taraklar-37719353.jpg"
+    },
+    {
+      "id": 20,
+      "title": "Köpek Tasmaları ve Kayışları",
+      "to": "/kopek-tasmalari-kayislari",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_curli-kopek-gogus-tasmasi-48921733.jpg"
+    },
+    {
+      "id": 21,
+      "title": "Kedi Taşıma Ekipmanları",
+      "to": "/kedi-tasima-cantasi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/category/kedi-tasima.jpg"
+    },
+    {
+      "id": 22,
+      "title": "Köpek Taşıma Ekipmanları",
+      "to": "/kopek-tasima-cantasi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_m-pets-kopek-metal-kapilitasima-451745271.jpg"
+    },
+    {
+      "id": 23,
+      "title": "Köpek Tarağı ve Fırçası",
+      "to": "/kopek-tarak-ve-fircasi",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_zampa-kopek-sik-disli-firca-ve-taraklar-194499380.jpg"
+    },
+    {
+      "id": 24,
+      "title": "Köpek Yatağı",
+      "to": "/kopek-yataklari",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/ecommerce/product/sm_pet-comfort-ic-mekan-kopek-yatagi-234497615.jpg"
+    }
+  ],
+  "bestsellersBanner": null
+}

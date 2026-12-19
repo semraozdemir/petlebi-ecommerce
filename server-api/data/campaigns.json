@@ -1,0 +1,144 @@
+{
+  "campaigns": [
+    {
+      "id": "cmp-1",
+      "category": "gunun",
+      "badge": "Günün Fırsatı",
+      "title": "Royal Canin 4 kg & 10 kg Mamalarda 3 Hediye + Sepette %8 İndirim",
+      "desc": "Seçili Royal Canin kedi ve köpek mamalarında 176,95 TL değerinde hediye paketi sepetinize otomatik eklenir.",
+      "expiry": "Son 14 Saat",
+      "to": "/kedi-mamasi?marka=royal-canin",
+      "accent": "#e31e24",
+      "bg": "#fff4f4"
+    },
+    {
+      "id": "cmp-2",
+      "category": "kedi",
+      "badge": "Kedi Kampanyası",
+      "title": "Brit Care Tahılsız Kedi Mamalarında %30'a Varan İndirim",
+      "desc": "Kısırlaştırılmış, yavru ve yetişkin kedi mamalarında kaçırılmayacak stok fırsatları.",
+      "expiry": "Bu Ay Geçerli",
+      "to": "/kedi-mamasi?marka=brit-care",
+      "accent": "#006838",
+      "bg": "#eefaf2"
+    },
+    {
+      "id": "cmp-3",
+      "category": "kopek",
+      "badge": "Köpek Kampanyası",
+      "title": "Pro Plan & Hill’s 14 kg Büyük Paketlerde Ücretsiz Kargo + %9 İndirim",
+      "desc": "Büyük paket köpek mamalarında özenli çift kat kutulu ücretsiz gönderim avantajı.",
+      "expiry": "Stoklarla Sınırlı",
+      "to": "/kopek-mamasi",
+      "accent": "#1b365d",
+      "bg": "#eef3fb"
+    },
+    {
+      "id": "cmp-4",
+      "category": "uygulama",
+      "badge": "Uygulamaya Özel",
+      "title": "İlk Mobil Siparişinizde PATI10 Koduyla Ek %10 İndirim",
+      "desc": "Sepet sayfasında \"PATI10\" veya \"PETLEBI50\" kupon kodunu uygulayarak anında tasarruf edin.",
+      "expiry": "Sürekli Kampanya",
+      "to": "/alisveris/sepet",
+      "accent": "#FF6B00",
+      "bg": "#fff5ec"
+    },
+    {
+      "id": "cmp-5",
+      "category": "kedi",
+      "badge": "Çok Al Az Öde",
+      "title": "Ever Clean 10 lt Kedi Kumlarında Sepette %12 İndirim",
+      "desc": "Aktif karbonlu ve kokusuz Ever Clean kedi kumlarında ekstra sepet avantajı.",
+      "expiry": "Haftanın Fırsatı",
+      "to": "/kedi-kumu",
+      "accent": "#005696",
+      "bg": "#eff7ff"
+    },
+    {
+      "id": "cmp-6",
+      "category": "diger",
+      "badge": "Yeni Kategori",
+      "title": "Akvaryum, Kuş ve Kemirgen Ürünlerinde Hoş Geldin Fiyatları",
+      "desc": "Sera, Tetra ve Versele-Laga markalarında %15’e varan açılış indirimleri.",
+      "expiry": "Yeni",
+      "to": "/akvaryum-urunleri",
+      "accent": "#0284c7",
+      "bg": "#ecfeff"
+    }
+  ],
+  "installmentBanks": [
+    {
+      "name": "Bonus",
+      "color": "#16a34a",
+      "rates": [
+        0,
+        0,
+        0,
+        2.5,
+        4,
+        5.5
+      ]
+    },
+    {
+      "name": "Axess",
+      "color": "#eab308",
+      "rates": [
+        0,
+        0,
+        0,
+        2.8,
+        4.2,
+        5.8
+      ]
+    },
+    {
+      "name": "Maximum",
+      "color": "#ec4899",
+      "rates": [
+        0,
+        0,
+        0,
+        2.6,
+        4.1,
+        5.6
+      ]
+    },
+    {
+      "name": "World",
+      "color": "#7c3aed",
+      "rates": [
+        0,
+        0,
+        0,
+        2.5,
+        3.9,
+        5.4
+      ]
+    },
+    {
+      "name": "Paraf",
+      "color": "#0284c7",
+      "rates": [
+        0,
+        0,
+        0,
+        2.4,
+        3.8,
+        5.2
+      ]
+    },
+    {
+      "name": "CardFinans",
+      "color": "#1d4ed8",
+      "rates": [
+        0,
+        0,
+        0,
+        2.7,
+        4.3,
+        5.9
+      ]
+    }
+  ]
+}
