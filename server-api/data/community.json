@@ -1,0 +1,875 @@
+{
+  "adoptionListings": [
+    {
+      "id": "ad-live-1",
+      "name": "2-3 Aylık Sağ Ön Ayağı Ampüte Dişi Üç Renk",
+      "petType": "kedi",
+      "species": "Kedi Sahiplenme",
+      "age": "02.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "2-3 Aylık Sağ Ön Ayağı Ampüte Dişi Üç Renk — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1287168_1796220568_9523.jpg"
+    },
+    {
+      "id": "ad-live-2",
+      "name": "Fabrika ortamından alınıp geçici yuvaya alındı ev ortamı aranıyor",
+      "petType": "kopek",
+      "species": "Köpek Sahiplenme",
+      "age": "02.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "Fabrika ortamından alınıp geçici yuvaya alındı ev ortamı aranıyor — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1287129_1796215450_8786.jpg"
+    },
+    {
+      "id": "ad-live-3",
+      "name": "ACİL SOĞUKTA SOKAĞA ATILMIŞ MİNİK UYSAL VE SEVECEN YAVRU",
+      "petType": "kedi",
+      "species": "Kedi Sahiplenme",
+      "age": "02.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "ACİL SOĞUKTA SOKAĞA ATILMIŞ MİNİK UYSAL VE SEVECEN YAVRU — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1287051_1796204654_6117.jpg"
+    },
+    {
+      "id": "ad-live-4",
+      "name": "Ücretsiz sahiplendirilecektir",
+      "petType": "kedi",
+      "species": "Kedi Sahiplenme",
+      "age": "02.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "Ücretsiz sahiplendirilecektir — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1287039_1796203197_9563.jpg"
+    },
+    {
+      "id": "ad-live-5",
+      "name": "ÜCRETSİZ YUVA ARIYOR",
+      "petType": "kopek",
+      "species": "Köpek Sahiplenme",
+      "age": "02.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "ÜCRETSİZ YUVA ARIYOR — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1287000_1796196884_2047.jpg"
+    },
+    {
+      "id": "ad-live-6",
+      "name": "Okulumuzda dünyaya gelen 4 minik patiye sevgi dolu yuva arıyoruz 🐾",
+      "petType": "kedi",
+      "species": "Kedi Sahiplenme",
+      "age": "02.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "Okulumuzda dünyaya gelen 4 minik patiye sevgi dolu yuva arıyoruz 🐾 — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1286976_1796195478_7800.jpg"
+    },
+    {
+      "id": "ad-live-7",
+      "name": "Tek gözü ile sokakta yaşayamaz evi olur musunuz?😻",
+      "petType": "kedi",
+      "species": "Kedi Sahiplenme",
+      "age": "02.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "Tek gözü ile sokakta yaşayamaz evi olur musunuz?😻 — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1286892_1796160823_9854.jpg"
+    },
+    {
+      "id": "ad-live-8",
+      "name": "Minik eriğe yuva arıyoruzz",
+      "petType": "kedi",
+      "species": "Kedi Sahiplenme",
+      "age": "02.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "Minik eriğe yuva arıyoruzz — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1286841_1796153087_7198.jpg"
+    },
+    {
+      "id": "ad-live-9",
+      "name": "Lumi ye acil yuva",
+      "petType": "kedi",
+      "species": "Kedi Sahiplenme",
+      "age": "02.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "Lumi ye acil yuva — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1286832_1796151690_3423.jpg"
+    },
+    {
+      "id": "ad-live-10",
+      "name": "ACİL KALICI YUVA",
+      "petType": "kedi",
+      "species": "Kedi Sahiplenme",
+      "age": "01.12.2026",
+      "gender": "Ücretsiz Sahiplendirme",
+      "city": "Türkiye",
+      "vaccinated": true,
+      "story": "ACİL KALICI YUVA — Petlebi Sosyal üzerinden ömürlük sıcak yuvasını arıyor.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/adopt/sm_1286826_1796150037_2290.jpg"
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "blog-live-1",
+      "category": "Deniz Öz",
+      "title": "Portekiz Su Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "29.11.2026",
+      "summary": "Portekiz Su Köpeği az tüy döker, peki bakımı kolay mı? Karakteri, egzersiz ihtiyacı ve bu ırkla yaşamın sizi şaşırtabilecek ayrıntıları.",
+      "content": "Portekiz Su Köpeği az tüy döker, peki bakımı kolay mı? Karakteri, egzersiz ihtiyacı ve bu ırkla yaşamın sizi şaşırtabilecek ayrıntıları. Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_portekiz-su-kopegi-ozellikleri-bakimi-ve-karakteri-34601.jpg"
+    },
+    {
+      "id": "blog-live-2",
+      "category": "Deniz Öz",
+      "title": "Dev Schnauzer Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "24.11.2026",
+      "summary": "Dev Schnauzer ile yaşam nasıl? Karakteri, eğitimi, tüy bakımı, beslenmesi ve sağlık yatkınlıklarıyla sahiplenmeden önce bilmeniz gerekenler.",
+      "content": "Dev Schnauzer ile yaşam nasıl? Karakteri, eğitimi, tüy bakımı, beslenmesi ve sağlık yatkınlıklarıyla sahiplenmeden önce bilmeniz gerekenler. Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_dev-schnauzer-kopegi-ozellikleri-bakimi-ve-karakteri-8476.jpg"
+    },
+    {
+      "id": "blog-live-3",
+      "category": "Veteriner Hekim Taner Güner",
+      "title": "Köpek Eğitiminde Yumuşak mı, Sert mi Ödül Maması Kullanılmalı?",
+      "readTime": "4 dk okuma",
+      "date": "24.11.2026",
+      "summary": "Köpek eğitimi sırasında hangi formdaki ödül maması tercih edilmeli? Detayları hemen keşfedin.",
+      "content": "Köpek eğitimi sırasında hangi formdaki ödül maması tercih edilmeli? Detayları hemen keşfedin. Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_kopek-egitiminde-yumusak-mi-sert-mi-odul-mamasi-kullanilmali-236.jpg"
+    },
+    {
+      "id": "blog-live-4",
+      "category": "Deniz Öz",
+      "title": "Fransız Mastiff Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "24.11.2026",
+      "summary": "Dogue de Bordeaux adıyla da bilinen Fransız Mastif köpeği hakkında bilinmesi gerekenleri hemen keşfedin",
+      "content": "Dogue de Bordeaux adıyla da bilinen Fransız Mastif köpeği hakkında bilinmesi gerekenleri hemen keşfedin Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_fransiz-mastiff-kopegi-ozellikleri-bakimi-ve-karakteri-58455.jpg"
+    },
+    {
+      "id": "blog-live-5",
+      "category": "Deniz Öz",
+      "title": "Alman Spaniel Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "23.11.2026",
+      "summary": "Alman Spaniel köpeği özellikleri, hareketli karakteri, bakım ihtiyaçları ve aile yaşamına uyumuyla sahiplenme öncesi bilmeniz gerekenler.",
+      "content": "Alman Spaniel köpeği özellikleri, hareketli karakteri, bakım ihtiyaçları ve aile yaşamına uyumuyla sahiplenme öncesi bilmeniz gerekenler. Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_alman-spaniel-kopegi-ozellikleri-bakimi-ve-karakteri-37237.jpg"
+    },
+    {
+      "id": "blog-live-6",
+      "category": "Deniz Öz",
+      "title": "Bandogge Mastiff Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "22.11.2026",
+      "summary": "Bandogge mastif köpeği hakkında temel özellikler ve bilinmesi gerekenler bu yazıda!",
+      "content": "Bandogge mastif köpeği hakkında temel özellikler ve bilinmesi gerekenler bu yazıda! Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_bandogge-mastiff-kopegi-ozellikleri-bakimi-ve-karakteri-40778.jpeg"
+    },
+    {
+      "id": "blog-live-7",
+      "category": "Deniz Öz",
+      "title": "Greyhound Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "16.11.2026",
+      "summary": "Greyhound köpeğiyle yaşam nasıl? Sakin mizacı, güçlü kovalama içgüdüsü, bakım ihtiyaçları ve sahiplenme öncesinde önemli ayrıntılar.",
+      "content": "Greyhound köpeğiyle yaşam nasıl? Sakin mizacı, güçlü kovalama içgüdüsü, bakım ihtiyaçları ve sahiplenme öncesinde önemli ayrıntılar. Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_greyhound-kopegi-ozellikleri-bakimi-ve-karakteri-46850.jpeg"
+    },
+    {
+      "id": "blog-live-8",
+      "category": "Deniz Öz",
+      "title": "Amerikan Eskimo Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "16.11.2026",
+      "summary": "Amerikan Eskimo köpeği özellikleri, bakım gereksinimleri ve daha fazlası hakkında bilgiyi hemen keşfedin.",
+      "content": "Amerikan Eskimo köpeği özellikleri, bakım gereksinimleri ve daha fazlası hakkında bilgiyi hemen keşfedin. Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_amerikan-eskimo-kopegi-ozellikleri-bakimi-ve-karakteri-50519.jpg"
+    },
+    {
+      "id": "blog-live-9",
+      "category": "Veteriner Hekim Uğurcan Yılmaz",
+      "title": "Yavru Kedilerde Kemik Gelişimi Nasıl Desteklenir?",
+      "readTime": "4 dk okuma",
+      "date": "13.11.2026",
+      "summary": "Yavru kedilerde kemik gelişimi ne zamana kadar sürer? Hangi besin ögeleri bu süreçte rol oynar, hangi belirtilerde veteriner hekime başvurmak gerekir?",
+      "content": "Yavru kedilerde kemik gelişimi ne zamana kadar sürer? Hangi besin ögeleri bu süreçte rol oynar, hangi belirtilerde veteriner hekime başvurmak gerekir? Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_yavru-kedilerde-kemik-gelisimi-nasil-desteklenir-81553.jpg"
+    },
+    {
+      "id": "blog-live-10",
+      "category": "Deniz Öz",
+      "title": "Minyatür Bull Terrier Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "13.11.2026",
+      "summary": "Minyatür Bull Terrier köpeğinin karakteri, bakım ihtiyaçları, aile yaşamına uyumu ve dikkat edilmesi gereken sağlık sorunları hakkında bilgiler.",
+      "content": "Minyatür Bull Terrier köpeğinin karakteri, bakım ihtiyaçları, aile yaşamına uyumu ve dikkat edilmesi gereken sağlık sorunları hakkında bilgiler. Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_minyatur-bull-terrier-kopegi-ozellikleri-bakimi-ve-karakteri-66221.jpg"
+    },
+    {
+      "id": "blog-live-11",
+      "category": "Deniz Öz",
+      "title": "Alman Kısa Tüylü Pointer (Kurzhaar) Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "13.11.2026",
+      "summary": "Bu yazımızda Kurzhaar özelliklerini, ırkla günlük yaşamın nasıl şekillenebileceğini ve hangi ihtiyaçlara hazırlıklı olunması gerektiği bulabilirsiniz.",
+      "content": "Bu yazımızda Kurzhaar özelliklerini, ırkla günlük yaşamın nasıl şekillenebileceğini ve hangi ihtiyaçlara hazırlıklı olunması gerektiği bulabilirsiniz. Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_alman-kisa-tuylu-pointer-kurzhaar-kopegi-ozellikleri-bakimi-ve-karakteri-42908.jpg"
+    },
+    {
+      "id": "blog-live-12",
+      "category": "Deniz Öz",
+      "title": "Afgan Tazısı Köpeği Özellikleri, Bakımı ve Karakteri",
+      "readTime": "4 dk okuma",
+      "date": "10.11.2026",
+      "summary": "Afgan tazısı çok tüy döker mi, Afgan tazısı bakımı zor mu? gibi çok merak edilen soruların yanıtlarını ve Afgan tazısı özelliklerini hemen keşfedin.",
+      "content": "Afgan tazısı çok tüy döker mi, Afgan tazısı bakımı zor mu? gibi çok merak edilen soruların yanıtlarını ve Afgan tazısı özelliklerini hemen keşfedin. Evcil dostunuzun sağlıklı, dengeli ve mutlu bir yaşam sürmesi için doğru beslenme, düzenli veteriner kontrolleri ve ırka uygun bakım alışkanlıkları büyük önem taşır.",
+      "image": "https://images.petlebi.com/v7/_ptlb/up/blog/lg_afgan-tazisi-kopegi-ozellikleri-bakimi-ve-karakteri-24342.jpeg"
+    }
+  ],
+  "qaItems": [
+    {
+      "id": "qa-live-1",
+      "category": "Pati Kulüp",
+      "question": "Çelik/Seramik Su Pınarı Kullananlar",
+      "author": "skygirl",
+      "date": "Bugün 15:54",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_1637566_1789001878_3574.jpg",
+      "viewsCount": 116,
+      "answersCount": 7,
+      "repliedBy": "Cesuryenidunya",
+      "bestAnswer": "Cesuryenidunya cevap verdi. Bugün 15:54"
+    },
+    {
+      "id": "qa-live-2",
+      "category": "Pati Kulüp",
+      "question": "Karma aşı markası",
+      "author": "Melsasunaaa",
+      "date": "Bugün 15:50",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_464147_1674574712_4720.jpg",
+      "viewsCount": 28,
+      "answersCount": 1,
+      "repliedBy": "dilanbulent",
+      "bestAnswer": "dilanbulent cevap verdi. Bugün 15:50"
+    },
+    {
+      "id": "qa-live-3",
+      "category": "Pati Kulüp",
+      "question": "advantage ya da Frontline parasite ilacı nereden alacağız?",
+      "author": "adazade",
+      "date": "Bugün 15:40",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_464147_1674574712_4720.jpg",
+      "viewsCount": 171,
+      "answersCount": 1,
+      "repliedBy": "dilanbulent",
+      "bestAnswer": "dilanbulent cevap verdi. Bugün 15:40"
+    },
+    {
+      "id": "qa-live-4",
+      "category": "Pati Kulüp",
+      "question": "Yavru kedinin eli ısırıldı, iyileşmesi için ne yapabilirim?",
+      "author": "FlorTlsar",
+      "date": "Bugün 15:07",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_default.jpg",
+      "viewsCount": 59,
+      "answersCount": 3,
+      "repliedBy": "FlorTlsar",
+      "bestAnswer": "FlorTlsar cevap verdi. Bugün 15:07"
+    },
+    {
+      "id": "qa-live-5",
+      "category": "Pati Kulüp",
+      "question": "kedimin deri hastalığı",
+      "author": "edaquinnn",
+      "date": "Bugün 14:43",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_1792390_1794487936_8839.jpg",
+      "viewsCount": 31,
+      "answersCount": 4,
+      "repliedBy": "gandalfcat",
+      "bestAnswer": "gandalfcat cevap verdi. Bugün 14:43"
+    },
+    {
+      "id": "qa-live-6",
+      "category": "Pati Kulüp",
+      "question": "kan paraziti",
+      "author": "yagmurmericoglu",
+      "date": "Bugün 14:04",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_default.jpg",
+      "viewsCount": 58,
+      "answersCount": 1,
+      "repliedBy": "Pitirc1k",
+      "bestAnswer": "Pitirc1k cevap verdi. Bugün 14:04"
+    },
+    {
+      "id": "qa-live-7",
+      "category": "Pati Kulüp",
+      "question": "Bahçemde 10 tane yavrum var  zor şartlar DNA larına korkunç güzellikler eklemiş sahiplenmek isteyen?",
+      "author": "siyamikizi",
+      "date": "Bugün 12:46",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_default.jpg",
+      "viewsCount": 76,
+      "answersCount": 2,
+      "repliedBy": "Patikedii",
+      "bestAnswer": "Patikedii cevap verdi. Bugün 12:46"
+    },
+    {
+      "id": "qa-live-8",
+      "category": "Pati Kulüp",
+      "question": "ROYAL CANİN KURU MAMADAN  RENAL KURU MAYAYA GEÇİŞ  GEÇİŞ YAPTIK",
+      "author": "zpasaninannesi",
+      "date": "Bugün 11:01",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_1792390_1794487936_8839.jpg",
+      "viewsCount": 28,
+      "answersCount": 1,
+      "repliedBy": "gandalfcat",
+      "bestAnswer": "gandalfcat cevap verdi. Bugün 11:01"
+    },
+    {
+      "id": "qa-live-9",
+      "category": "Pati Kulüp",
+      "question": "Kedim Vefat Etti",
+      "author": "Pitirc1k",
+      "date": "Bugün 10:05",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_972076_1783605506_8037.jpg",
+      "viewsCount": 108,
+      "answersCount": 5,
+      "repliedBy": "GuldenBala",
+      "bestAnswer": "GuldenBala cevap verdi. Bugün 10:05"
+    },
+    {
+      "id": "qa-live-10",
+      "category": "Pati Kulüp",
+      "question": "Kediyle Kayseri'den Ankara'ya otobüs yolculuğu: hangi belge ve ekipman şart, hangi firma kabul ediyo",
+      "author": "Surmeliyicokseviyorum",
+      "date": "Bugün 08:29",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_1620469_1791879800_2390.jpg",
+      "viewsCount": 31,
+      "answersCount": 1,
+      "repliedBy": "Kedimastim",
+      "bestAnswer": "Kedimastim cevap verdi. Bugün 08:29"
+    },
+    {
+      "id": "qa-live-11",
+      "category": "Pati Kulüp",
+      "question": "Günlük tuvalet",
+      "author": "19yslky07",
+      "date": "Bugün 02:01",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_1713436_1790973853_9783.jpg",
+      "viewsCount": 66,
+      "answersCount": 3,
+      "repliedBy": "Sinculup",
+      "bestAnswer": "Sinculup cevap verdi. Bugün 02:01"
+    },
+    {
+      "id": "qa-live-12",
+      "category": "Pati Kulüp",
+      "question": "kedim üç aydır idrar yolu tıkanması ile mücadele ediyor.",
+      "author": "natuerips",
+      "date": "Bugün 01:16",
+      "avatar": "https://images.petlebi.com/v7/_ptlb/up/user/xs_1713436_1790973853_9783.jpg",
+      "viewsCount": 90,
+      "answersCount": 5,
+      "repliedBy": "Sinculup",
+      "bestAnswer": "Sinculup cevap verdi. Bugün 01:16"
+    }
+  ],
+  "breedsGuide": [
+    {
+      "name": "Tekir",
+      "type": "Kedi",
+      "lifeSpan": "14-18 Yıl",
+      "traits": "Zeki, uyumlu, dayanıklı ve oyuncu",
+      "dietNote": "Aktif yapısına uygun dengeli proteinli mamalar"
+    },
+    {
+      "name": "British Shorthair",
+      "type": "Kedi",
+      "lifeSpan": "12-17 Yıl",
+      "traits": "Sakin, sevecen, ağırbaşlı",
+      "dietNote": "Kilo kontrolü ve eklem destekli özel ırk veya kısır mamalar"
+    },
+    {
+      "name": "Scottish Fold",
+      "type": "Kedi",
+      "lifeSpan": "11-15 Yıl",
+      "traits": "Uysal, sessiz, aile dostu",
+      "dietNote": "Glukozamin ve kondroitin destekli beslenme önerilir"
+    },
+    {
+      "name": "Golden Retriever",
+      "type": "Köpek",
+      "lifeSpan": "10-13 Yıl",
+      "traits": "Sosyal, sadık, eğitime çok açık",
+      "dietNote": "Büyük ırk eklem ve tüy sağlığı destekli mamalar"
+    },
+    {
+      "name": "Poodle (Toy / Minyatür)",
+      "type": "Köpek",
+      "lifeSpan": "12-16 Yıl",
+      "traits": "Çok zeki, tüy dökmeyen, enerjik",
+      "dietNote": "Küçük ırk diş sağlığı destekli küçük taneli mamalar"
+    },
+    {
+      "name": "Pomeranian",
+      "type": "Köpek",
+      "lifeSpan": "12-16 Yıl",
+      "traits": "Neşeli, canlı, koruyucu",
+      "dietNote": "Tüy parlaklığı için omega 3-6 bakımından zengin mini ırk mamaları"
+    }
+  ],
+  "helpFaqs": [
+    {
+      "q": "Siparişim ne zaman kargoya verilir?",
+      "a": "Hafta içi saat 15:00’e kadar verilen tüm siparişler aynı iş günü özenle paketlenerek kargoya teslim edilir. 999 TL ve üzeri siparişlerde kargo tamamen ücretsizdir."
+    },
+    {
+      "q": "Petlebi.com’daki ürünler %100 orijinal midir?",
+      "a": "Evet. Petlebi.com satışını yaptığı tüm markaların yetkili satıcısıdır. Ürünler doğrudan resmi distribütörlerden temin edilir, sıcaklık kontrollü onaylı yem depomuzda saklanır ve uzun SKT garantisiyle gönderilir."
+    },
+    {
+      "q": "İade ve değişim süreci nasıl işler?",
+      "a": "Teslim aldığınız ürünü ambalajı açılmamış ve zarar görmemiş olması koşuluyla 14 gün içerisinde ücretsiz kargo koduyla kolayca iade edebilirsiniz."
+    },
+    {
+      "q": "Para Puan nasıl kazanılır ve nasıl kullanılır?",
+      "a": "Üye olarak yaptığınız her alışverişte ürün tutarının %4’ü oranında Para Puan hesabınıza tanımlanır. Biriken puanlarınızı bir sonraki siparişinizde ödeme adımında nakit indirim olarak kullanabilirsiniz."
+    },
+    {
+      "q": "Ödeme yöntemleri nelerdir?",
+      "a": "256-bit SSL güvenli ödeme altyapımız ile Visa, Mastercard ve Troy logolu tüm kredi ve banka kartlarıyla tek çekim veya peşin fiyatına 3 taksit, toplamda 6 taksite kadar ödeme yapabilirsiniz."
+    }
+  ],
+  "corporatePages": {
+    "hakkimizda": {
+      "title": "Hakkımızda",
+      "subtitle": "2014’ten beri evcil dostlarınız için Bursa’da sevgiyle çalışıyoruz.",
+      "body": [
+        "Petlebi.com, 2014 yılında evcil hayvan sahiplerinin orijinal, taze ve güvenilir ürünlere en hızlı şekilde ulaşabilmesi amacıyla Bursa’da kurulmuştur.",
+        "Tarım ve Orman Bakanlığı Onaylı Yem Deposu sertifikamız, ETBİS kaydımız ve yetkili satıcı güvencemizle milyonlarca patili dostun beslenme ve bakım ihtiyaçlarını kapılarına ulaştırıyoruz.",
+        "Yalnızca bir e-ticaret sitesi olmanın ötesinde; Pati Kulüp, Yuva Arayanlar sahiplendirme platformu ve ücretsiz beslenme danışmanlığı hizmetlerimizle hayvan dostu bir topluluk büyütüyoruz."
+      ]
+    },
+    "orijinal-urun-garantisi": {
+      "title": "%100 Orijinal Ürün Garantisi",
+      "subtitle": "Yetkili satıcı güvencesi ve uzun SKT kontrolü",
+      "body": [
+        "Petlebi.com’da satışa sunulan tüm kedi, köpek, akvaryum, kuş ve kemirgen ürünleri doğrudan resmi distribütörlerden faturalı olarak tedarik edilir.",
+        "Her ürün sayfasında net Son Kullanma Tarihi (SKT) bilgisi şeffaf biçimde paylaşılır. Depolarımız düzenli olarak iklimlendirme ve hijyen kontrollerinden geçirilir."
+      ]
+    },
+    "teslimat-kosullari": {
+      "title": "Teslimat Koşulları",
+      "subtitle": "Özenli paketleme ve hızlı gönderim",
+      "body": [
+        "999 TL ve üzeri tüm siparişlerde kargo ücretsizdir. 999 TL altı siparişlerde sabit 79 TL kargo ücreti uygulanır.",
+        "Ağır mama paketleri ve kedi kumları darbelere dayanıklı çift oluklu özel Petlebi kolileriyle gönderilir."
+      ]
+    },
+    "garanti-ve-iade": {
+      "title": "Garanti ve İade Süreci",
+      "subtitle": "14 gün içinde ücretsiz kolay iade",
+      "body": [
+        "Siparişinizi teslim aldığınız tarihten itibaren 14 gün içerisinde Hesabım > Siparişlerim sayfasından ücretsiz iade kodu oluşturabilirsiniz.",
+        "Kargoda hasar gören paketler için müşteri hizmetlerimiz aynı gün yenisini sevk eder."
+      ]
+    },
+    "iletisim": {
+      "title": "İletişim",
+      "subtitle": "Müşteri Hizmetleri: 0850 255 10 01 (Pazartesi - Cumartesi 09:00 - 18:00)",
+      "body": [
+        "Ünvan: PETLEBİ EVCİL HAYVAN ÜRÜNLERİ PAZ. SAN. TİC. LTD. ŞTİ.",
+        "Adres: Osmangazi / Bursa, Türkiye",
+        "E-posta: destek@petlebi.com | Çağrı Merkezi: 0850 255 10 01"
+      ]
+    }
+  },
+  "footerAssets": {
+    "googlePlay": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjIiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyMiAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IlZlY3RvciI+CjxwYXRoIGQ9Ik0xMC4yNzMgMTEuNDYwNEwwLjA5Mzc1IDIyLjAwNTRDMC4wOTQxMzI0IDIyLjAwNzYgMC4wOTQ4OTcyIDIyLjAwOTQgMC4wOTUyNzk3IDIyLjAxMTZDMC40MDc0NDkgMjMuMTU2NiAxLjQ3ODk2IDIzLjk5OTggMi43NTA2OCAyMy45OTk4QzMuMjU5MDUgMjMuOTk5OCAzLjczNjM0IDIzLjg2NTYgNC4xNDU2NSAyMy42MzAxTDQuMTc4MTUgMjMuNjExNUwxNS42MzYyIDE3LjE1ODNMMTAuMjczIDExLjQ2MDRaIiBmaWxsPSIjRUE0MzM1Ii8+CjxwYXRoIGQ9Ik0yMC41Njg2IDkuNjYzNjVMMjAuNTU4OSA5LjY1NzExTDE1LjYxMjEgNi44NTgyTDEwLjAzOTEgMTEuNjk4NUwxNS42MzE1IDE3LjE1NjFMMjAuNTUyMiAxNC4zODVDMjEuNDE0OSAxMy45MzA1IDIyLjAwMDUgMTMuMDQyOCAyMi4wMDA1IDEyLjAxOTJDMjIuMDAwNSAxMS4wMDMgMjEuNDIyNyAxMC4xMTk3IDIwLjU2ODYgOS42NjM2NVoiIGZpbGw9IiNGQkJDMDQiLz4KPHBhdGggZD0iTTAuMDkzMzU0OCAxLjk5MTczQzAuMDMyMTYzNyAyLjIxMTk2IDAgMi40NDI2NSAwIDIuNjgyMlYyMS4zMTU3QzAgMjEuNTU0OCAwLjAzMTc5NDEgMjEuNzg2IDAuMDkzNzUgMjIuMDA1NEwxMC42MjMzIDExLjczMDVMMC4wOTMzNTQ4IDEuOTkxNzNaIiBmaWxsPSIjNDI4NUY0Ii8+CjxwYXRoIGQ9Ik0xMC4zNDg0IDEyLjAwMTVMMTUuNjE3MSA2Ljg2MDU1TDQuMTcyMTMgMC4zODQwMjhDMy43NTYxMyAwLjE0MDgzOSAzLjI3MDYyIDAuMDAwNDg4MjgxIDIuNzUxMDcgMC4wMDA0ODgyODFDMS40NzkzNCAwLjAwMDQ4ODI4MSAwLjQwNTYyIDAuODQ1MzA5IDAuMDkzMzU0OCAxLjk5MTczQzAuMDkyOTcyMyAxLjk5Mjg1IDAuMDkzNzUgMS45OTM0MSAwLjA5Mzc1IDEuOTk0NDNMMTAuMzQ4NCAxMi4wMDE1WiIgZmlsbD0iIzM0QTg1MyIvPgo8L2c+Cjwvc3ZnPgo=",
+    "appStore": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyMCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgaWQ9IiYjNjA7R3JvdXAmIzYyOyI+CjxnIGlkPSJWZWN0b3IiPgo8cGF0aCBkPSJNMTYuNjE2OSAxMi42NDE4QzE2LjYyODkgMTEuNzEyIDE2Ljg3NTkgMTAuODAwNCAxNy4zMzQ5IDkuOTkxNjRDMTcuNzkzOSA5LjE4MjkzIDE4LjQ1IDguNTAzNDcgMTkuMjQyMSA4LjAxNjQ2QzE4LjczODkgNy4yOTc3NiAxOC4wNzUgNi43MDYyOSAxNy4zMDMyIDYuMjg5MDRDMTYuNTMxNCA1Ljg3MTc5IDE1LjY3MjkgNS42NDAyNiAxNC43OTYgNS42MTI4MkMxMi45MjUzIDUuNDE2NDYgMTEuMTExOCA2LjczMjIgMTAuMTU4NSA2LjczMjJDOS4xODY4MyA2LjczMjIgNy43MTkxNCA1LjYzMjMyIDYuMTM4NjggNS42NjQ4M0M1LjExNjM5IDUuNjk3ODYgNC4xMjAxIDUuOTk1MTMgMy4yNDY4NiA2LjUyNzY4QzIuMzczNjMgNy4wNjAyNCAxLjY1MzIzIDcuODA5OTEgMS4xNTU4NyA4LjcwMzY2Qy0wLjk5ODU0NCAxMi40MzM4IDAuNjA4NDU4IDE3LjkxNTggMi42NzIyNCAyMC45MzFDMy43MDQ4MSAyMi40MDc0IDQuOTExNTYgMjQuMDU2NiA2LjQ5MDYxIDIzLjk5ODFDOC4wMzU3OSAyMy45MzQgOC42MTI4OCAyMy4wMTI4IDEwLjQ3OCAyMy4wMTI4QzEyLjMyNTkgMjMuMDEyOCAxMi44NjczIDIzLjk5ODEgMTQuNDc4NCAyMy45NjFDMTYuMTM2NCAyMy45MzQgMTcuMTgxMSAyMi40NzggMTguMTc3NCAyMC45ODc1QzE4LjkxOTMgMTkuOTM1NSAxOS40OTAyIDE4Ljc3MjggMTkuODY4OSAxNy41NDI1QzE4LjkwNTcgMTcuMTM1MSAxOC4wODM2IDE2LjQ1MzEgMTcuNTA1MyAxNS41ODE2QzE2LjkyNyAxNC43MTAyIDE2LjYxODEgMTMuNjg3NyAxNi42MTY5IDEyLjY0MThaIiBmaWxsPSIjMUExQTFBIi8+CjxwYXRoIGQ9Ik0xMy41NzU1IDMuODg4NTRDMTQuNDc5NSAyLjgwMzI4IDE0LjkyNDkgMS40MDgzNSAxNC44MTcgMEMxMy40MzU5IDAuMTQ1MDY0IDEyLjE2MDEgMC44MDUxNzEgMTEuMjQzOCAxLjg0ODc5QzEwLjc5NTggMi4zNTg2MyAxMC40NTI3IDIuOTUxNzYgMTAuMjM0MSAzLjU5NDI4QzEwLjAxNTUgNC4yMzY4IDkuOTI1NjYgNC45MTYxMSA5Ljk2OTczIDUuNTkzMzdDMTAuNjYwNiA1LjYwMDQ4IDExLjM0NCA1LjQ1MDc0IDExLjk2ODYgNS4xNTU0NEMxMi41OTMxIDQuODYwMTQgMTMuMTQyNiA0LjQyNjk2IDEzLjU3NTUgMy44ODg1NFoiIGZpbGw9IiMxQTFBMUEiLz4KPC9nPgo8L2c+Cjwvc3ZnPgo=",
+    "visa": "data:image/png;base64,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",
+    "mastercard": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAWCAYAAACyjt6wAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAMGSURBVHgBxVdNSFRRFP7uzPhTZI5lodmPJeGisBIi7NcgEgr6oVVQpmIRtYgioSBCiahNFBG0KVpEQata1KZFtCmibFGWQRoZBWmmpmn+zbzXd32Pcph33zszLfrge/fde86775vz7jn3joIQNqJRhMIHYYWq2F0MhRkc/EHLO0DdAsbuKvT3TfheRRGyUU/7Vnbn0zeHbRfbFo7dUbW4LX2vkjjZmHkICJ3lbdTHqxch1YTr3YXsnIA/OhDHHlWPJ/hXgTZmnWFzKsgPmTawmQEtjwELIUGckzeoOlxEugJtzD7NaxMkWDcALBp17kvIeZAhhgq1H8+QqkCuuWIg8p4uGQhCyQiw9mfirKvIbARD4QNftpTrcsTLHDI/mdEoEqexZDixz6+Nz5DBZrwt1JjMPgKxCRLkxoG8WPL4N4hhK+ww2TwFDiO6gE0RJIjGvMfHyRGIoBRKTTZPgdmZKhdSZFpmWxwiWCwVJpv3Jx7LGIIUlk8hEFXZCTdjrA1rcPw7pB9oMAzTW5EFEZTOZANC3nP39bN5Dgl6I4y4R6imk2FI0WoymLM4bF2DBOMU1z4lebwQqcC4GRgFqnjPTRYAY4VPwOupXBCTosguCiDFJRbpDqQq0EFkN2B++A9GKe6xm/h69yiDDDbaeT3p5+IrUKGzg996I28/Ighd3HSeTnuDZfxBki0OeIgI1pi2OJHAvyK7S3mUOg5zNPW5sBFtg2VMjkpG5gb5y9PTRjOvuyisSlUH7zfCSjV5/vxKNnMQVlkTByZYrQo9SRlvX2aRyUEFb4vppd9j8eTSrA7gLf4Dokgf5X7GoEq1j9xGriDnQm/TwBEyD06u1rlzXCE/ketdX8t9ttP1byNryJXkGLmX7CEPu888SFfgTlKXGn0i2AL9/wLQJ+xaOPmqI3ePzCfvw6lnBe4PeekKaCC3ky/IDXCWlV6HR8lj5GrykUlAUJLoP0FfSH0a/Uq+Is+5wgYmidRleTmpt0i9HrtdkS3kebKXrIZz1mZCYcgVeQEBefAbhMi509lbI+8AAAAASUVORK5CYII=",
+    "troy": "data:image/png;base64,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",
+    "trGo": "https://storage.petlebi.com/assets/image/tr-go.png",
+    "yemDeposu": "data:image/jpeg;base64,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",
+    "etid": "https://storage.petlebi.com/assets/image/etid.png",
+    "petfa": "https://storage.petlebi.com/assets/image/petfa.png"
+  },
+  "footerPopularCats45": [
+    {
+      "label": "Kedi Maması",
+      "to": "/kedi-mamasi"
+    },
+    {
+      "label": "Yavru Kedi Maması",
+      "to": "/yavru-kedi-mamasi"
+    },
+    {
+      "label": "Kısırlaştırılmış Kedi Maması",
+      "to": "/kisirlastirilmis-kedi-mamasi"
+    },
+    {
+      "label": "Yetişkin Kedi Maması",
+      "to": "/yetiskin-kedi-mamasi"
+    },
+    {
+      "label": "Kedi Kumu",
+      "to": "/kedi-kumu"
+    },
+    {
+      "label": "Kedi Konservesi & Yaş Mama",
+      "to": "/kedi-konserve-mamasi"
+    },
+    {
+      "label": "Kedi Ödül Maması",
+      "to": "/kedi-odul-mamasi"
+    },
+    {
+      "label": "Kedi Taşıma Çantası",
+      "to": "/kedi-tasima-cantasi"
+    },
+    {
+      "label": "Kedi Oyuncakları",
+      "to": "/kedi-oyuncaklari"
+    },
+    {
+      "label": "Kedi Tuvaleti",
+      "to": "/kedi-tuvaleti"
+    },
+    {
+      "label": "Kedi Tırmalama Tahtası",
+      "to": "/kedi-tirmalama-tahtasi"
+    },
+    {
+      "label": "Kedi Su Pınarı",
+      "to": "/arama?q=otomatik%20kedi%20mama%20ve%20su%20kabi"
+    },
+    {
+      "label": "Bentonit Kedi Kumu",
+      "to": "/dogal-kedi-kumu"
+    },
+    {
+      "label": "Kedi Krema Ödülü",
+      "to": "/kedi-sivi-odulu"
+    },
+    {
+      "label": "Köpek Krema Ödülü",
+      "to": "/kopek-sivi-oduller"
+    },
+    {
+      "label": "Kedi Mama ve Su Kabı",
+      "to": "/kedi-mama-ve-su-kabi"
+    },
+    {
+      "label": "Kedi Kumu Koku Giderici",
+      "to": "/kedi-kumu-koku-gidericiler"
+    },
+    {
+      "label": "Kedi Vitamini",
+      "to": "/kedi-vitamin-ve-ek-besinleri"
+    },
+    {
+      "label": "Kedi Tasması",
+      "to": "/kedi-tasmasi"
+    },
+    {
+      "label": "Kedi Yatağı",
+      "to": "/kedi-yataklari"
+    },
+    {
+      "label": "Kedi Tarağı",
+      "to": "/kedi-tarak-ve-fircalari"
+    },
+    {
+      "label": "Kedi Otu",
+      "to": "/kedi-otu"
+    },
+    {
+      "label": "Kedi Evi",
+      "to": "/kedi-evi"
+    },
+    {
+      "label": "Kedi Şampuanı",
+      "to": "/kedi-sampuani"
+    },
+    {
+      "label": "Kedi Maltı",
+      "to": "/kedi-macun-odulleri"
+    },
+    {
+      "label": "Buharlı Kedi Tarağı",
+      "to": "/kedi-tarak-ve-fircalari"
+    },
+    {
+      "label": "Köpek Maması",
+      "to": "/kopek-mamasi"
+    },
+    {
+      "label": "Yavru Köpek Maması",
+      "to": "/yavru-kopek-mamasi"
+    },
+    {
+      "label": "Yaşlı Kedi Maması",
+      "to": "/yasli-kedi-mamasi"
+    },
+    {
+      "label": "Yaşlı Köpek Maması",
+      "to": "/yasli-kopek-mamasi"
+    },
+    {
+      "label": "Yetişkin Köpek Maması",
+      "to": "/yetiskin-kopek-mamasi"
+    },
+    {
+      "label": "Köpek Konservesi & Yaş Mama",
+      "to": "/kopek-konserve-mamasi"
+    },
+    {
+      "label": "Köpek Ödül Maması",
+      "to": "/kopek-odul-mamasi"
+    },
+    {
+      "label": "Köpek Taşıma Çantası",
+      "to": "/kopek-tasima-cantasi"
+    },
+    {
+      "label": "Köpek Oyuncakları",
+      "to": "/kopek-oyuncaklari"
+    },
+    {
+      "label": "Köpek Mama Kabı",
+      "to": "/kopek-mama-ve-su-kabi"
+    },
+    {
+      "label": "Köpek Tasması",
+      "to": "/kopek-tasmalari-kayislari"
+    },
+    {
+      "label": "Köpek Yatağı",
+      "to": "/kopek-yataklari"
+    },
+    {
+      "label": "Köpek Şampuanı",
+      "to": "/kopek-sampuani"
+    },
+    {
+      "label": "Kuş Yemleri",
+      "to": "/kus-yemleri"
+    },
+    {
+      "label": "Muhabbet Kuşu Yemi",
+      "to": "/muhabbet-kusu-yemi"
+    },
+    {
+      "label": "Muhabbet Kuşu Oyuncakları",
+      "to": "/kus-oyuncaklari"
+    },
+    {
+      "label": "Veteriner Kedi Maması",
+      "to": "/kedi-veteriner-diyet-mamasi"
+    },
+    {
+      "label": "Veteriner Köpek Maması",
+      "to": "/kopek-veteriner-diyet-mamasi"
+    },
+    {
+      "label": "Kedi Lolipop Ödülü",
+      "to": "/kedi-lolipopu"
+    }
+  ],
+  "footerPopularBrands15": [
+    {
+      "label": "Pro Plan",
+      "to": "/kedi-mamasi?marka=pro-plan"
+    },
+    {
+      "label": "Royal Canin",
+      "to": "/kedi-mamasi?marka=royal-canin"
+    },
+    {
+      "label": "Hill's",
+      "to": "/kedi-mamasi?marka=hills"
+    },
+    {
+      "label": "N&D",
+      "to": "/kedi-mamasi?marka=nd-farmina"
+    },
+    {
+      "label": "Acana",
+      "to": "/kedi-mamasi?marka=acana"
+    },
+    {
+      "label": "Brit Care",
+      "to": "/kedi-mamasi?marka=brit-care"
+    },
+    {
+      "label": "Felicia",
+      "to": "/kedi-mamasi?marka=felicia"
+    },
+    {
+      "label": "Reflex",
+      "to": "/kedi-mamasi?marka=reflex-plus"
+    },
+    {
+      "label": "Advance",
+      "to": "/kedi-mamasi?marka=advance"
+    },
+    {
+      "label": "Orijen",
+      "to": "/kedi-mamasi?marka=orijen"
+    },
+    {
+      "label": "Wanpy",
+      "to": "/kedi-mamasi?marka=wanpy"
+    },
+    {
+      "label": "Me-O",
+      "to": "/kedi-mamasi?marka=me-o"
+    },
+    {
+      "label": "Ever Clean",
+      "to": "/kedi-mamasi?marka=ever-clean"
+    },
+    {
+      "label": "Proline",
+      "to": "/arama?q=pro%20line"
+    },
+    {
+      "label": "Felix",
+      "to": "/kedi-mamasi?marka=felix"
+    }
+  ],
+  "footerPopularTerms29": [
+    {
+      "label": "Pro Plan Kedi Maması",
+      "to": "/arama?q=Pro%20Plan%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Royal Canin Kedi Maması",
+      "to": "/arama?q=Royal%20Canin%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Hill's Kedi Maması",
+      "to": "/arama?q=Hill's%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "N&D Kedi Maması",
+      "to": "/arama?q=N%26D%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Acana Kedi Maması",
+      "to": "/arama?q=Acana%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Brit Care Kedi Maması",
+      "to": "/arama?q=Brit%20Care%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Felicia Kedi Maması",
+      "to": "/arama?q=Felicia%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Reflex Kedi Maması",
+      "to": "/arama?q=Reflex%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Orijen Kedi Maması",
+      "to": "/arama?q=Orijen%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Pro Plan Kısırlaştırılmış Kedi Maması",
+      "to": "/arama?q=Pro%20Plan%20K%C4%B1s%C4%B1rla%C5%9Ft%C4%B1r%C4%B1lm%C4%B1%C5%9F%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Royal Canin Kısırlaştırılmış Kedi Maması",
+      "to": "/arama?q=Royal%20Canin%20K%C4%B1s%C4%B1rla%C5%9Ft%C4%B1r%C4%B1lm%C4%B1%C5%9F%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Hill's Kısırlaştırılmış Kedi Maması",
+      "to": "/arama?q=Hill's%20K%C4%B1s%C4%B1rla%C5%9Ft%C4%B1r%C4%B1lm%C4%B1%C5%9F%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "N&D Kısırlaştırılmış Kedi Maması",
+      "to": "/arama?q=N%26D%20K%C4%B1s%C4%B1rla%C5%9Ft%C4%B1r%C4%B1lm%C4%B1%C5%9F%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Wanpy Kedi Ödülü",
+      "to": "/arama?q=Wanpy%20Kedi%20%C3%96d%C3%BCl%C3%BC"
+    },
+    {
+      "label": "Felix Yaş Kedi Maması",
+      "to": "/arama?q=Felix%20Ya%C5%9F%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Pro Choice Kedi Maması",
+      "to": "/arama?q=Pro%20Choice%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Pro Plan Köpek Maması",
+      "to": "/arama?q=Pro%20Plan%20K%C3%B6pek%20Mamas%C4%B1"
+    },
+    {
+      "label": "Royal Canin Köpek Maması",
+      "to": "/arama?q=Royal%20Canin%20K%C3%B6pek%20Mamas%C4%B1"
+    },
+    {
+      "label": "Hill's Köpek Maması",
+      "to": "/arama?q=Hill's%20K%C3%B6pek%20Mamas%C4%B1"
+    },
+    {
+      "label": "N&D Köpek Maması",
+      "to": "/arama?q=N%26D%20K%C3%B6pek%20Mamas%C4%B1"
+    },
+    {
+      "label": "Acana Köpek Maması",
+      "to": "/arama?q=Acana%20K%C3%B6pek%20Mamas%C4%B1"
+    },
+    {
+      "label": "Brit Care Köpek Maması",
+      "to": "/arama?q=Brit%20Care%20K%C3%B6pek%20Mamas%C4%B1"
+    },
+    {
+      "label": "Felicia Köpek Maması",
+      "to": "/arama?q=Felicia%20K%C3%B6pek%20Mamas%C4%B1"
+    },
+    {
+      "label": "Reflex Köpek Maması",
+      "to": "/arama?q=Reflex%20K%C3%B6pek%20Mamas%C4%B1"
+    },
+    {
+      "label": "Orijen Köpek Maması",
+      "to": "/arama?q=Orijen%20K%C3%B6pek%20Mamas%C4%B1"
+    },
+    {
+      "label": "Pro Plan Yavru Kedi Maması",
+      "to": "/arama?q=Pro%20Plan%20Yavru%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Royal Canin Yavru Kedi Maması",
+      "to": "/arama?q=Royal%20Canin%20Yavru%20Kedi%20Mamas%C4%B1"
+    },
+    {
+      "label": "Me-O Kedi Ödülü",
+      "to": "/arama?q=Me-O%20Kedi%20%C3%96d%C3%BCl%C3%BC"
+    },
+    {
+      "label": "Ever Clean Kedi Kumu",
+      "to": "/arama?q=Ever%20Clean%20Kedi%20Kumu"
+    }
+  ]
+}
