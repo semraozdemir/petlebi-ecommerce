@@ -11,21 +11,46 @@
 
       <div class="ptlb-cart-row__badges">
         <AppBadge v-if="savings > 0" variant="gain">Kazancın {{ formatPrice(savings) }}</AppBadge>
-        <AppBadge v-if="item.cartDiscountPercent" variant="fast-delivery">
-          Sepette %{{ item.cartDiscountPercent }} indirimli
+        <AppBadge v-if="discountPercent > 0" variant="fast-delivery">
+          Sepette %{{ discountPercent }} indirimli
         </AppBadge>
       </div>
 
       <div class="ptlb-cart-row__actions">
-        <QuantityStepper
-          :model-value="item.qty"
-          size="sm"
-          @update:model-value="$emit('update-qty', $event)"
-        />
+        <div class="ptlb-cart-row__stepper" role="group" aria-label="Adet seçici">
+          <button
+            type="button"
+            class="ptlb-cart-row__step-btn"
+            :disabled="item.qty <= 1"
+            aria-label="Azalt"
+            @click="$emit('update-qty', item.qty - 1)"
+          >
+            <AppIcon name="minus" :size="13" />
+          </button>
+          <span class="ptlb-cart-row__step-val">{{ item.qty }}</span>
+          <button
+            type="button"
+            class="ptlb-cart-row__step-btn"
+            :disabled="item.qty >= 20"
+            aria-label="Artır"
+            @click="$emit('update-qty', item.qty + 1)"
+          >
+            <AppIcon name="plus" :size="13" />
+          </button>
+        </div>
         <button type="button" class="ptlb-cart-row__del" @click="$emit('remove')">
           <AppIcon name="trash" :size="15" /> Sil
         </button>
-        <FavoriteButton :active="isFavorite" @toggle="$emit('toggle-favorite', item.id)" />
+        <button
+          type="button"
+          class="ptlb-cart-row__fav"
+          :class="{ 'is-active': isFavorite }"
+          :aria-label="isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'"
+          :title="isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'"
+          @click="$emit('toggle-favorite', item.id)"
+        >
+          <AppIcon :name="isFavorite ? 'heart-filled' : 'heart'" :size="15" />
+        </button>
       </div>
     </div>
 
@@ -44,8 +69,6 @@
 import { computed } from 'vue'
 import AppBadge from '~/components/atoms/AppBadge.vue'
 import AppIcon from '~/components/atoms/AppIcon.vue'
-import QuantityStepper from './QuantityStepper.vue'
-import FavoriteButton from './FavoriteButton.vue'
 import type { CartItem } from '~/types'
 import { formatPrice } from '~/utils/formatters'
 
@@ -68,6 +91,13 @@ defineEmits<{
 const savings = computed<number>(() => {
   const diff = (props.item.oldPrice || props.item.price) - props.item.price
   return diff > 0 ? diff * props.item.qty : 0
+})
+
+const discountPercent = computed<number>(() => {
+  if (props.item.oldPrice && props.item.oldPrice > props.item.price) {
+    return Math.max(1, Math.round(((props.item.oldPrice - props.item.price) / props.item.oldPrice) * 100))
+  }
+  return props.item.cartDiscountPercent || 0
 })
 </script>
 
@@ -121,6 +151,56 @@ const savings = computed<number>(() => {
   align-items: center;
   gap: 12px;
   margin-top: 2px;
+}
+.ptlb-cart-row__stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--ptlb-soft-gray-3);
+  border-radius: var(--ptlb-radius-pill);
+  background: var(--ptlb-white);
+  overflow: hidden;
+  height: 30px;
+}
+.ptlb-cart-row__step-btn {
+  width: 28px;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ptlb-body-color);
+  transition: background-color var(--ptlb-transition-fast), color var(--ptlb-transition-fast);
+}
+.ptlb-cart-row__step-btn:hover:not(:disabled) {
+  background: var(--ptlb-soft-gray-1);
+  color: var(--ptlb-primary);
+}
+.ptlb-cart-row__step-btn:disabled {
+  color: var(--ptlb-gray);
+  cursor: not-allowed;
+}
+.ptlb-cart-row__step-val {
+  min-width: 26px;
+  text-align: center;
+  font-size: var(--ptlb-text-sm);
+  font-weight: 700;
+  color: var(--ptlb-body-color);
+}
+.ptlb-cart-row__fav {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--ptlb-white);
+  border: 1px solid var(--ptlb-soft-gray-2);
+  color: var(--ptlb-dark-gray);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--ptlb-transition-fast);
+}
+.ptlb-cart-row__fav:hover,
+.ptlb-cart-row__fav.is-active {
+  color: var(--ptlb-primary);
+  border-color: var(--ptlb-primary);
 }
 .ptlb-cart-row__del {
   display: inline-flex;

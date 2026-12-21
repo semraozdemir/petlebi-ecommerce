@@ -30,7 +30,7 @@ const activePrice = computed(() => {
   return variant ? variant.price : props.product.price;
 });
 
-const estimatedParaPuan = computed(() => ((activePrice.value * qty.value) / 200).toFixed(2));
+const estimatedParaPuan = computed(() => (activePrice.value * qty.value * 0.04).toFixed(2));
 const isFav = computed(() => favorites.isFavorite(props.product.id));
 const hasAlert = computed(() => favorites.isPriceAlertActive(props.product.id));
 
@@ -71,7 +71,7 @@ function handlePriceAlert(): void {
     <h1 class="ptlb-prod-title">{{ product.title }}</h1>
 
     <div class="ptlb-rating-bar">
-      <AppRatingStars :rating="product.rating" :count="product.reviewCount" :show-score="true" />
+      <AppRatingStars :rating="product.rating" :review-count="product.reviewCount" :show-score="true" />
       <span class="ptlb-sku">Stok Kodu: {{ product.sku || `PTL-${product.id}` }}</span>
     </div>
 
@@ -79,7 +79,8 @@ function handlePriceAlert(): void {
       <AppPrice
         :price="activePrice"
         :old-price="product.oldPrice"
-        :discount-percent="product.cartDiscountPercent"
+        :cart-discount-percent="product.cartDiscountPercent"
+        :show-discount-badge="true"
         size="lg"
       />
       <div v-if="product.lowestPriceNote" class="ptlb-lowest-note">

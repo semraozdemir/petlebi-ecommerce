@@ -33,6 +33,22 @@ function normalizeCouponCode(raw: string): string {
     .toUpperCase()
 }
 
+function computeDiscountPct(price: number, oldPrice?: number | null, fallback = 0): number {
+  if (oldPrice && oldPrice > price) {
+    return Math.max(1, Math.round(((oldPrice - price) / oldPrice) * 100))
+  }
+  return oldPrice !== undefined ? 0 : fallback
+}
+
+function normalizeCartItem(item: CartItem): CartItem {
+  const safeOldPrice = item.oldPrice && item.oldPrice > item.price ? item.oldPrice : item.price
+  return {
+    ...item,
+    oldPrice: safeOldPrice,
+    cartDiscountPercent: computeDiscountPct(item.price, item.oldPrice, item.cartDiscountPercent || 0)
+  }
+}
+
 export const useCartStore = defineStore('cart', () => {
   const items = ref<CartItem[]>([])
   const couponCode = ref<string>('')
@@ -67,7 +83,8 @@ export const useCartStore = defineStore('cart', () => {
       if (raw) {
         const parsed = JSON.parse(raw) as unknown
         if (Array.isArray(parsed)) {
-          items.value = parsed as CartItem[]
+          items.value = (parsed as CartItem[]).map(normalizeCartItem)
+          localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(items.value))
         }
       }
       const savedCoupon = localStorage.getItem(COUPON_STORAGE_KEY)
@@ -141,18 +158,20 @@ export const useCartStore = defineStore('cart', () => {
     if (existing) {
       existing.qty += qty
     } else {
-      items.value.push({
-        id: product.id,
-        slug: product.slug,
-        title: product.title,
-        brand: product.brand,
-        price: product.price,
-        oldPrice: product.oldPrice || product.price,
-        cartDiscountPercent: product.cartDiscountPercent || 0,
-        image: product.image,
-        weightLabel: product.weightLabel,
-        qty
-      })
+      items.value.push(
+        normalizeCartItem({
+          id: product.id,
+          slug: product.slug,
+          title: product.title,
+          brand: product.brand,
+          price: product.price,
+          oldPrice: product.oldPrice || product.price,
+          cartDiscountPercent: product.cartDiscountPercent || 0,
+          image: product.image,
+          weightLabel: product.weightLabel,
+          qty
+        })
+      )
     }
     lastAddedItem.value = {
       id: product.id,
@@ -231,7 +250,7 @@ export const useCartStore = defineStore('cart', () => {
   }
 
   function setItemsFromCloud(remoteItems: CartItem[]): void {
-    items.value = remoteItems
+    items.value = remoteItems.map(normalizeCartItem)
     if (!import.meta.client) return
     try {
       localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(items.value))
