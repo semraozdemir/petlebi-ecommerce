@@ -61,3 +61,13 @@ Bu günlük, dönem projesi kapsamında yapay zekâ aracı ile yürütülen geli
 - **İstem / Görev:** Eski Vite `src/` artıklarının temizlenmesi, `nuxt build` ve `nuxt generate` ile Express API uç noktalarının test edilmesi.
 - **Üretilen Çıktı:** Temiz Nuxt 3 dizin yapısı, `.output` SSR ve `.output/public` statik çıktıları.
 - **Değerlendirme ve Düzeltme:** Tüm kontrol listesi maddeleri tek tek doğrulanarak belgeler güncellendi.
+
+## Kayıt 13 — Git Kurulumu, 56 Parçalı Commit ve GitHub Deposu Yayını
+- **İstem / Görev:** `.gitignore` denetimi (`.env` ve `.vscode/` hariç), en az 50 anlamlı commit kuralına uygun parçalı Git geçmişi oluşturma ve GitHub'a yükleme.
+- **Üretilen Çıktı:** `https://github.com/semraozdemir/petlebi-ecommerce` deposuna `main` dalında 56 anlamlı commit ile temiz yükleme.
+- **Değerlendirme ve Düzeltme:** İlk `user.email` ayarındaki yazım hatası ve depo adındaki tire farkı push öncesinde yakalanarak düzeltildi; OneDrive eşitlemesiyle geri gelen eski Vite dosyaları temizlendi.
+
+## Kayıt 14 — Görsel Kapsamı, Firestore Çift Yönlü Senkronizasyon ve SEO Denetimi
+- **İstem / Görev:** Öğretim üyesinin hedef site görsellerine dair düzeltmesi sonrasında tüm gereksinimlerin yeniden taranması ve eksiklerin giderilmesi.
+- **Üretilen Çıktı:** Mega menü için `374` kategori görseli (`MEGA_MENU_ITEM_IMAGES` ve `categories.json`) dolduruldu; `useFirebaseDb.ts` ve `stores/auth.ts` üzerinden 6 Firestore koleksiyonunun (`users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`) oturum açılışında tam okunması ve Türkçe Auth hata mesajları eklendi; ücretsiz kargo (`999 TL`) ve kupon ipucu (`PATI10`) tutarsızlıkları giderildi; tüm herkese açık SSR/SSG sayfalarına Open Graph etiketleri eklendi.
+- **Değerlendirme ve Düzeltme:** `npm run typecheck`, `npm run build` ve `npm run generate` tekrar çalıştırılarak sıfır hata doğrulandı.

@@ -1,22 +1,24 @@
 # Petlebi.com E-Ticaret Web Uygulaması (Nuxt 3 + TypeScript + Pinia + Express + Firebase)
 
-## 1. Seçilen Site ve Gerekçe
-Bu proje, **Petlebi.com** evcil hayvan ürünleri e-ticaret platformunu referans almaktadır. Çok seviyeli kategori hiyerarşisi (kedi, köpek, akvaryum, kuş, kemirgen), zengin ürün varyant ve filtreleme yapısı, sepet/hediye/Para Puan akışları ve topluluk modülleri (Pati Kulüp, Yuva Arayanlar) sayesinde SSR, SSG ve CSR render stratejilerini tek uygulamada bütüncül biçimde sergilemeye uygundur.
+**GitHub Deposu:** https://github.com/semraozdemir/petlebi-ecommerce
 
-## 2. Teknoloji Yığını
-- **Framework:** Nuxt 3 (`nuxt@^3.21.11`), Vue 3 (`<script setup lang="ts">`)
-- **Dil:** Katı TypeScript (`strict: true`, `noImplicitAny: true`, sıfır `any`)
-- **Durum Yönetimi:** Pinia (`@pinia/nuxt`)
-- **Mimari:** Atomic Design (`atoms` -> `molecules` -> `organisms` -> `layouts` -> `pages`)
-- **Backend / Katalog API:** Yerel Express API (`server-api/`, port `3001`)
-- **Kimlik & Veritabanı:** Firebase Authentication & Cloud Firestore (`firestore.rules`)
+## 1. Seçilen Site ve Gerekçe
+Bu proje, **Petlebi.com** evcil hayvan ürünleri e-ticaret platformunu referans almaktadır. Çok seviyeli kategori hiyerarşisi (kedi, köpek, akvaryum, kuş, kemirgen), zengin ürün varyant ve filtreleme yapısı, sepet/hediye/Para Puan akışları ve topluluk modülleri (Pati Kulüp, Yuva Arayanlar) sayesinde SSR, SSG ve CSR render stratejilerini tek uygulamada bütüncül biçimde sergilemeye uygundur. Öğretim üyesinin görsel kullanımı konusundaki açıklaması doğrultusunda katalog verilerinde hedef sitedeki ve benzer ürün/kategori görselleri eksiksiz kullanılmıştır.
+
+## 2. Teknoloji Yığını ve Sayısal Özet
+- **Framework:** Nuxt 3 (`nuxt@^3.21.11`), Vue 3 Composition API (`<script setup lang="ts">`, sıfır Options API)
+- **Dil:** Katı TypeScript (`strict: true`, `noImplicitAny: true`, sıfır açık `any`, 40+ arayüz/tip)
+- **Atomic Design:** **16** Atom · **19** Molecule · **30** Organism · **5** Layout · **33** sayfa bileşeni + `error.vue`
+- **Durum ve Mantık:** **6** Pinia store · **8** composable · **4** route middleware
+- **Backend / Katalog API:** Yerel Express API (`server-api/`, port `3001`, **15 GET uç noktası**, `1283` ürün, `373` kategori slug, `39` marka)
+- **Kimlik & Veritabanı:** Firebase Authentication & Cloud Firestore (**6 koleksiyon** + `firestore.rules`)
 
 ## 3. Kurulum ve Çalıştırma
 ```bash
 # 1. Bağımlılıkları yükleyin
 npm install --legacy-peer-deps
 
-# 2. Ortam değişkenlerini kopyalayın ve Firebase değerlerini girin (isteğe bağlı, boşken demo/localStorage modu aktiftir)
+# 2. Ortam değişkenlerini kopyalayın ve kendi Firebase proje değerlerinizi girin
 cp .env.example .env
 
 # 3. Express API (3001) + Nuxt (3000) uygulamasını birlikte başlatın
@@ -26,7 +28,7 @@ npm run dev:all
 npm run api       # http://localhost:3001/api/health
 npm run dev       # http://localhost:3000
 
-# Üretim derlemesi & statik üretim:
+# Tip kontrolü, üretim derlemesi ve statik HTML üretimi:
 npm run typecheck
 npm run build
 npm run generate
@@ -36,34 +38,40 @@ npm run generate
 ```text
 ├── assets/styles/        # Tasarım tokenları ve temel CSS (tokens.css, base.css)
 ├── components/
-│   ├── atoms/            # 16 saf atom bileşeni (AppButton, AppInput, AppIcon, AppPrice...)
-│   ├── molecules/        # 19 saf molekül bileşeni (ProductCard, CartItemRow, SearchBar...)
-│   └── organisms/        # SiteHeader, FilterSidebar, ProductCardGrid, Modals & Drawers...
-├── composables/          # 8 composable (useAuth, useCart, useProducts, useFormValidation...)
-├── layouts/              # 5 sayfa iskeleti (default, auth, checkout, account, listing)
+│   ├── atoms/            # 16 saf atom bileşeni (store/API bağımsız)
+│   ├── molecules/        # 19 saf molekül bileşeni (yalnızca props/emits)
+│   └── organisms/        # 30 organism bileşeni (Header, Footer, FilterSidebar, Modals & Drawers...)
+├── composables/          # 8 composable (useAuth, useCart, useProducts, useFormValidation, useFirebaseDb...)
+├── layouts/              # 5 sayfa iskeleti (default, listing, auth, checkout, account)
 ├── middleware/           # 4 rota koruması (auth, guest, cart-not-empty, category-alias)
-├── pages/                # SSR, CSR ve SSG sayfaları
+├── pages/                # 33 sayfa dosyası (SSR, CSR ve SSG)
 ├── plugins/              # firebase.client.ts, hydrate-stores.client.ts
-├── server-api/           # Express sunucusu ve server-api/data/*.json katalog dosyaları
+├── server-api/           # Express sunucusu (index.ts, dataStore.ts) ve server-api/data/*.json
 ├── stores/               # 6 Pinia store (ui, auth, cart, favorites, catalog, orders)
-├── types/                # Merkezi TypeScript arayüzleri
-└── utils/                # SSR-güvenli yardımcı fonksiyonlar ve navigasyon sabitleri
+├── types/                # Merkezi TypeScript arayüzleri (10 modül)
+└── utils/                # formatters.ts, productArt.ts, navAndFooter.ts, catalogConstants.ts
 ```
 
-## 5. Render Modları (`routeRules`) ve Gerekçeleri
+## 5. Kullanılan Tüm Sayfalar ve Render Modları (`routeRules`)
 
-| Rota | Render Modu | Gerekçe |
-| :--- | :--- | :--- |
-| `/` | SSR (`ssr: true`) | Vitrin ürünlerinin arama motorlarınca taranması ve hızlı ilk boyama (FCP). |
-| `/[categorySlug]` | SSR | 373 kategori sayfasının dinamik filtre/sayfalama ve SEO meta etiketleriyle sunumu. |
-| `/urun/[slug]` | SSR | Ürün detay, fiyat, stok ve Open Graph paylaşım bilgilerinin sunucuda üretilmesi. |
-| `/cok-satanlar`, `/arama` | SSR | Dinamik sorgu parametrelerine göre güncel katalog sonuçlarının anlık sunumu. |
-| `/marka/[slug]`, `/populer-markalar` | SSR | Marka sayfalarının SEO indexlenebilirliği. |
-| `/kampanyalar`, `/pati-kulup`, `/yuva-arayanlar` | SSR | Güncel kampanya, blog ve sahiplendirme ilanlarının hızlı ilk yüklenmesi. |
-| `/hakkimizda`, `/yardim`, `/iletisim`, `/gizlilik-politikasi`, `/iade-kosullari`, `/kullanim-kosullari` | SSG (`prerender: true`) | Nadiren değişen statik kurumsal sayfaların derleme sırasında HTML olarak üretilmesi. |
-| `/sepet`, `/odeme`, `/siparis-onayi/[id]` | CSR (`ssr: false`) | Kullanıcı oturumu ve tarayıcı sepet/adres durumuna bağımlı kişiselleştirilmiş akış. |
-| `/giris`, `/uye-ol`, `/sifremi-unuttum` | CSR (`ssr: false`) | Firebase Auth istemci SDK etkileşimi ve kullanıcıya özel yönlendirme. |
-| `/hesabim/**`, `/favorilerim` | CSR (`ssr: false`) | Kişisel sipariş, adres, pet profili ve favori verilerinin auth korumalı gösterimi. |
+| Grup | Sayfa / Rota (`pages/`) | Render Modu | Gerekçe |
+| :--- | :--- | :--- | :--- |
+| **Alışveriş** | `/` (`index.vue`) | SSR (`ssr: true`) | Vitrin ve kampanyaların SEO taraması ve hızlı ilk yüklemesi. |
+| **Alışveriş** | `/[categorySlug]` (`[categorySlug].vue`) | SSR | 373 kategori sayfasının filtre, sıralama, sayfalama ve SEO meta etiketleriyle sunumu. |
+| **Alışveriş** | `/cok-satanlar` (`cok-satanlar.vue`) | SSR | Çok satanlar listesinin güncel katalog verisiyle sunucuda üretilmesi. |
+| **Alışveriş** | `/arama` (`arama.vue`) | SSR | Dinamik arama sorgularının (`?q=`) anlık filtrelenip sunulması. |
+| **Alışveriş** | `/urun/[slug]` (`urun/[slug].vue`) | SSR | Ürün detay, galeri, varyant, yorumlar ve Open Graph paylaşım verileri. |
+| **Alışveriş** | `/populer-markalar` (`populer-markalar.vue`) | SSR | Marka dizininin arama motorlarınca indekslenmesi. |
+| **Alışveriş** | `/marka/[slug]` (`marka/[slug].vue`) | SSR | Marka / mağaza sayfalarının dinamik sıralama ve sayfalama ile sunumu. |
+| **Alışveriş** | `/kampanyalar` (`kampanyalar.vue`) | SSR | Aktif indirim ve banka taksit kampanyalarının sunumu. |
+| **Topluluk** | `/pati-kulup` (`pati-kulup.vue`), `/yuva-arayanlar` (`yuva-arayanlar.vue`) | SSR | Blog, soru-cevap, ırk rehberi ve sahiplendirme ilanları. |
+| **Bilgilendirme** | `/hakkimizda`, `/yardim`, `/iletisim`, `/gizlilik-politikasi`, `/iade-kosullari`, `/kullanim-kosullari` | SSG (`prerender: true`) | Nadiren değişen statik kurumsal ve yasal sayfaların build sırasında HTML olarak üretilmesi. |
+| **Satın Alma** | `/sepet`, `/alisveris/sepet`, `/odeme`, `/alisveris/odeme`, `/siparis-onayi/[id]` | CSR (`ssr: false`) | Kullanıcı sepetine, oturuma ve çok adımlı ödeme durumuna bağımlı akışlar. |
+| **Kimlik** | `/giris`, `/giris-yap`, `/uye-ol`, `/sifremi-unuttum` | CSR (`ssr: false`) | Firebase Auth istemci SDK etkileşimi ve `guest` middleware yönlendirmesi. |
+| **Hesap** | `/hesabim`, `/hesabim/index`, `/hesabim/siparislerim`, `/hesabim/siparislerim/[id]`, `/hesabim/adreslerim`, `/hesabim/favorilerim`, `/hesabim/yorumlarim`, `/favorilerim` | CSR (`ssr: false`) | Giriş korumalı (`auth` middleware) kişisel profil, adres, sipariş, favori ve değerlendirme ekranları. |
+| **Sistem** | `error.vue` | Sistem | 404 bulunamadı ve genel hata yakalama sayfası. |
+
+**Modallar ve Çekmeceler:** `MiniCartDrawer`, `MobileMenuDrawer`, `MobileFilterDrawer`, `OffcanvasDrawer` (taksit, iade, satıcı, mama danışmanı), `AddressFormModal`, `LoginModal`, `QuickViewModal`, `ToastNotification`, `CookieConsentBar`.
 
 ## 6. Express API Uç Noktaları (`http://localhost:3001/api`)
 - `GET /api/health` — Servis durumu ve kayıt sayıları
@@ -72,8 +80,8 @@ npm run generate
 - `GET /api/products` — Filtreleme (`category`, `brands`, `minPrice`, `maxPrice`, `minRating`), sıralama (`sort`) ve sayfalama (`page`, `limit`)
 - `GET /api/products/:slug` — Tekil ürün detayı
 - `GET /api/products/:slug/related` — Benzer ürünler
-- `GET /api/categories` — Tüm kategori slug'ları ve ana menü ağacı
-- `GET /api/categories/:slug` — Kategori bazlı filtreleme, sıralama, sayfalama ve alt kategori/SSS verileri
+- `GET /api/categories` — Tüm kategori slug'ları ve mega menü görsel haritası
+- `GET /api/categories/:slug` — Kategori bazlı filtreleme, sıralama, sayfalama ve SSS/SEO verileri
 - `GET /api/brands` — Marka dizini (`?q=`, `?popular=true`)
 - `GET /api/brands/:slug` — Marka mağazası ve sıralama/sayfalama destekli ürünleri
 - `GET /api/campaigns` — Kampanyalar ve taksit oranları
@@ -83,9 +91,8 @@ npm run generate
 - `GET /api/footer` — Footer popüler linkleri ve güven rozetleri
 
 ## 7. Firebase Koleksiyonları (`firestore.rules`)
-- `users`, `carts`, `favorites`, `addresses`, `orders`, `reviews`
+- `users`, `carts`, `favorites`, `addresses`, `orders`, `reviews` — Tüm koleksiyonlar kullanıcı `uid` bazlı güvenlik kurallarıyla korunur ve oturum açıldığında çift yönlü senkronize edilir.
 
-## 8. Bilinen Eksiklikler / Kullanıcı Tarafında Yapılacaklar
-- Bu ortamda `git` kurulu olmadığı için versiyon kontrolü commit geçmişi kullanıcı makinesinde oluşturulmalıdır.
-- 3–5 dakikalık ekran kaydı demo videosu teslim öncesi kullanıcı tarafından kaydedilmelidir.
-- Gerçek Firebase projesi ile test edilmek istenirse `.env.example` şablonundan `.env` oluşturulup kendi Firebase anahtarları girilmelidir (aksi halde güvenli `localStorage` demo modu çalışır).
+## 8. Bilinen Eksiklikler / Teslim Notları
+- Gerçek ödeme, kargo ve stok entegrasyonları gereksinim belgesi uyarınca simüle edilmiştir.
+- `.env` dosyası güvenlik gereği repoya dahil edilmemiştir; projeyi kendi ortamında çalıştırmak isteyenler `.env.example` dosyasını `.env` olarak kopyalayıp kendi Firebase bilgilerini girebilir (anahtar girilmezse uygulama otomatik olarak yerel demo modunda çalışır).
