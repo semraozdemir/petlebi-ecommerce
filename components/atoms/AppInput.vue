@@ -3,7 +3,7 @@
     <label v-if="label" :for="resolvedId" class="ptlb-field__label">
       {{ label }} <span v-if="required" class="ptlb-field__req">*</span>
     </label>
-    <div class="ptlb-field__wrap" :class="{ 'ptlb-field__wrap--error': Boolean(error) }">
+    <div class="ptlb-field__wrap" :class="{ 'ptlb-field__wrap--error': Boolean(error || invalid) }">
       <input
         :id="resolvedId"
         :type="computedType"
@@ -61,6 +61,7 @@ const props = withDefaults(
     placeholder?: string
     hint?: string
     error?: string
+    invalid?: boolean
     required?: boolean
     disabled?: boolean
     autocomplete?: string
@@ -73,6 +74,7 @@ const props = withDefaults(
     placeholder: '',
     hint: '',
     error: '',
+    invalid: false,
     required: false,
     disabled: false,
     autocomplete: 'off'

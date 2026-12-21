@@ -17,7 +17,12 @@ const isOpen = computed(() => ui.activeDrawer?.type === 'login');
       <button type="button" class="ptlb-lm-close" aria-label="Kapat" @click="ui.closeDrawer">
         <AppIcon name="x" :size="20" />
       </button>
-      <AuthFormCard mode="login" :redirect-to="route.fullPath" @success="ui.closeDrawer" />
+      <AuthFormCard
+        mode="login"
+        :allow-tab-switch="false"
+        :redirect-to="route.fullPath"
+        @success="ui.closeDrawer"
+      />
     </div>
   </AppModalBackdrop>
 </template>
