@@ -108,12 +108,13 @@ function handleToggleFav(productId: number): void {
 
 .ptlb-cart-grid {
   display: grid;
-  grid-template-columns: 1fr 340px;
+  grid-template-columns: minmax(0, 1fr) 340px;
   gap: 22px;
   align-items: start;
 }
 
 .ptlb-cart-left {
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 14px;

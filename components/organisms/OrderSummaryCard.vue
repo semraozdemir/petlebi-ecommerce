@@ -34,6 +34,11 @@ function handleApplyCoupon(): void {
     couponInput.value = '';
   }
 }
+
+function applyQuickCoupon(code: string): void {
+  couponInput.value = code;
+  handleApplyCoupon();
+}
 </script>
 
 <template>
@@ -66,7 +71,8 @@ function handleApplyCoupon(): void {
         <input
           v-model="couponInput"
           type="text"
-          placeholder="İndirim Kodu (Örn: PATI10)"
+          placeholder="Kupon Kodu (Örn: PATI10)"
+          aria-label="İndirim kupon kodu"
           class="ptlb-coupon-input"
         />
         <AppButton type="submit" variant="outline" size="sm">Uygula</AppButton>
@@ -74,6 +80,12 @@ function handleApplyCoupon(): void {
       <div v-else class="ptlb-applied-coupon">
         <span>Kupon: <strong>{{ cart.appliedCoupon.value.code }}</strong></span>
         <button type="button" class="ptlb-remove-coupon" @click="cart.removeCoupon">Kaldır</button>
+      </div>
+      <div v-if="!cart.appliedCoupon.value" class="ptlb-coupon-hints">
+        <span>Hızlı kodlar:</span>
+        <button type="button" class="ptlb-coupon-chip" @click="applyQuickCoupon('PATI10')">PATI10 (%10)</button>
+        <button type="button" class="ptlb-coupon-chip" @click="applyQuickCoupon('PETLEBI50')">PETLEBI50 (50 TL)</button>
+        <button type="button" class="ptlb-coupon-chip" @click="applyQuickCoupon('APP250')">APP250 (250 TL)</button>
       </div>
     </div>
 
@@ -86,7 +98,7 @@ function handleApplyCoupon(): void {
 
     <div class="ptlb-parapuan-note">
       <AppIcon name="award" :size="16" color="#78a942" />
-      <span>Bu siparişten <strong>{{ cart.paraPuanEarned.value }}</strong> Para Puan kazanacaksınız.</span>
+      <span>Bu siparişten <strong>{{ formatPrice(cart.paraPuanEarned.value) }}</strong> değerinde Para Puan kazanacaksınız.</span>
     </div>
 
     <NuxtLink v-if="ctaTo" :to="ctaTo" class="ptlb-cta-link">
@@ -144,11 +156,40 @@ function handleApplyCoupon(): void {
 
 .ptlb-coupon-input {
   flex: 1;
+  min-width: 0;
+  width: 100%;
   height: 36px;
   border: 1px solid var(--color-border);
   border-radius: 6px;
   padding: 0 10px;
   font-size: 13px;
+  background: var(--color-white);
+}
+
+.ptlb-coupon-hints {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--color-text-muted);
+}
+
+.ptlb-coupon-chip {
+  border: 1px dashed var(--color-border-strong);
+  background: var(--color-bg-soft);
+  color: var(--color-text);
+  border-radius: 4px;
+  padding: 2px 7px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ptlb-coupon-chip:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
 }
 
 .ptlb-applied-coupon {

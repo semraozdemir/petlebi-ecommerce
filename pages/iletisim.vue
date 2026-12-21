@@ -55,7 +55,7 @@ function submitContact(): void {
 
         <div class="ptlb-ci-block">
           <strong>Müşteri Hizmetleri</strong>
-          <span>0850 885 00 50 (Hafta içi 09:00 - 18:00)</span>
+          <span>0850 255 10 01 (Pazartesi - Cumartesi 09:00 - 18:00)</span>
         </div>
         <div class="ptlb-ci-block">
           <strong>E-posta</strong>

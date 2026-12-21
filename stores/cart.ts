@@ -5,13 +5,32 @@ import { useAuthStore } from './auth'
 import { useCatalogStore } from './catalog'
 
 const CART_STORAGE_KEY = 'petlebi_cart_v2'
+const COUPON_STORAGE_KEY = 'petlebi_coupon_v2'
 export const FREE_SHIPPING_THRESHOLD = 999
 export const STANDARD_SHIPPING_FEE = 79
 
-const VALID_COUPONS: Record<string, Coupon> = {
+const VALID_COUPONS: Record<string, Coupon & { minSubtotal?: number }> = {
   PATI10: { code: 'PATI10', type: 'percent', value: 10, label: '%10 İndirim Kuponu' },
+  PET10: { code: 'PET10', type: 'percent', value: 10, label: '%10 İndirim Kuponu' },
   PETLEBI50: { code: 'PETLEBI50', type: 'fixed', value: 50, label: '50 TL İndirim Kuponu' },
-  HOSGELDIN: { code: 'HOSGELDIN', type: 'fixed', value: 100, label: '100 TL Hoş Geldin İndirimi' }
+  HOSGELDIN: { code: 'HOSGELDIN', type: 'fixed', value: 100, label: '100 TL Hoş Geldin İndirimi' },
+  APP250: {
+    code: 'APP250',
+    type: 'fixed',
+    value: 250,
+    minSubtotal: 2000,
+    label: '2.000 TL Üzeri 250 TL İndirim'
+  }
+}
+
+function normalizeCouponCode(raw: string): string {
+  return String(raw || '')
+    .trim()
+    .replace(/\s+/g, '')
+    .replace(/İ/g, 'I')
+    .replace(/ı/g, 'I')
+    .replace(/i/g, 'I')
+    .toUpperCase()
 }
 
 export const useCartStore = defineStore('cart', () => {
@@ -26,6 +45,11 @@ export const useCartStore = defineStore('cart', () => {
     if (!import.meta.client) return
     try {
       localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(items.value))
+      if (appliedCoupon.value) {
+        localStorage.setItem(COUPON_STORAGE_KEY, appliedCoupon.value.code)
+      } else {
+        localStorage.removeItem(COUPON_STORAGE_KEY)
+      }
     } catch {
       // ignore
     }
@@ -44,6 +68,15 @@ export const useCartStore = defineStore('cart', () => {
         const parsed = JSON.parse(raw) as unknown
         if (Array.isArray(parsed)) {
           items.value = parsed as CartItem[]
+        }
+      }
+      const savedCoupon = localStorage.getItem(COUPON_STORAGE_KEY)
+      if (savedCoupon) {
+        const norm = normalizeCouponCode(savedCoupon)
+        const match = VALID_COUPONS[norm]
+        if (match && (!match.minSubtotal || subtotal.value >= match.minSubtotal)) {
+          appliedCoupon.value = match
+          couponCode.value = match.code
         }
       }
     } catch {
@@ -164,19 +197,33 @@ export const useCartStore = defineStore('cart', () => {
   }
 
   function applyCoupon(code: string): CouponResult {
-    const normalized = String(code || '').trim().toUpperCase()
+    const normalized = normalizeCouponCode(code)
+    if (!normalized) {
+      return { ok: false, message: 'Lütfen bir kupon kodu girin. (Örn: PATI10, PETLEBI50, APP250)' }
+    }
     const match = VALID_COUPONS[normalized]
     if (!match) {
-      return { ok: false, message: 'Geçersiz kupon kodu. (Örnek: PATI10, PETLEBI50, HOSGELDIN)' }
+      return {
+        ok: false,
+        message: `"${normalized}" geçersiz kupon kodu. (Geçerli kodlar: PATI10, PETLEBI50, HOSGELDIN, APP250)`
+      }
+    }
+    if (match.minSubtotal && subtotal.value < match.minSubtotal) {
+      return {
+        ok: false,
+        message: `${match.code} kuponu ${match.minSubtotal.toLocaleString('tr-TR')} TL ve üzeri siparişlerde geçerlidir.`
+      }
     }
     appliedCoupon.value = match
     couponCode.value = normalized
+    persist()
     return { ok: true, message: `${match.code} uygulandı (${match.label})!` }
   }
 
   function removeCoupon(): void {
     appliedCoupon.value = null
     couponCode.value = ''
+    persist()
   }
 
   function closeAddToCartDrawer(): void {
