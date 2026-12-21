@@ -1,8 +1,10 @@
 <script setup lang="ts">
-import { reactive, ref, watch } from 'vue';
+import { onBeforeUnmount, reactive, ref, watch } from 'vue';
 import AppButton from '~/components/atoms/AppButton.vue';
 import AppInput from '~/components/atoms/AppInput.vue';
 import AppCheckbox from '~/components/atoms/AppCheckbox.vue';
+import AppModalBackdrop from '~/components/atoms/AppModalBackdrop.vue';
+import AppIcon from '~/components/atoms/AppIcon.vue';
 import FormField from '~/components/molecules/FormField.vue';
 import { useAuth } from '~/composables/useAuth';
 import { useFormValidation } from '~/composables/useFormValidation';
@@ -48,6 +50,38 @@ const form = reactive({
 const kvkkAccepted = ref(false);
 const promoAccepted = ref(false);
 const resetSent = ref(false);
+const activeAgreement = ref<'membership' | 'kvkk' | null>(null);
+let hoverTimer: ReturnType<typeof setTimeout> | null = null;
+
+function openAgreement(kind: 'membership' | 'kvkk'): void {
+  if (hoverTimer) {
+    clearTimeout(hoverTimer);
+    hoverTimer = null;
+  }
+  activeAgreement.value = kind;
+}
+
+function scheduleOpenAgreement(kind: 'membership' | 'kvkk'): void {
+  if (hoverTimer) clearTimeout(hoverTimer);
+  hoverTimer = setTimeout(() => {
+    activeAgreement.value = kind;
+    hoverTimer = null;
+  }, 180);
+}
+
+function cancelAgreementHover(): void {
+  if (hoverTimer) {
+    clearTimeout(hoverTimer);
+    hoverTimer = null;
+  }
+}
+
+function acceptAndCloseAgreement(): void {
+  kvkkAccepted.value = true;
+  activeAgreement.value = null;
+}
+
+onBeforeUnmount(cancelAgreementHover);
 
 const { errors, clearErrors, validateAll, rules } = useFormValidation(form);
 
@@ -236,10 +270,30 @@ async function handleGoogleLogin(): Promise<void> {
         </FormField>
 
         <div v-if="currentMode === 'register'" class="ptlb-checks-col">
-          <AppCheckbox
-            v-model="kvkkAccepted"
-            label="Üyelik Sözleşmesi'ni ve KVKK Sözleşmesi'ni okudum ve kabul ediyorum."
-          />
+          <AppCheckbox v-model="kvkkAccepted">
+            <span class="ptlb-agr-text">
+              <button
+                type="button"
+                class="ptlb-agr-link"
+                @mouseenter="scheduleOpenAgreement('membership')"
+                @mouseleave="cancelAgreementHover"
+                @click.stop.prevent="openAgreement('membership')"
+              >
+                Üyelik Sözleşmesi'ni
+              </button>
+              ve
+              <button
+                type="button"
+                class="ptlb-agr-link"
+                @mouseenter="scheduleOpenAgreement('kvkk')"
+                @mouseleave="cancelAgreementHover"
+                @click.stop.prevent="openAgreement('kvkk')"
+              >
+                KVKK Sözleşmesi'ni
+              </button>
+              okudum ve kabul ediyorum.
+            </span>
+          </AppCheckbox>
           <AppCheckbox
             v-model="promoAccepted"
             label="Yenilikler, promosyonlar ve tanıtım amaçlı iletişime geçilmesine izin veriyorum."
@@ -272,6 +326,65 @@ async function handleGoogleLogin(): Promise<void> {
         Giriş ekranına dönmek için <NuxtLink to="/giris">tıklayın</NuxtLink>
       </div>
     </div>
+
+    <AppModalBackdrop :open="Boolean(activeAgreement)" @close="activeAgreement = null">
+      <div
+        v-if="activeAgreement"
+        class="ptlb-agr-modal"
+        role="dialog"
+        :aria-label="activeAgreement === 'membership' ? 'Üyelik Sözleşmesi' : 'KVKK Sözleşmesi'"
+      >
+        <div class="ptlb-agr-modal__head">
+          <h3>{{ activeAgreement === 'membership' ? 'Üyelik Sözleşmesi' : 'KVKK Aydınlatma Metni ve Sözleşmesi' }}</h3>
+          <button
+            type="button"
+            class="ptlb-agr-modal__close"
+            aria-label="Kapat"
+            @click="activeAgreement = null"
+          >
+            <AppIcon name="x" :size="20" />
+          </button>
+        </div>
+
+        <div class="ptlb-agr-modal__body">
+          <template v-if="activeAgreement === 'membership'">
+            <p>
+              İşbu Üyelik Sözleşmesi, Petlebi.com platformuna üye olan kullanıcı ile platform arasındaki hak ve yükümlülükleri düzenler.
+            </p>
+            <p>
+              Üye, kayıt sırasında paylaştığı ad, soyad, e-posta ve cep telefonu bilgilerinin doğru olduğunu; hesap güvenliğinden ve şifresinin gizliliğinden sorumlu olduğunu kabul eder.
+            </p>
+            <p>
+              Sipariş, teslimat, iade ve Para Puan koşulları hakkında detaylı bilgiye Kullanım Koşulları sayfasından ulaşabilirsiniz.
+            </p>
+          </template>
+          <template v-else>
+            <p>
+              6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca kişisel verileriniz; üyelik hesabınızın oluşturulması, siparişlerinizin hazırlanıp teslim edilmesi, faturalandırma ve müşteri destek süreçlerinin yürütülmesi amaçlarıyla işlenmektedir.
+            </p>
+            <p>
+              Verileriniz 256-bit SSL güvenliği altında korunmakta olup izniniz olmaksızın üçüncü kişilerle paylaşılmaz. KVKK kapsamındaki haklarınız için Gizlilik Politikası sayfasını inceleyebilirsiniz.
+            </p>
+          </template>
+        </div>
+
+        <div class="ptlb-agr-modal__foot">
+          <NuxtLink
+            :to="activeAgreement === 'membership' ? '/kullanim-kosullari' : '/gizlilik-politikasi'"
+            class="ptlb-agr-full-link"
+            @click="activeAgreement = null"
+          >
+            Tam Metni Sayfada Aç
+          </NuxtLink>
+          <div class="ptlb-agr-modal__btns">
+            <AppButton variant="ghost" size="sm" @click="activeAgreement = null">Kapat</AppButton>
+            <AppButton variant="primary" size="sm" @click="acceptAndCloseAgreement">
+              Okudum, Kabul Ediyorum
+            </AppButton>
+          </div>
+        </div>
+      </div>
+    </AppModalBackdrop>
   </div>
 </template>
 
@@ -378,6 +491,99 @@ async function handleGoogleLogin(): Promise<void> {
   flex-direction: column;
   gap: 8px;
   margin: 2px 0 4px;
+}
+
+.ptlb-agr-text {
+  line-height: 1.45;
+}
+
+.ptlb-agr-link {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  border: none;
+  background: none;
+  color: var(--ptlb-primary);
+  font-weight: 600;
+  font-size: inherit;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.ptlb-agr-link:hover {
+  color: var(--ptlb-primary-hover);
+}
+
+.ptlb-agr-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: min(540px, 94vw);
+  max-height: 82vh;
+  background: var(--ptlb-white);
+  border-radius: 10px;
+  box-shadow: var(--ptlb-shadow-lg);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.ptlb-agr-modal__head {
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--ptlb-soft-gray-3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ptlb-agr-modal__head h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ptlb-body-color);
+}
+
+.ptlb-agr-modal__close {
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--ptlb-muted);
+}
+
+.ptlb-agr-modal__body {
+  padding: 18px 20px;
+  overflow-y: auto;
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--ptlb-body-color);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ptlb-agr-modal__foot {
+  padding: 14px 20px;
+  border-top: 1px solid var(--ptlb-soft-gray-3);
+  background: var(--ptlb-light-gray);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ptlb-agr-full-link {
+  font-size: 12.5px;
+  color: var(--ptlb-primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.ptlb-agr-modal__btns {
+  display: flex;
+  gap: 8px;
 }
 
 .ptlb-forgot-row {
