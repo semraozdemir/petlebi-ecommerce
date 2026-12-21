@@ -12,6 +12,25 @@ import {
 } from 'firebase/auth'
 import type { Address, LoginCredentials, PetProfile, RegisterPayload, UserProfile } from '~/types'
 import type { FirebaseServices } from '~/plugins/firebase.client'
+import { useCartStore } from './cart'
+import { useFavoritesStore } from './favorites'
+import { useOrdersStore } from './orders'
+
+function formatAuthError(err: unknown, fallback: string): string {
+  const raw = err instanceof Error ? err.message : ''
+  if (raw.includes('auth/email-already-in-use')) return 'Bu e-posta adresi ile zaten kayıtlı bir hesap var.'
+  if (raw.includes('auth/invalid-credential') || raw.includes('auth/wrong-password')) {
+    return 'E-posta veya şifre hatalı.'
+  }
+  if (raw.includes('auth/user-not-found')) return 'Bu e-posta adresiyle kayıtlı kullanıcı bulunamadı.'
+  if (raw.includes('auth/weak-password')) return 'Şifreniz en az 6 karakter olmalıdır.'
+  if (raw.includes('auth/invalid-email')) return 'Lütfen geçerli bir e-posta adresi girin.'
+  if (raw.includes('auth/operation-not-allowed')) {
+    return 'Firebase Authentication panelinde E-posta/Şifre girişi etkinleştirilmemiş.'
+  }
+  if (raw.includes('auth/popup-closed-by-user')) return 'Google giriş penceresi kapatıldı.'
+  return raw || fallback
+}
 
 const AUTH_STORAGE_KEY = 'petlebi_auth_v2'
 
@@ -97,7 +116,15 @@ export const useAuthStore = defineStore('auth', () => {
       onAuthStateChanged(fb.auth, async (fbUser) => {
         if (fbUser) {
           const [firstName = 'Petlebi', ...rest] = (fbUser.displayName || 'Petlebi Üyesi').split(' ')
-          const remoteProfile = await fbDb.loadUserProfile(fbUser.uid).catch(() => null)
+          const [remoteProfile, remoteAddresses, remoteCart, remoteFavs, remoteOrders, remoteReviews] =
+            await Promise.all([
+              fbDb.loadUserProfile(fbUser.uid).catch(() => null),
+              fbDb.loadAddresses(fbUser.uid).catch(() => []),
+              fbDb.loadCart(fbUser.uid).catch(() => []),
+              fbDb.loadFavorites(fbUser.uid).catch(() => null),
+              fbDb.loadOrders(fbUser.uid).catch(() => []),
+              fbDb.loadUserReviews(fbUser.uid).catch(() => [])
+            ])
           user.value = remoteProfile || {
             uid: fbUser.uid,
             firstName,
@@ -105,8 +132,12 @@ export const useAuthStore = defineStore('auth', () => {
             email: fbUser.email || '',
             phone: fbUser.phoneNumber || '0532 555 10 01'
           }
-          const remoteAddresses = await fbDb.loadAddresses(fbUser.uid).catch(() => [])
           if (remoteAddresses.length) addresses.value = remoteAddresses
+          if (remoteCart.length) useCartStore().setItemsFromCloud(remoteCart)
+          if (remoteFavs) useFavoritesStore().setFromCloud(remoteFavs.productIds, remoteFavs.priceAlerts)
+          if (remoteOrders.length || remoteReviews.length) {
+            useOrdersStore().setFromCloud(remoteOrders, remoteReviews)
+          }
           persistLocal()
         }
       })
@@ -145,7 +176,7 @@ export const useAuthStore = defineStore('auth', () => {
       persistLocal()
       return user.value
     } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Giriş yapılamadı.'
+      const msg = formatAuthError(err, 'Giriş yapılamadı.')
       error.value = msg
       throw new Error(msg)
     } finally {
@@ -184,7 +215,7 @@ export const useAuthStore = defineStore('auth', () => {
       persistLocal()
       return user.value
     } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Google ile giriş başarısız oldu.'
+      const msg = formatAuthError(err, 'Google ile giriş başarısız oldu.')
       error.value = msg
       throw new Error(msg)
     } finally {
@@ -226,7 +257,7 @@ export const useAuthStore = defineStore('auth', () => {
       persistLocal()
       return user.value
     } catch (err) {
-      const msg = err instanceof Error ? err.message : 'Kayıt işlemi başarısız oldu.'
+      const msg = formatAuthError(err, 'Kayıt işlemi başarısız oldu.')
       error.value = msg
       throw new Error(msg)
     } finally {
@@ -243,6 +274,8 @@ export const useAuthStore = defineStore('auth', () => {
       if (fb?.configured && fb.auth) {
         await sendPasswordResetEmail(fb.auth, email)
       }
+    } catch (err) {
+      error.value = formatAuthError(err, 'Şifre sıfırlama bağlantısı gönderilemedi.')
     } finally {
       loading.value = false
     }

@@ -132,11 +132,22 @@ export const useOrdersStore = defineStore('orders', () => {
     return record
   }
 
+  function setFromCloud(remoteOrders: Order[], remoteReviews: UserReviewRecord[]): void {
+    if (remoteOrders.length) {
+      orders.value = remoteOrders
+    }
+    if (remoteReviews.length) {
+      reviews.value = remoteReviews
+    }
+    persist()
+  }
+
   return {
     orders,
     reviews,
     hydrated,
     hydrate,
+    setFromCloud,
     createOrder,
     getOrderById,
     addReview

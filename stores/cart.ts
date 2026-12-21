@@ -183,6 +183,16 @@ export const useCartStore = defineStore('cart', () => {
     addToCartDrawerOpen.value = false
   }
 
+  function setItemsFromCloud(remoteItems: CartItem[]): void {
+    items.value = remoteItems
+    if (!import.meta.client) return
+    try {
+      localStorage.setItem(CART_STORAGE_KEY, JSON.stringify(items.value))
+    } catch {
+      // ignore
+    }
+  }
+
   return {
     items,
     couponCode,
@@ -203,6 +213,7 @@ export const useCartStore = defineStore('cart', () => {
     giftItems,
     giftsTotalValue,
     hydrate,
+    setItemsFromCloud,
     addItem,
     updateQty,
     removeItem,

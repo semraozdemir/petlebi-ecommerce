@@ -43,6 +43,15 @@ export function useFirebaseDb() {
     await setDoc(doc(db, 'carts', uid), { userId: uid, items, updatedAt: new Date().toISOString() })
   }
 
+  async function loadCart(uid: string): Promise<CartItem[]> {
+    const db = getDb()
+    if (!db || !uid) return []
+    const snap = await getDoc(doc(db, 'carts', uid))
+    if (!snap.exists()) return []
+    const data = snap.data() as { items?: CartItem[] }
+    return Array.isArray(data.items) ? data.items : []
+  }
+
   async function syncFavorites(uid: string, productIds: number[], priceAlerts: number[]): Promise<void> {
     const db = getDb()
     if (!db || !uid) return
@@ -51,6 +60,18 @@ export function useFirebaseDb() {
       { userId: uid, productIds, priceAlerts, updatedAt: new Date().toISOString() },
       { merge: true }
     )
+  }
+
+  async function loadFavorites(uid: string): Promise<{ productIds: number[]; priceAlerts: number[] } | null> {
+    const db = getDb()
+    if (!db || !uid) return null
+    const snap = await getDoc(doc(db, 'favorites', uid))
+    if (!snap.exists()) return null
+    const data = snap.data() as { productIds?: number[]; priceAlerts?: number[] }
+    return {
+      productIds: Array.isArray(data.productIds) ? data.productIds : [],
+      priceAlerts: Array.isArray(data.priceAlerts) ? data.priceAlerts : []
+    }
   }
 
   async function saveAddress(uid: string, address: Address): Promise<void> {
@@ -105,7 +126,9 @@ export function useFirebaseDb() {
     saveUserProfile,
     loadUserProfile,
     syncCart,
+    loadCart,
     syncFavorites,
+    loadFavorites,
     saveAddress,
     removeAddressDoc,
     loadAddresses,

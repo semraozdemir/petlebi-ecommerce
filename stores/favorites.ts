@@ -78,12 +78,28 @@ export const useFavoritesStore = defineStore('favorites', () => {
     return true
   }
 
+  function setFromCloud(ids: number[], alerts: number[]): void {
+    favoriteIds.value = ids
+    priceAlerts.value = alerts
+    if (!import.meta.client) return
+    try {
+      const payload: StoredFavorites = {
+        favoriteIds: favoriteIds.value,
+        priceAlerts: priceAlerts.value
+      }
+      localStorage.setItem(FAVORITES_STORAGE_KEY, JSON.stringify(payload))
+    } catch {
+      // ignore
+    }
+  }
+
   return {
     favoriteIds,
     priceAlerts,
     count,
     hydrated,
     hydrate,
+    setFromCloud,
     isFavorite,
     toggleFavorite,
     isPriceAlertActive,
