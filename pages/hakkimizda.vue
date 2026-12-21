@@ -5,6 +5,9 @@ import TrustPillar from '~/components/molecules/TrustPillar.vue';
 useSeoMeta({
   title: 'Hakkımızda | Petlebi.com',
   description: "Türkiye'nin online petshop'u Petlebi.com'un kuruluş hikayesi, yetkili satıcı güvencesi ve patili dostlara desteği.",
+  ogTitle: 'Hakkımızda | Petlebi.com',
+  ogDescription: "Petlebi.com kuruluş hikayesi ve yetkili satıcı güvencesi.",
+  ogType: 'website',
 });
 
 const pillars = [

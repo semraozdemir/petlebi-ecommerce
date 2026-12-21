@@ -4,6 +4,9 @@ import BreadcrumbNav from '~/components/molecules/BreadcrumbNav.vue';
 useSeoMeta({
   title: 'Gizlilik Politikası ve KVKK | Petlebi.com',
   description: '6698 sayılı Kişisel Verilerin Korunması Kanunu aydınlatma metni ve çerez politikası.',
+  ogTitle: 'Gizlilik Politikası ve KVKK | Petlebi.com',
+  ogDescription: 'Petlebi.com KVKK aydınlatma metni ve gizlilik politikası.',
+  ogType: 'website',
 });
 </script>
 

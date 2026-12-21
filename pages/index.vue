@@ -33,6 +33,7 @@ useSeoMeta({
   ogTitle: "Petlebi.com | Türkiye'nin Online Petshop'u",
   ogDescription:
     'Evcil dostlarınız için 1200+ orijinal ürün, yetkili satıcı güvencesi ve aynı gün kargo avantajı.',
+  ogType: 'website',
 });
 
 const trustPillars = [

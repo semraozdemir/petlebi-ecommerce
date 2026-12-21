@@ -109,6 +109,12 @@ useSeoMeta({
     data.value
       ? `${data.value.title} çeşitleri, en uygun fiyatlar ve hızlı kargo ile Petlebi.com'da (${data.value.totalCount} ürün).`
       : 'Petlebi.com online petshop ürün kategorileri.',
+  ogTitle: () => (data.value ? `${data.value.title} | Petlebi.com` : 'Kategori | Petlebi.com'),
+  ogDescription: () =>
+    data.value
+      ? `${data.value.title} kategorisinde ${data.value.totalCount} orijinal ürün.`
+      : 'Petlebi.com online petshop ürün kategorileri.',
+  ogType: 'website',
 });
 
 const breadcrumbItems = computed(() => {

@@ -10,6 +10,9 @@ import { useUiStore } from '~/stores/ui';
 useSeoMeta({
   title: 'İletişim | Petlebi.com',
   description: 'Petlebi.com müşteri hizmetleri telefon, e-posta, merkez ofis adresi ve destek formu.',
+  ogTitle: 'İletişim | Petlebi.com',
+  ogDescription: 'Petlebi.com müşteri hizmetleri ve iletişim formu.',
+  ogType: 'website',
 });
 
 const ui = useUiStore();

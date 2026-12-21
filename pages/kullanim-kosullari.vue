@@ -4,6 +4,9 @@ import BreadcrumbNav from '~/components/molecules/BreadcrumbNav.vue';
 useSeoMeta({
   title: 'Kullanım Koşulları | Petlebi.com',
   description: 'Petlebi.com üyelik sözleşmesi ve web sitesi kullanım şartları.',
+  ogTitle: 'Kullanım Koşulları | Petlebi.com',
+  ogDescription: 'Petlebi.com web sitesi kullanım şartları ve üyelik sözleşmesi.',
+  ogType: 'website',
 });
 </script>
 

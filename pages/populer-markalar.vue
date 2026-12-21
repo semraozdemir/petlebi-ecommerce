@@ -19,6 +19,9 @@ const { data, pending, error, refresh } = await useAsyncData('all-brands', async
 useSeoMeta({
   title: 'Popüler Markalar | Petlebi.com',
   description: 'Petlebi.com yetkili satıcısı olduğu dünya markaları ve evcil hayvan ürünleri.',
+  ogTitle: 'Popüler Markalar | Petlebi.com',
+  ogDescription: 'Petlebi.com yetkili satıcı markaları dizini.',
+  ogType: 'website',
 });
 
 const filteredBrands = computed(() => {

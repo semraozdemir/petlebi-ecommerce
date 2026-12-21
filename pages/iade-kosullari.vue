@@ -4,6 +4,9 @@ import BreadcrumbNav from '~/components/molecules/BreadcrumbNav.vue';
 useSeoMeta({
   title: 'İptal ve İade Koşulları | Petlebi.com',
   description: 'Petlebi.com 14 gün içerisinde koşulsuz iade, değişim ve sipariş iptal prosedürü.',
+  ogTitle: 'İptal ve İade Koşulları | Petlebi.com',
+  ogDescription: '14 gün içinde kolay iade ve değişim koşulları.',
+  ogType: 'website',
 });
 </script>
 

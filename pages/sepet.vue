@@ -8,6 +8,7 @@ import CartItemRow from '~/components/molecules/CartItemRow.vue';
 import GiftItemRow from '~/components/molecules/GiftItemRow.vue';
 import OrderSummaryCard from '~/components/organisms/OrderSummaryCard.vue';
 import { useCart } from '~/composables/useCart';
+import { FREE_SHIPPING_THRESHOLD } from '~/stores/cart';
 import { useFavorites } from '~/composables/useFavorites';
 import { useUiStore } from '~/stores/ui';
 import { formatPrice } from '~/utils/formatters';
@@ -20,7 +21,7 @@ useSeoMeta({
   title: 'Sepetim | Petlebi.com',
 });
 
-const shipPercent = computed(() => Math.min(100, Math.round((cart.subtotal.value / 400) * 100)));
+const shipPercent = computed(() => Math.min(100, Math.round((cart.subtotal.value / FREE_SHIPPING_THRESHOLD) * 100)));
 
 function handleToggleFav(productId: number): void {
   const added = favorites.toggleFavorite(productId);

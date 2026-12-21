@@ -19,6 +19,9 @@ const { data, pending, error, refresh } = await useAsyncData('pati-kulup', async
 useSeoMeta({
   title: 'Pati Kulüp — Blog, Soru-Cevap ve Irk Rehberi | Petlebi.com',
   description: 'Evcil hayvan bakımı, beslenmesi ve ırk özellikleri hakkında uzman içerikler.',
+  ogTitle: 'Pati Kulüp | Petlebi.com',
+  ogDescription: 'Evcil hayvan bakımı, beslenmesi ve ırk rehberi.',
+  ogType: 'website',
 });
 </script>
 

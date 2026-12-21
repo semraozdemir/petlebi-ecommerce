@@ -37,6 +37,12 @@ useSeoMeta({
       ? `${product.value.brand} ${product.value.title} en avantajlı fiyatla Petlebi.com'da.`
       : 'Petlebi.com ürün detay sayfası.',
   ogTitle: () => (product.value ? `${product.value.title} | Petlebi.com` : 'Petlebi.com'),
+  ogDescription: () =>
+    product.value
+      ? `${product.value.brand} yetkili satıcı güvencesi ve hızlı kargo ile ${product.value.title}.`
+      : 'Petlebi.com ürün detay sayfası.',
+  ogImage: () => product.value?.image || '',
+  ogType: 'website',
 });
 
 const breadcrumbs = computed(() => {

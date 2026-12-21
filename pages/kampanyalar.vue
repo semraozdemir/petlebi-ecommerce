@@ -28,6 +28,9 @@ const { data, pending, error, refresh } = await useAsyncData('campaigns-page', a
 useSeoMeta({
   title: 'Kampanyalar ve İndirim Fırsatları | Petlebi.com',
   description: 'Kedi, köpek ve mobil uygulama özel indirim kuponları ve taksit avantajları.',
+  ogTitle: 'Kampanyalar ve İndirim Fırsatları | Petlebi.com',
+  ogDescription: 'Güncel evcil hayvan ürünleri indirimleri ve kampanyaları.',
+  ogType: 'website',
 });
 
 const visibleCampaigns = computed(() => {

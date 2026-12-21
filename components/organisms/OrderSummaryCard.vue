@@ -66,7 +66,7 @@ function handleApplyCoupon(): void {
         <input
           v-model="couponInput"
           type="text"
-          placeholder="İndirim Kodu (Örn: PET10)"
+          placeholder="İndirim Kodu (Örn: PATI10)"
           class="ptlb-coupon-input"
         />
         <AppButton type="submit" variant="outline" size="sm">Uygula</AppButton>

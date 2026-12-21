@@ -84,7 +84,7 @@ const activeTab = ref<TabKey>('desc');
       </div>
 
       <div v-else class="ptlb-desc-content">
-        <p>Saat 16:00'ya kadar verilen siparişler aynı iş günü içinde kargoya teslim edilir. 400 TL ve üzeri siparişlerde kargo ücretsizdir.</p>
+        <p>Saat 16:00'ya kadar verilen siparişler aynı iş günü içinde kargoya teslim edilir. 999 TL ve üzeri siparişlerde kargo ücretsizdir.</p>
         <p>Ambalajı açılmamış ürünleri 14 gün içerisinde koşulsuz iade edebilirsiniz.</p>
       </div>
     </div>

@@ -40,6 +40,9 @@ const { data, pending, error, refresh } = await useAsyncData(
 useSeoMeta({
   title: 'Çok Satan Ürünler | Petlebi.com',
   description: 'Petlebi.com kullanıcılarının en çok tercih ettiği kedi, köpek, kuş ve kemirgen ürünleri.',
+  ogTitle: 'Çok Satan Ürünler | Petlebi.com',
+  ogDescription: 'Petlebi.com kullanıcılarının en çok tercih ettiği evcil hayvan ürünleri.',
+  ogType: 'website',
 });
 
 const products = computed(() => data.value?.data || []);

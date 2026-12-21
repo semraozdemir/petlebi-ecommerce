@@ -7,6 +7,9 @@ import AppButton from '~/components/atoms/AppButton.vue';
 useSeoMeta({
   title: 'Yardım & Sıkça Sorulan Sorular | Petlebi.com',
   description: 'Sipariş, kargo, ödeme, Para Puan ve iade süreçleri hakkında sıkça sorulan sorular.',
+  ogTitle: 'Yardım & Sıkça Sorulan Sorular | Petlebi.com',
+  ogDescription: 'Sipariş, kargo, ödeme, Para Puan ve iade süreçleri hakkında sıkça sorulan sorular.',
+  ogType: 'website',
 });
 
 const faqs = [
@@ -20,7 +23,7 @@ const faqs = [
   },
   {
     q: 'Ücretsiz kargo alt limiti nedir?',
-    a: '400 TL ve üzeri tüm siparişlerinizde kargo ücretsizdir. 400 TL altı siparişlerde sabit kargo ücreti uygulanır.',
+    a: '999 TL ve üzeri tüm siparişlerinizde kargo ücretsizdir. 999 TL altı siparişlerde sabit kargo ücreti uygulanır.',
   },
   {
     q: 'Para Puan nasıl kazanılır ve nasıl kullanılır?',

@@ -6,6 +6,7 @@ import AppButton from '~/components/atoms/AppButton.vue';
 import AppProgressBar from '~/components/atoms/AppProgressBar.vue';
 import QuantityStepper from '~/components/molecules/QuantityStepper.vue';
 import { useCart } from '~/composables/useCart';
+import { FREE_SHIPPING_THRESHOLD } from '~/stores/cart';
 import { formatPrice } from '~/utils/formatters';
 
 const cart = useCart();
@@ -13,7 +14,7 @@ const cart = useCart();
 const isOpen = computed(() => cart.addToCartDrawerOpen.value);
 
 const shippingPercent = computed(() => {
-  const ratio = (cart.subtotal.value / 400) * 100;
+  const ratio = (cart.subtotal.value / FREE_SHIPPING_THRESHOLD) * 100;
   return Math.min(100, Math.round(ratio));
 });
 </script>

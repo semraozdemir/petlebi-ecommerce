@@ -22,6 +22,9 @@ const { data, pending, error, refresh } = await useAsyncData('adoption-list', as
 useSeoMeta({
   title: 'Yuva Arayan Dostlarımız | Petlebi.com',
   description: 'Ücretsiz sahiplendirme ilanları ile kedi ve köpek dostlarımıza sıcak bir yuva bulun.',
+  ogTitle: 'Yuva Arayanlar | Petlebi.com',
+  ogDescription: 'Ücretsiz evcil hayvan sahiplendirme ilanları.',
+  ogType: 'website',
 });
 
 const visibleListings = computed(() => {

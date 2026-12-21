@@ -44,6 +44,9 @@ const { data, pending, error, refresh } = await useAsyncData(
 useSeoMeta({
   title: () => (searchTerm.value ? `"${searchTerm.value}" Arama Sonuçları | Petlebi.com` : 'Ürün Arama | Petlebi.com'),
   description: 'Petlebi.com ürün arama sonuçları.',
+  ogTitle: () => (searchTerm.value ? `"${searchTerm.value}" Arama Sonuçları | Petlebi.com` : 'Ürün Arama | Petlebi.com'),
+  ogDescription: 'Petlebi.com ürün kataloğu arama sonuçları.',
+  ogType: 'website',
 });
 
 const products = computed(() => data.value?.data || []);

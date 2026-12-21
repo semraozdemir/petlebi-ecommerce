@@ -46,6 +46,12 @@ useSeoMeta({
     data.value
       ? `${data.value.brand.name} resmi yetkili satıcı ürünleri Petlebi.com'da.`
       : 'Petlebi.com marka mağazası.',
+  ogTitle: () => (data.value ? `${data.value.brand.name} | Petlebi.com` : 'Marka Mağazası | Petlebi.com'),
+  ogDescription: () =>
+    data.value
+      ? `${data.value.brand.name} marka ürünleri ve fiyatları.`
+      : 'Petlebi.com marka mağazası.',
+  ogType: 'website',
 });
 </script>
 

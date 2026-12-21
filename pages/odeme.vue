@@ -161,7 +161,7 @@ function completeOrder(): void {
                 <input v-model="shippingMethod" type="radio" value="standard" name="shipping" />
                 <div>
                   <strong>Standart Kargo (Yurtiçi / Aras Kargo)</strong>
-                  <p>16:00'ya kadar verilen siparişler aynı gün kargoda (400 TL üzeri ücretsiz)</p>
+                  <p>16:00'ya kadar verilen siparişler aynı gün kargoda (999 TL üzeri ücretsiz)</p>
                 </div>
               </label>
               <label class="ptlb-ship-opt" :class="{ 'is-selected': shippingMethod === 'express' }">
