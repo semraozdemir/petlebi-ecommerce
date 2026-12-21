@@ -491,11 +491,11 @@
     },
     "iletisim": {
       "title": "İletişim",
-      "subtitle": "Müşteri Hizmetleri: 0850 255 10 01 (Pazartesi - Cumartesi 09:00 - 18:00)",
+      "subtitle": "Müşteri Hizmetleri: 0850 000 00 00 (Pazartesi - Cumartesi 09:00 - 18:00 — Demo)",
       "body": [
-        "Ünvan: PETLEBİ EVCİL HAYVAN ÜRÜNLERİ PAZ. SAN. TİC. LTD. ŞTİ.",
-        "Adres: Osmangazi / Bursa, Türkiye",
-        "E-posta: destek@petlebi.com | Çağrı Merkezi: 0850 255 10 01"
+        "Ünvan: Petlebi E-Ticaret Ön Yüz Klonu (Eğitim Amaçlı Dönem Projesi)",
+        "Adres: Teknokent Mah. Kampüs Cad. No: 10 Nilüfer / Bursa",
+        "E-posta: destek@petlebi.example.com | Çağrı Merkezi: 0850 000 00 00"
       ]
     }
   },

@@ -322,7 +322,7 @@ async function handleGoogleLogin(): Promise<void> {
           <template v-if="activeAgreement === 'membership'">
             <p><strong>1. TARAFLAR</strong></p>
             <p>
-              İşbu Üyelik Sözleşmesi, www.petlebi.com alan adıyla yayın yapan Petlebi internet portalı ile siteye elektronik ortamda onay vererek üye olan kullanıcı ("ÜYE") arasında karşılıklı olarak kabul edilerek yürürlüğe girmiştir.
+              İşbu Üyelik Sözleşmesi, eğitim amaçlı geliştirilen Petlebi e-ticaret demo platformu ("PLATFORM") ile siteye elektronik ortamda onay vererek üye olan kullanıcı ("ÜYE") arasında karşılıklı olarak kabul edilerek yürürlüğe girmiştir.
             </p>
             <p><strong>2. TANIMLAR</strong></p>
             <p>

@@ -208,7 +208,7 @@ export const useAuthStore = defineStore('auth', () => {
           uid: 'demo-google-user',
           firstName: 'Semra',
           lastName: 'Yılmaz',
-          email: 'semra.demo@petlebi.com',
+          email: 'semra.demo@example.com',
           phone: '0532 555 10 01'
         }
       }

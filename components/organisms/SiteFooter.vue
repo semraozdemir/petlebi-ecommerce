@@ -102,7 +102,7 @@
 
           <div class="ptlb-footer__col">
             <h4>Müşteri Hizmetleri</h4>
-            <a href="tel:+908502551001" class="ptlb-footer__phone">0850 255 10 01</a>
+            <a href="tel:+908500000000" class="ptlb-footer__phone">0850 000 00 00</a>
             <p class="ptlb-footer__hours">Pazartesi - Cumartesi<br />09:00 - 18:00</p>
             <p class="ptlb-footer__need-help">Yardıma mı ihtiyacınız var?</p>
             <NuxtLink to="/iletisim" class="ptlb-footer__support-btn">
@@ -211,12 +211,12 @@
     <section class="ptlb-footer__copyright">
       <div class="ptlb-container ptlb-footer__copyright-inner">
         <div class="ptlb-footer__legal-left">
-          <p>PETLEBİ EVCİL HAYVAN ÜRÜNLERİ PAZ. SAN. TİC. LTD. ŞTİ. Alaşarköy Mah. 1. Alaşar Cad. No: 9 Osmangazi/Bursa</p>
-          <p>7290599225 vergi numarasıyla Uludağ Vergi Dairesi'ne bağlıdır.</p>
+          <p>PETLEBİ E-TİCARET ÖN YÜZ KLONU (Eğitim Amaçlı Dönem Projesi) — Teknokent Mah. Kampüs Cad. No: 10 Nilüfer/Bursa</p>
+          <p>0000000000 örnek vergi numarası — Ticari faaliyet yürütülmemektedir.</p>
         </div>
         <div class="ptlb-footer__legal-right">
-          <p>2014-2026 © petlebi.com</p>
-          <p>Bursa'da sevgiyle yapıldı. <span class="ptlb-heart">❤</span></p>
+          <p>2026 © Petlebi Demo Projesi</p>
+          <p>Web Programlama Dersi kapsamında sevgiyle geliştirildi. <span class="ptlb-heart">❤</span></p>
         </div>
       </div>
     </section>

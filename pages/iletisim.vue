@@ -55,15 +55,15 @@ function submitContact(): void {
 
         <div class="ptlb-ci-block">
           <strong>Müşteri Hizmetleri</strong>
-          <span>0850 255 10 01 (Pazartesi - Cumartesi 09:00 - 18:00)</span>
+          <span>0850 000 00 00 (Pazartesi - Cumartesi 09:00 - 18:00) — Demo Hattı</span>
         </div>
         <div class="ptlb-ci-block">
           <strong>E-posta</strong>
-          <span>destek@petlebi.com</span>
+          <span>destek@petlebi.example.com</span>
         </div>
         <div class="ptlb-ci-block">
           <strong>Genel Merkez &amp; Lojistik</strong>
-          <span>Nilüfer Organize Sanayi Bölgesi, Bursa / Türkiye</span>
+          <span>Teknokent Mah. Kampüs Cad. No: 10 Nilüfer / Bursa (Eğitim Amaçlı Demo Adresi)</span>
         </div>
       </div>
 

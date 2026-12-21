@@ -80,3 +80,11 @@ Bu günlük, dönem projesi kapsamında yapay zekâ aracı ile yürütülen geli
   - Sessiz prop uyuşmazlıkları (`AppProgressBar` `percent`/`value`, `AppRatingStars` `reviewCount`/`count`, `AppPrice` `cartDiscountPercent`/`discountPercent`, `AppIcon` `color`, `AppSkeleton` `radius`, `AppLogo` `height`) ve 5 eksik SVG ikon (`error`, `star-filled`, `rotate-ccw`, `log-out`, `sliders`) giderildi.
   - Pati Kulüp mega menü alt bağlantıları (`?tab=blog|qa|breeds`), Kampanyalar (`?tab=`, `CampaignCard` `copy-code` emit'i), Yuva Arayanlar (`species` filtresi düzeltmesi, `?tur=`, `?ilanVer=1` ilan oluşturma modalı), Kategori Listeleme (`?marka=` ve renk/beden/ırk/yatak filtre parametreleri) ve `MobileMenuDrawer.vue` alt kategori akordeonu eksiksiz bağlandı.
 - **Değerlendirme ve Düzeltme:** Otomatik denetim betiği, `npm run typecheck`, `npm run build` ve `npm run generate` çalıştırılarak sıfır ihlal ve sıfır hata doğrulandı.
+
+## Kayıt 16 — Ana Sayfa Açılır Açıklama Alanı ve Gerçek İletişim/Şirket Bilgilerinin Anonimleştirilmesi
+- **İstem / Görev:** Ana sayfanın alt kısmına açılır-kapanır bilgilendirme/SEO alanının eklenmesi; footer, iletişim ve yasal metinlerdeki gerçek şirket telefon numarası, vergi no, e-posta ve adres bilgilerinin eğitim amaçlı demo değerleriyle değiştirilmesi.
+- **Üretilen Çıktı:**
+  - `components/organisms/HomeBottomSeoSection.vue` oluşturuldu (8 özgünleştirilmiş alt başlık, iç kategori `<NuxtLink>` bağlantıları, gradient önizleme ve `Devamını Oku / Gizle` açılır düğmesi) ve `pages/index.vue` altına eklendi.
+  - `SiteFooter.vue`, `pages/iletisim.vue`, `AuthFormCard.vue`, `stores/auth.ts` ve `server-api/data/community.json` içindeki `0850 255 10 01`, `destek@petlebi.com`, `7290599225`, `Alaşarköy Mah.` ve şirket ünvanı demo değerlerle (`0850 000 00 00`, `destek@petlebi.example.com`, örnek adres/vergi no) değiştirildi.
+  - `server-api/data/facets.json` içindeki 56 kirli HTML (`<a href=...>`, `<div`) parçası temizlendi.
+- **Değerlendirme ve Düzeltme:** Metin taraması, `npm run typecheck`, `npm run build` ve `npm run generate` çalıştırılarak doğrulandı.

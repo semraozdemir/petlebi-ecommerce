@@ -8,7 +8,7 @@ Bu proje, **Petlebi.com** evcil hayvan ürünleri e-ticaret platformunu referans
 ## 2. Teknoloji Yığını ve Sayısal Özet
 - **Framework:** Nuxt 3 (`nuxt@^3.21.11`), Vue 3 Composition API (`<script setup lang="ts">`, sıfır Options API)
 - **Dil:** Katı TypeScript (`strict: true`, `noImplicitAny: true`, sıfır açık `any`, 40+ arayüz/tip)
-- **Atomic Design:** **16** Atom · **19** Molecule · **30** Organism · **5** Layout · **33** sayfa bileşeni + `error.vue`
+- **Atomic Design:** **16** Atom · **19** Molecule · **31** Organism · **5** Layout · **33** sayfa bileşeni + `error.vue`
 - **Durum ve Mantık:** **6** Pinia store · **8** composable · **4** route middleware
 - **Backend / Katalog API:** Yerel Express API (`server-api/`, port `3001`, **15 GET uç noktası**, `1283` ürün, `373` kategori slug, `39` marka)
 - **Kimlik & Veritabanı:** Firebase Authentication & Cloud Firestore (**6 koleksiyon** + `firestore.rules`)
@@ -40,7 +40,7 @@ npm run generate
 ├── components/
 │   ├── atoms/            # 16 saf atom bileşeni (store/API bağımsız)
 │   ├── molecules/        # 19 saf molekül bileşeni (yalnızca props/emits)
-│   └── organisms/        # 30 organism bileşeni (Header, Footer, FilterSidebar, Modals & Drawers...)
+│   └── organisms/        # 31 organism bileşeni (Header, Footer, HomeBottomSeoSection, FilterSidebar, Modals & Drawers...)
 ├── composables/          # 8 composable (useAuth, useCart, useProducts, useFormValidation, useFirebaseDb...)
 ├── layouts/              # 5 sayfa iskeleti (default, listing, auth, checkout, account)
 ├── middleware/           # 4 rota koruması (auth, guest, cart-not-empty, category-alias)
