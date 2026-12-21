@@ -111,4 +111,15 @@
   /* Geçişler */
   --ptlb-transition-fast: 0.15s ease;
   --ptlb-transition: 0.22s ease;
+
+  /* Bileşen Uyumluluk Takma Adları (--color-*) */
+  --color-white: var(--ptlb-white);
+  --color-bg: var(--ptlb-white);
+  --color-bg-soft: var(--ptlb-light-gray);
+  --color-border: var(--ptlb-border);
+  --color-border-strong: var(--ptlb-gray-400);
+  --color-primary: var(--ptlb-primary);
+  --color-text: var(--ptlb-body-color);
+  --color-text-muted: var(--ptlb-muted);
+  --color-accent-green: var(--ptlb-price);
 }

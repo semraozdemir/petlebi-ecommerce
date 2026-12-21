@@ -215,8 +215,13 @@ onBeforeUnmount(cancelClose)
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 0;
+  gap: 2px;
   overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.ptlb-nav__list::-webkit-scrollbar {
+  display: none;
 }
 .ptlb-nav__item {
   position: relative;
@@ -227,12 +232,19 @@ onBeforeUnmount(cancelClose)
   align-items: center;
   gap: 6px;
   height: 46px;
-  padding: 0 10px;
-  font-size: var(--ptlb-text-lg);
+  padding: 0 9px;
+  font-size: 15px;
   font-weight: 500;
+  white-space: nowrap;
   color: var(--ptlb-body-color);
   border-bottom: 2px solid transparent;
   transition: color var(--ptlb-transition-fast), border-color var(--ptlb-transition-fast);
+}
+@media (max-width: 1180px) {
+  .ptlb-nav__link {
+    padding: 0 6px;
+    font-size: 13.5px;
+  }
 }
 .ptlb-nav__item:hover .ptlb-nav__link,
 .ptlb-nav__item--active .ptlb-nav__link,
