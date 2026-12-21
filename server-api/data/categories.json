@@ -2656,7 +2656,7 @@
         {
           "name": "Blog",
           "subtitle": "Veteriner onaylı beslenme ve bakım rehberleri",
-          "to": "/pati-kulup/blog",
+          "to": "/pati-kulup?tab=blog",
           "accent": "#e31e24",
           "bg": "#fff3f3",
           "icon": "info"
@@ -2664,7 +2664,7 @@
         {
           "name": "Soru Cevap",
           "subtitle": "Hayvansever topluluğuna sor, uzmanlardan öğren",
-          "to": "/pati-kulup/soru-cevap",
+          "to": "/pati-kulup?tab=qa",
           "accent": "#3D62C3",
           "bg": "#edf1fb",
           "icon": "headset"
@@ -2672,7 +2672,7 @@
         {
           "name": "Rehber",
           "subtitle": "Kedi ve köpek ırkları ansiklopedisi",
-          "to": "/pati-kulup/irklar",
+          "to": "/pati-kulup?tab=breeds",
           "accent": "#0B6029",
           "bg": "#eefaf2",
           "icon": "paw"

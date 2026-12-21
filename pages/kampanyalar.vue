@@ -1,11 +1,12 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue';
+import { computed, ref, watch } from 'vue';
 import type { ApiResponse, Campaign, InstallmentBank } from '~/types';
 import BreadcrumbNav from '~/components/molecules/BreadcrumbNav.vue';
 import CampaignCard from '~/components/molecules/CampaignCard.vue';
 import AppButton from '~/components/atoms/AppButton.vue';
 import { useUiStore } from '~/stores/ui';
 
+const route = useRoute();
 const config = useRuntimeConfig();
 const apiBase = config.public.apiBase;
 const ui = useUiStore();
@@ -13,10 +14,29 @@ const ui = useUiStore();
 const activeTab = ref('tumu');
 const tabs = [
   { key: 'tumu', label: 'Tüm Kampanyalar' },
+  { key: 'gunun', label: 'Günün Fırsatları' },
   { key: 'kedi', label: 'Kedi' },
   { key: 'kopek', label: 'Köpek' },
   { key: 'uygulama', label: 'Mobil Uygulama' },
+  { key: 'diger', label: 'Akvaryum & Kuş' },
 ];
+
+const validTabKeys = new Set(tabs.map((t) => t.key));
+
+watch(
+  () => route.query.tab,
+  (raw) => {
+    const val = String(raw || '').toLowerCase();
+    if (val === 'ayin' || !val) {
+      activeTab.value = 'tumu';
+    } else if (validTabKeys.has(val)) {
+      activeTab.value = val;
+    } else {
+      activeTab.value = 'tumu';
+    }
+  },
+  { immediate: true },
+);
 
 const { data, pending, error, refresh } = await useAsyncData('campaigns-page', async () => {
   const res = await $fetch<ApiResponse<{ campaigns: Campaign[]; installmentBanks: InstallmentBank[] }>>(

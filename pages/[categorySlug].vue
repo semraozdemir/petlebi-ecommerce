@@ -75,6 +75,10 @@ const queryParams = computed(() => {
     limit: 31,
     sort: sortBy.value,
     brands: filters.brands.length ? filters.brands.join(',') : undefined,
+    colors: filters.colors.length ? filters.colors.join(',') : undefined,
+    sizes: filters.sizes.length ? filters.sizes.join(',') : undefined,
+    dogBreedSizes: filters.dogBreedSizes.length ? filters.dogBreedSizes.join(',') : undefined,
+    bedTypes: filters.bedTypes.length ? filters.bedTypes.join(',') : undefined,
     minPrice: bounds.minPrice,
     maxPrice: bounds.maxPrice,
     minRating: filters.minRating > 0 ? filters.minRating : undefined,
@@ -84,10 +88,28 @@ const queryParams = computed(() => {
   };
 });
 
-watch(categorySlug, () => {
-  page.value = 1;
-  clearFilters();
-});
+function applyRouteBrandQuery(): void {
+  const rawMarka = route.query.marka;
+  if (typeof rawMarka === 'string' && rawMarka.trim()) {
+    filters.brands = rawMarka
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean);
+  }
+}
+
+applyRouteBrandQuery();
+
+watch(
+  [categorySlug, () => route.query.marka],
+  ([nextSlug], [prevSlug]) => {
+    page.value = 1;
+    if (nextSlug !== prevSlug) {
+      clearFilters();
+    }
+    applyRouteBrandQuery();
+  },
+);
 
 const { data, pending, error, refresh } = await useAsyncData(
   () => `category-${categorySlug.value}`,

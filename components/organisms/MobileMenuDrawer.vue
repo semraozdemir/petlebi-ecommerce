@@ -59,6 +59,30 @@ function closeMenu(): void {
               <AppIcon :name="expandedKey === item.id ? 'chevron-up' : 'chevron-down'" :size="16" />
             </button>
           </div>
+          <div v-if="expandedKey === item.id" class="ptlb-mob-sublist">
+            <template v-if="item.subcategories?.length">
+              <NuxtLink
+                v-for="sub in item.subcategories"
+                :key="sub.slug"
+                :to="`/${sub.slug}`"
+                class="ptlb-mob-sublink"
+                @click="closeMenu"
+              >
+                {{ sub.name }}
+              </NuxtLink>
+            </template>
+            <template v-else-if="item.gridCards?.length">
+              <NuxtLink
+                v-for="card in item.gridCards"
+                :key="card.to"
+                :to="card.to"
+                class="ptlb-mob-sublink"
+                @click="closeMenu"
+              >
+                {{ card.name }}
+              </NuxtLink>
+            </template>
+          </div>
         </div>
       </div>
 
@@ -145,6 +169,26 @@ function closeMenu(): void {
   font-weight: 600;
   color: var(--color-text);
   text-decoration: none;
+}
+
+.ptlb-mob-sublist {
+  display: flex;
+  flex-direction: column;
+  padding: 0 0 10px 12px;
+  gap: 2px;
+}
+
+.ptlb-mob-sublink {
+  padding: 6px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+  text-decoration: none;
+}
+
+.ptlb-mob-sublink:hover {
+  background: var(--color-bg-soft);
+  color: var(--color-primary);
 }
 
 .ptlb-mob-footer {

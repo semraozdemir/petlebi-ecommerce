@@ -1,15 +1,31 @@
 <script setup lang="ts">
-import { ref } from 'vue';
+import { ref, watch } from 'vue';
 import type { ApiResponse, CommunityPayload } from '~/types';
 import BreadcrumbNav from '~/components/molecules/BreadcrumbNav.vue';
 import BlogCard from '~/components/molecules/BlogCard.vue';
 import QaCard from '~/components/molecules/QaCard.vue';
 import AppButton from '~/components/atoms/AppButton.vue';
 
+const route = useRoute();
 const config = useRuntimeConfig();
 const apiBase = config.public.apiBase;
 
 const activeTab = ref<'blog' | 'qa' | 'breeds'>('blog');
+
+function resolveTab(raw: unknown): 'blog' | 'qa' | 'breeds' {
+  const val = String(raw || '').toLowerCase();
+  if (val === 'qa' || val === 'soru-cevap') return 'qa';
+  if (val === 'breeds' || val === 'irklar') return 'breeds';
+  return 'blog';
+}
+
+watch(
+  () => route.query.tab,
+  (tab) => {
+    activeTab.value = resolveTab(tab);
+  },
+  { immediate: true },
+);
 
 const { data, pending, error, refresh } = await useAsyncData('pati-kulup', async () => {
   const res = await $fetch<ApiResponse<CommunityPayload>>(`${apiBase}/community`);
