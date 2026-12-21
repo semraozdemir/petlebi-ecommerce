@@ -39,7 +39,7 @@ const shippingPercent = computed(() => {
         <p v-else class="ptlb-mc-ship-left">
           Ücretsiz kargo için <strong>{{ formatPrice(cart.remainingForFreeShipping.value) }}</strong> daha ekleyin.
         </p>
-        <AppProgressBar :value="shippingPercent" />
+        <AppProgressBar :percent="shippingPercent" />
       </div>
 
       <div v-if="cart.items.value.length === 0" class="ptlb-mc-empty">

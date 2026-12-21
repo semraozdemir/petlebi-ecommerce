@@ -9,6 +9,7 @@
     stroke-linecap="round"
     stroke-linejoin="round"
     class="ptlb-icon"
+    :style="color ? { color } : undefined"
     aria-hidden="true"
   >
     <template v-if="name === 'search'">
@@ -37,7 +38,7 @@
         d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"
       />
     </template>
-    <template v-else-if="name === 'star'">
+    <template v-else-if="name === 'star' || name === 'star-filled'">
       <polygon
         fill="currentColor"
         stroke="none"
@@ -130,7 +131,7 @@
       <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
       <line x1="12" y1="22.08" x2="12" y2="12" />
     </template>
-    <template v-else-if="name === 'refresh'">
+    <template v-else-if="name === 'refresh' || name === 'rotate-ccw'">
       <polyline points="23 4 23 10 17 10" />
       <polyline points="1 20 1 14 7 14" />
       <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" />
@@ -182,7 +183,7 @@
       <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
       <line x1="12" y1="17" x2="12.01" y2="17" />
     </template>
-    <template v-else-if="name === 'logout'">
+    <template v-else-if="name === 'logout' || name === 'log-out'">
       <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
       <polyline points="16 17 21 12 16 7" />
       <line x1="21" y1="12" x2="9" y2="12" />
@@ -198,6 +199,22 @@
       <line x1="17.5" y1="14" x2="17.5" y2="21" />
       <line x1="14" y1="17.5" x2="21" y2="17.5" />
     </template>
+    <template v-else-if="name === 'error'">
+      <circle cx="12" cy="12" r="10" />
+      <line x1="12" y1="8" x2="12" y2="12" />
+      <line x1="12" y1="16" x2="12.01" y2="16" />
+    </template>
+    <template v-else-if="name === 'sliders'">
+      <line x1="4" y1="21" x2="4" y2="14" />
+      <line x1="4" y1="10" x2="4" y2="3" />
+      <line x1="12" y1="21" x2="12" y2="12" />
+      <line x1="12" y1="8" x2="12" y2="3" />
+      <line x1="20" y1="21" x2="20" y2="16" />
+      <line x1="20" y1="12" x2="20" y2="3" />
+      <line x1="1" y1="14" x2="7" y2="14" />
+      <line x1="9" y1="8" x2="15" y2="8" />
+      <line x1="17" y1="16" x2="23" y2="16" />
+    </template>
   </svg>
 </template>
 
@@ -209,14 +226,16 @@ const props = withDefaults(
     name: string
     size?: number | string
     strokeWidth?: number | string
+    color?: string
   }>(),
   {
     size: 18,
-    strokeWidth: 1.9
+    strokeWidth: 1.9,
+    color: undefined
   }
 )
 
-const isFilled = computed<boolean>(() => ['heart-filled', 'star'].includes(props.name))
+const isFilled = computed<boolean>(() => ['heart-filled', 'star', 'star-filled'].includes(props.name))
 </script>
 
 <style scoped>

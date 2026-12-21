@@ -7,7 +7,7 @@
   >
     <svg
       :width="width"
-      :height="computedHeight"
+      :height="height ?? computedHeight"
       viewBox="0 0 302 86"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
@@ -32,10 +32,12 @@ const props = withDefaults(
   defineProps<{
     to?: string
     width?: number | string
+    height?: number | string
   }>(),
   {
     to: '/',
-    width: 140
+    width: 140,
+    height: undefined
   }
 )
 

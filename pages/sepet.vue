@@ -56,7 +56,7 @@ function handleToggleFav(productId: number): void {
               Ücretsiz kargo için <strong>{{ formatPrice(cart.remainingForFreeShipping.value) }}</strong> daha ürün ekleyin.
             </span>
           </div>
-          <AppProgressBar :value="shipPercent" />
+          <AppProgressBar :percent="shipPercent" />
         </div>
 
         <div class="ptlb-cart-list">

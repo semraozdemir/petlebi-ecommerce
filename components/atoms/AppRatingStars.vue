@@ -29,8 +29,8 @@
       </div>
     </div>
     <span v-if="showScore" class="ptlb-rating__score">{{ formatRating(rating) }}</span>
-    <span v-if="reviewCount !== null && reviewCount !== undefined" class="ptlb-rating__count">
-      {{ detailed ? `| ${reviewCount} Değerlendirme` : `(${reviewCount})` }}
+    <span v-if="resolvedCount !== null && resolvedCount !== undefined" class="ptlb-rating__count">
+      {{ detailed ? `| ${resolvedCount} Değerlendirme` : `(${resolvedCount})` }}
     </span>
   </div>
 </template>
@@ -43,6 +43,7 @@ const props = withDefaults(
   defineProps<{
     rating?: number
     reviewCount?: number | string | null
+    count?: number | string | null
     size?: 'sm' | 'md' | 'lg'
     showScore?: boolean
     detailed?: boolean
@@ -50,11 +51,14 @@ const props = withDefaults(
   {
     rating: 4.8,
     reviewCount: null,
+    count: null,
     size: 'sm',
     showScore: true,
     detailed: false
   }
 )
+
+const resolvedCount = computed<number | string | null>(() => props.reviewCount ?? props.count ?? null)
 
 const starPx = computed<number>(() => (props.size === 'lg' ? 18 : props.size === 'md' ? 15 : 13))
 const fillPercent = computed<number>(() => Math.min(100, Math.max(0, (props.rating / 5) * 100)))

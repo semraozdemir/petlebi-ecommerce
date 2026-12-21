@@ -42,6 +42,7 @@ const props = withDefaults(
     price: number
     oldPrice?: number | null
     cartDiscountPercent?: number
+    discountPercent?: number
     showCartLabel?: boolean
     showDiscountBadge?: boolean
     layout?: 'stacked' | 'listing' | 'inline'
@@ -50,6 +51,7 @@ const props = withDefaults(
   {
     oldPrice: null,
     cartDiscountPercent: 0,
+    discountPercent: 0,
     showCartLabel: true,
     showDiscountBadge: false,
     layout: 'inline',
@@ -60,7 +62,8 @@ const props = withDefaults(
 const hasDiscount = computed<boolean>(() => Boolean(props.oldPrice && props.oldPrice > props.price))
 
 const discountPercent = computed<number>(() => {
-  if (props.cartDiscountPercent) return props.cartDiscountPercent
+  const explicitPct = props.cartDiscountPercent || props.discountPercent || 0
+  if (explicitPct) return explicitPct
   if (hasDiscount.value && props.oldPrice) {
     return Math.round(((props.oldPrice - props.price) / props.oldPrice) * 100)
   }

@@ -97,7 +97,7 @@ function submitReview(): void {
     <div class="ptlb-reviews-head">
       <div>
         <h2 class="ptlb-reviews-title">Ürün Değerlendirmeleri ({{ allReviews.length }})</h2>
-        <AppRatingStars :rating="product.rating" :count="product.reviewCount" :show-score="true" />
+        <AppRatingStars :rating="product.rating" :review-count="product.reviewCount" :show-score="true" />
       </div>
       <AppButton variant="outline" size="sm" @click="showForm = !showForm">
         {{ showForm ? 'Formu Kapat' : 'Yorum Yap' }}

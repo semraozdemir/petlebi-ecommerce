@@ -43,11 +43,12 @@ function addFromModal(): void {
         <div class="ptlb-qv-info">
           <div class="ptlb-qv-brand">{{ product.brand }}</div>
           <h3 class="ptlb-qv-title">{{ product.title }}</h3>
-          <AppRatingStars :rating="product.rating" :count="product.reviewCount" :show-score="true" />
+          <AppRatingStars :rating="product.rating" :review-count="product.reviewCount" :show-score="true" />
           <AppPrice
             :price="product.price"
             :old-price="product.oldPrice"
-            :discount-percent="product.cartDiscountPercent"
+            :cart-discount-percent="product.cartDiscountPercent"
+            :show-discount-badge="true"
             size="lg"
           />
           <p class="ptlb-qv-desc">

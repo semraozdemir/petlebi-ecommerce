@@ -13,17 +13,22 @@ import { computed } from 'vue'
 const props = withDefaults(
   defineProps<{
     percent?: number
+    value?: number
     color?: string
     height?: number
   }>(),
   {
-    percent: 0,
+    percent: undefined,
+    value: undefined,
     color: 'var(--ptlb-primary)',
     height: 8
   }
 )
 
-const clamped = computed<number>(() => Math.min(100, Math.max(0, props.percent)))
+const clamped = computed<number>(() => {
+  const raw = props.percent ?? props.value ?? 0
+  return Math.min(100, Math.max(0, raw))
+})
 </script>
 
 <style scoped>
