@@ -270,14 +270,15 @@ async function handleGoogleLogin(): Promise<void> {
         </FormField>
 
         <div v-if="currentMode === 'register'" class="ptlb-checks-col">
-          <AppCheckbox v-model="kvkkAccepted">
+          <div class="ptlb-agr-row">
+            <AppCheckbox v-model="kvkkAccepted" />
             <span class="ptlb-agr-text">
               <button
                 type="button"
                 class="ptlb-agr-link"
                 @mouseenter="scheduleOpenAgreement('membership')"
                 @mouseleave="cancelAgreementHover"
-                @click.stop.prevent="openAgreement('membership')"
+                @click="openAgreement('membership')"
               >
                 Üyelik Sözleşmesi'ni
               </button>
@@ -287,13 +288,15 @@ async function handleGoogleLogin(): Promise<void> {
                 class="ptlb-agr-link"
                 @mouseenter="scheduleOpenAgreement('kvkk')"
                 @mouseleave="cancelAgreementHover"
-                @click.stop.prevent="openAgreement('kvkk')"
+                @click="openAgreement('kvkk')"
               >
                 KVKK Sözleşmesi'ni
               </button>
-              okudum ve kabul ediyorum.
+              <span class="ptlb-agr-plain" @click="kvkkAccepted = !kvkkAccepted">
+                okudum ve kabul ediyorum.
+              </span>
             </span>
-          </AppCheckbox>
+          </div>
           <AppCheckbox
             v-model="promoAccepted"
             label="Yenilikler, promosyonlar ve tanıtım amaçlı iletişime geçilmesine izin veriyorum."
@@ -493,8 +496,21 @@ async function handleGoogleLogin(): Promise<void> {
   margin: 2px 0 4px;
 }
 
+.ptlb-agr-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 13px;
+  color: #333333;
+  line-height: 1.45;
+}
+
 .ptlb-agr-text {
   line-height: 1.45;
+}
+
+.ptlb-agr-plain {
+  cursor: pointer;
 }
 
 .ptlb-agr-link {
