@@ -81,7 +81,7 @@
     <template v-else-if="name === 'chevron-up'">
       <polyline points="18 15 12 9 6 15" />
     </template>
-    <template v-else-if="name === 'close'">
+    <template v-else-if="name === 'close' || name === 'x'">
       <line x1="18" y1="6" x2="6" y2="18" />
       <line x1="6" y1="6" x2="18" y2="18" />
     </template>

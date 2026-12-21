@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onBeforeUnmount, reactive, ref, watch } from 'vue';
+import { reactive, ref, watch } from 'vue';
 import AppButton from '~/components/atoms/AppButton.vue';
 import AppInput from '~/components/atoms/AppInput.vue';
 import AppCheckbox from '~/components/atoms/AppCheckbox.vue';
@@ -51,37 +51,10 @@ const kvkkAccepted = ref(false);
 const promoAccepted = ref(false);
 const resetSent = ref(false);
 const activeAgreement = ref<'membership' | 'kvkk' | null>(null);
-let hoverTimer: ReturnType<typeof setTimeout> | null = null;
 
 function openAgreement(kind: 'membership' | 'kvkk'): void {
-  if (hoverTimer) {
-    clearTimeout(hoverTimer);
-    hoverTimer = null;
-  }
   activeAgreement.value = kind;
 }
-
-function scheduleOpenAgreement(kind: 'membership' | 'kvkk'): void {
-  if (hoverTimer) clearTimeout(hoverTimer);
-  hoverTimer = setTimeout(() => {
-    activeAgreement.value = kind;
-    hoverTimer = null;
-  }, 180);
-}
-
-function cancelAgreementHover(): void {
-  if (hoverTimer) {
-    clearTimeout(hoverTimer);
-    hoverTimer = null;
-  }
-}
-
-function acceptAndCloseAgreement(): void {
-  kvkkAccepted.value = true;
-  activeAgreement.value = null;
-}
-
-onBeforeUnmount(cancelAgreementHover);
 
 const { errors, clearErrors, validateAll, rules } = useFormValidation(form);
 
@@ -276,8 +249,6 @@ async function handleGoogleLogin(): Promise<void> {
               <button
                 type="button"
                 class="ptlb-agr-link"
-                @mouseenter="scheduleOpenAgreement('membership')"
-                @mouseleave="cancelAgreementHover"
                 @click="openAgreement('membership')"
               >
                 Üyelik Sözleşmesi'ni
@@ -286,8 +257,6 @@ async function handleGoogleLogin(): Promise<void> {
               <button
                 type="button"
                 class="ptlb-agr-link"
-                @mouseenter="scheduleOpenAgreement('kvkk')"
-                @mouseleave="cancelAgreementHover"
                 @click="openAgreement('kvkk')"
               >
                 KVKK Sözleşmesi'ni
@@ -335,56 +304,97 @@ async function handleGoogleLogin(): Promise<void> {
         v-if="activeAgreement"
         class="ptlb-agr-modal"
         role="dialog"
-        :aria-label="activeAgreement === 'membership' ? 'Üyelik Sözleşmesi' : 'KVKK Sözleşmesi'"
+        :aria-label="activeAgreement === 'membership' ? 'Üyelik Sözleşmesi' : 'K.V.K.K. Sözleşmesi'"
       >
         <div class="ptlb-agr-modal__head">
-          <h3>{{ activeAgreement === 'membership' ? 'Üyelik Sözleşmesi' : 'KVKK Aydınlatma Metni ve Sözleşmesi' }}</h3>
+          <h3>{{ activeAgreement === 'membership' ? 'Üyelik Sözleşmesi' : 'K.V.K.K. Sözleşmesi' }}</h3>
           <button
             type="button"
             class="ptlb-agr-modal__close"
             aria-label="Kapat"
             @click="activeAgreement = null"
           >
-            <AppIcon name="x" :size="20" />
+            <AppIcon name="close" :size="20" />
           </button>
         </div>
 
         <div class="ptlb-agr-modal__body">
           <template v-if="activeAgreement === 'membership'">
+            <p><strong>1. TARAFLAR</strong></p>
             <p>
-              İşbu Üyelik Sözleşmesi, Petlebi.com platformuna üye olan kullanıcı ile platform arasındaki hak ve yükümlülükleri düzenler.
+              İşbu Üyelik Sözleşmesi, www.petlebi.com alan adıyla yayın yapan Petlebi internet portalı ile siteye elektronik ortamda onay vererek üye olan kullanıcı ("ÜYE") arasında karşılıklı olarak kabul edilerek yürürlüğe girmiştir.
+            </p>
+            <p><strong>2. TANIMLAR</strong></p>
+            <p>
+              "ÜYE": Siteye üye olan ve sunulan hizmetlerden işbu sözleşmede belirtilen koşullar dahilinde yararlanan gerçek ve/veya tüzel kişileri ifade eder.
             </p>
             <p>
-              Üye, kayıt sırasında paylaştığı ad, soyad, e-posta ve cep telefonu bilgilerinin doğru olduğunu; hesap güvenliğinden ve şifresinin gizliliğinden sorumlu olduğunu kabul eder.
+              "ZİYARETÇİ": Çevrimiçi ortamdan siteye erişen, sayfaları inceleyen ve üye girişi yapmadan işlem yapan kullanıcıları ifade eder.
+            </p>
+            <p><strong>3. SÖZLEŞMENİN KONUSU VE KAPSAMI</strong></p>
+            <p>
+              İşbu sözleşmenin konusu, platformda sunulan e-ticaret, topluluk (Pati Kulüp) ve bilgilendirme hizmetlerinden yararlanma şartlarının ve tarafların hak ile yükümlülüklerinin belirlenmesidir. ÜYE, işbu sözleşme hükümlerini onaylamakla birlikte sitede yer alan kullanım, gizlilik ve sipariş koşullarına ilişkin tüm açıklamalara uymayı kabul ve taahhüt eder.
+            </p>
+            <p><strong>4. ÜYELİK VE KULLANIM ŞARTLARI</strong></p>
+            <p>
+              4.1. Üyelik işlemleri, kayıt formunun doğru ve eksiksiz biçimde doldurulup elektronik onay verilmesi ile tamamlanır. ÜYE, verdiği ad, soyad, e-posta adresi ve telefon bilgilerinin güncel ve gerçeğe uygun olduğunu kabul eder.
             </p>
             <p>
-              Sipariş, teslimat, iade ve Para Puan koşulları hakkında detaylı bilgiye Kullanım Koşulları sayfasından ulaşabilirsiniz.
+              4.2. ÜYE kendisine ait şifrenin gizliliğini korumakla yükümlüdür; üçüncü kişilerle paylaşılmasından doğabilecek sorumluluk ÜYE'ye aittir.
+            </p>
+            <p>
+              4.3. 18 yaşından küçük kişiler yasal temsilci onayı olmaksızın alışveriş ve üyelik işlemi gerçekleştiremez.
+            </p>
+            <p><strong>5. TARAFLARIN HAK VE YÜKÜMLÜLÜKLERİ</strong></p>
+            <p>
+              5.1. Platform, satışa sunulan ürünlerin fiyat, kampanya, teslimat ve Para Puan koşullarını güncelleme hakkını saklı tutar; onaylanmış siparişlerde sipariş anındaki koşullar geçerlidir.
+            </p>
+            <p>
+              5.2. ÜYE, teslimat tarihinden itibaren 14 gün içerisinde ambalajı açılmamış ürünleri iade ve değişim koşulları çerçevesinde iade edebilir.
+            </p>
+            <p>
+              5.3. ÜYE, sitedeki yorum ve topluluk alanlarında hukuka, genel ahlaka ve üçüncü kişi haklarına aykırı içerik paylaşmayacağını kabul eder.
+            </p>
+            <p><strong>6. FİKRİ MÜLKİYET VE YÜRÜRLÜK</strong></p>
+            <p>
+              6.1. Sitede yer alan tasarım, yazılım, marka, metin ve görseller üzerindeki fikri ve sınai haklar saklıdır; izinsiz kopyalanamaz ve ticari amaçla kullanılamaz.
+            </p>
+            <p>
+              6.2. İşbu sözleşme ÜYE'nin üyelik formunu onaylamasıyla süresiz olarak yürürlüğe girer ve taraflarca üyelik sonlandırılıncaya kadar geçerliliğini korur.
             </p>
           </template>
           <template v-else>
+            <p><strong>1. VERİ SORUMLUSU VE AMAÇ</strong></p>
             <p>
-              6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca kişisel verileriniz; üyelik hesabınızın oluşturulması, siparişlerinizin hazırlanıp teslim edilmesi, faturalandırma ve müşteri destek süreçlerinin yürütülmesi amaçlarıyla işlenmektedir.
+              6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") uyarınca, kişisel verileriniz veri sorumlusu sıfatıyla tarafımızca aşağıda açıklanan kapsamda işlenebilecektir.
             </p>
+            <p><strong>2. İŞLENEN KİŞİSEL VERİLER</strong></p>
             <p>
-              Verileriniz 256-bit SSL güvenliği altında korunmakta olup izniniz olmaksızın üçüncü kişilerle paylaşılmaz. KVKK kapsamındaki haklarınız için Gizlilik Politikası sayfasını inceleyebilirsiniz.
+              Üyelik ve sipariş süreçleri kapsamında kimlik bilgileriniz (ad, soyad), iletişim bilgileriniz (e-posta adresi, cep telefonu numarası), teslimat ve fatura adresi bilgileriniz, sipariş ve favori geçmişiniz ile teknik işlem güvenliği kayıtlarınız işlenmektedir.
+            </p>
+            <p><strong>3. KİŞİSEL VERİLERİN İŞLENME AMAÇLARI</strong></p>
+            <p>
+              Toplanan kişisel verileriniz; üyelik hesabınızın oluşturulması ve doğrulanması, mesafeli satış sözleşmesi kapsamındaki siparişlerinizin hazırlanıp kargoya teslim edilmesi, ödeme ve iade işlemlerinin yürütülmesi, müşteri destek taleplerinin yanıtlanması ve yasal yükümlülüklerin yerine getirilmesi amaçlarıyla işlenmektedir.
+            </p>
+            <p><strong>4. KİŞİSEL VERİLERİN AKTARIMI VE GÜVENLİĞİ</strong></p>
+            <p>
+              Kişisel verileriniz yalnızca sipariş teslimatı için anlaşmalı kargo şirketleri, ödeme altyapı sağlayıcıları ve kanunen yetkili kamu kurumları ile sınırlı olmak üzere aktarılabilir. Tüm veri iletimi 256-bit SSL şifreleme ile korunur; kredi kartı bilgileriniz sistemlerimizde saklanmaz.
+            </p>
+            <p><strong>5. TOPLAMA YÖNTEMİ VE HUKUKİ SEBEP</strong></p>
+            <p>
+              Verileriniz internet sitesi üzerindeki formlar ve elektronik ortam aracılığıyla KVKK'nın 5. maddesinde belirtilen sözleşmenin kurulması/ifası, hukuki yükümlülüğün yerine getirilmesi ve açık rıza hukuki sebeplerine dayanılarak toplanmaktadır.
+            </p>
+            <p><strong>6. KVKK MADDE 11 KAPSAMINDAKİ HAKLARINIZ</strong></p>
+            <p>
+              İlgili kişi olarak kişisel verilerinizin işlenip işlenmediğini öğrenme, işlenmişse bilgi talep etme, eksik veya yanlış işlenmişse düzeltilmesini isteme, kanuni şartlar çerçevesinde silinmesini veya yok edilmesini talep etme ve zarara uğramanız halinde giderim talep etme haklarına sahipsiniz.
             </p>
           </template>
         </div>
 
         <div class="ptlb-agr-modal__foot">
-          <NuxtLink
-            :to="activeAgreement === 'membership' ? '/kullanim-kosullari' : '/gizlilik-politikasi'"
-            class="ptlb-agr-full-link"
-            @click="activeAgreement = null"
-          >
-            Tam Metni Sayfada Aç
-          </NuxtLink>
-          <div class="ptlb-agr-modal__btns">
-            <AppButton variant="ghost" size="sm" @click="activeAgreement = null">Kapat</AppButton>
-            <AppButton variant="primary" size="sm" @click="acceptAndCloseAgreement">
-              Okudum, Kabul Ediyorum
-            </AppButton>
-          </div>
+          <button type="button" class="ptlb-agr-close-full" @click="activeAgreement = null">
+            Kapat
+          </button>
         </div>
       </div>
     </AppModalBackdrop>
@@ -536,10 +546,10 @@ async function handleGoogleLogin(): Promise<void> {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  width: min(540px, 94vw);
-  max-height: 82vh;
+  width: min(800px, 94vw);
+  max-height: 86vh;
   background: var(--ptlb-white);
-  border-radius: 10px;
+  border-radius: 8px;
   box-shadow: var(--ptlb-shadow-lg);
   display: flex;
   flex-direction: column;
@@ -547,7 +557,7 @@ async function handleGoogleLogin(): Promise<void> {
 }
 
 .ptlb-agr-modal__head {
-  padding: 16px 20px;
+  padding: 16px 24px;
   border-bottom: 1px solid var(--ptlb-soft-gray-3);
   display: flex;
   align-items: center;
@@ -556,7 +566,7 @@ async function handleGoogleLogin(): Promise<void> {
 
 .ptlb-agr-modal__head h3 {
   margin: 0;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 700;
   color: var(--ptlb-body-color);
 }
@@ -564,12 +574,16 @@ async function handleGoogleLogin(): Promise<void> {
 .ptlb-agr-modal__close {
   border: none;
   background: none;
+  padding: 4px;
   cursor: pointer;
-  color: var(--ptlb-muted);
+  color: var(--ptlb-body-color);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .ptlb-agr-modal__body {
-  padding: 18px 20px;
+  padding: 20px 24px;
   overflow-y: auto;
   font-size: 13.5px;
   line-height: 1.65;
@@ -580,26 +594,26 @@ async function handleGoogleLogin(): Promise<void> {
 }
 
 .ptlb-agr-modal__foot {
-  padding: 14px 20px;
+  padding: 12px 24px;
   border-top: 1px solid var(--ptlb-soft-gray-3);
-  background: var(--ptlb-light-gray);
+  background: var(--ptlb-white);
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 10px;
 }
 
-.ptlb-agr-full-link {
-  font-size: 12.5px;
-  color: var(--ptlb-primary);
+.ptlb-agr-close-full {
+  width: 100%;
+  height: 40px;
+  border: none;
+  border-radius: 6px;
+  background: #6c757d;
+  color: var(--ptlb-white);
+  font-size: 14px;
   font-weight: 600;
-  text-decoration: underline;
+  cursor: pointer;
 }
 
-.ptlb-agr-modal__btns {
-  display: flex;
-  gap: 8px;
+.ptlb-agr-close-full:hover {
+  background: #5c636a;
 }
 
 .ptlb-forgot-row {
