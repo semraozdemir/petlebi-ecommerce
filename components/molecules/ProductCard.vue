@@ -35,7 +35,16 @@
       </div>
 
       <div class="ptlb-product-card__actions-top">
-        <FavoriteButton :active="isFavorite" @toggle="$emit('toggle-favorite', product.id)" />
+        <button
+          type="button"
+          class="ptlb-fav-btn"
+          :class="{ 'is-active': isFavorite }"
+          :aria-label="isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'"
+          :title="isFavorite ? 'Favorilerden çıkar' : 'Favorilere ekle'"
+          @click.stop.prevent="$emit('toggle-favorite', product.id)"
+        >
+          <AppIcon :name="isFavorite ? 'heart-filled' : 'heart'" :size="15" />
+        </button>
         <button
           type="button"
           class="ptlb-quick-btn"
@@ -158,7 +167,6 @@ import { computed } from 'vue'
 import AppIcon from '~/components/atoms/AppIcon.vue'
 import AppRatingStars from '~/components/atoms/AppRatingStars.vue'
 import AppPrice from '~/components/atoms/AppPrice.vue'
-import FavoriteButton from './FavoriteButton.vue'
 import type { Product, ProductGift } from '~/types'
 
 const props = withDefaults(
@@ -350,6 +358,29 @@ const titleParts = computed<{ brandPrefix: string; rest: string }>(() => {
   display: flex;
   flex-direction: column;
   gap: 5px;
+}
+.ptlb-fav-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--ptlb-white);
+  border: 1px solid var(--ptlb-soft-gray-2);
+  color: var(--ptlb-dark-gray);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  transition: all var(--ptlb-transition-fast);
+}
+.ptlb-fav-btn:hover {
+  border-color: var(--ptlb-primary);
+  color: var(--ptlb-primary);
+  transform: scale(1.06);
+}
+.ptlb-fav-btn.is-active {
+  color: var(--ptlb-primary);
+  border-color: #f8c4c5;
+  background: #fff5f5;
 }
 .ptlb-quick-btn {
   width: 28px;
