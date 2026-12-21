@@ -11,6 +11,7 @@ import BlogCard from '~/components/molecules/BlogCard.vue';
 import QaCard from '~/components/molecules/QaCard.vue';
 import AdoptionCard from '~/components/molecules/AdoptionCard.vue';
 import TrustPillar from '~/components/molecules/TrustPillar.vue';
+import HomeBottomSeoSection from '~/components/organisms/HomeBottomSeoSection.vue';
 
 const config = useRuntimeConfig();
 const apiBase = config.public.apiBase;
@@ -128,6 +129,8 @@ const trustPillars = [
           />
         </div>
       </section>
+
+      <HomeBottomSeoSection />
     </div>
   </div>
 </template>
