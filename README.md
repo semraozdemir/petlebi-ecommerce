@@ -10,15 +10,16 @@ Bu proje, **Petlebi.com** evcil hayvan ürünleri e-ticaret platformunu referans
 - **Dil:** Katı TypeScript (`strict: true`, `noImplicitAny: true`, sıfır açık `any`, 40+ arayüz/tip)
 - **Atomic Design:** **16** Atom · **19** Molecule · **31** Organism · **5** Layout · **33** sayfa bileşeni + `error.vue`
 - **Durum ve Mantık:** **6** Pinia store · **8** composable · **4** route middleware
-- **Backend / Katalog API:** Yerel Express API (`server-api/`, port `3001`, **15 GET uç noktası**, `1283` ürün, `373` kategori slug, `39` marka)
+- **Backend / Katalog API:** Yerel Express API (`server-api/`, port `3001`, **15 GET uç noktası**, `1805` ürün, `374` kategori görseli / `364` tam alt kategori kaydı, `174` marka)
 - **Kimlik & Veritabanı:** Firebase Authentication & Cloud Firestore (**6 koleksiyon** + `firestore.rules`)
 
 ## 3. Kurulum ve Çalıştırma
 ```bash
 # 1. Bağımlılıkları yükleyin
-npm install --legacy-peer-deps
+npm install
 
-# 2. Ortam değişkenlerini kopyalayın ve kendi Firebase proje değerlerinizi girin
+# 2. (Opsiyonel) Firebase Auth/Firestore için .env oluşturun
+# Not: .env olmadan da Express Katalog API + yerel demo oturum/sepet akışları sorunsuz çalışır.
 cp .env.example .env
 
 # 3. Express API (3001) + Nuxt (3000) uygulamasını birlikte başlatın

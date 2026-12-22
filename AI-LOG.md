@@ -88,3 +88,12 @@ Bu günlük, dönem projesi kapsamında yapay zekâ aracı ile yürütülen geli
   - `SiteFooter.vue`, `pages/iletisim.vue`, `AuthFormCard.vue`, `stores/auth.ts` ve `server-api/data/community.json` içindeki `0850 255 10 01`, `destek@petlebi.com`, `7290599225`, `Alaşarköy Mah.` ve şirket ünvanı demo değerlerle (`0850 000 00 00`, `destek@petlebi.example.com`, örnek adres/vergi no) değiştirildi.
   - `server-api/data/facets.json` içindeki 56 kirli HTML (`<a href=...>`, `<div`) parçası temizlendi.
 - **Değerlendirme ve Düzeltme:** Metin taraması, `npm run typecheck`, `npm run build` ve `npm run generate` çalıştırılarak doğrulandı.
+
+## Kayıt 17 — 5 Evcil Hayvan Kategorisi Görsel/Ürün Tamamlama, Marka Normalizasyonu ve Canlı Sunucu Doğrulaması
+- **İstem / Görev:** Kedi, Köpek, Akvaryum, Kuş ve Kemirgen kategorilerindeki tüm alt kategorilerin ve Mega Menü görsellerinin gerçek ürün/kategori fotoğraflarıyla ayrıştırılması, marka verisinin tutarlılaştırılması ve sıfırdan kurulumda `.env` olmadan dahi eksiksiz çalışır durumun doğrulanması.
+- **Üretilen Çıktı:**
+  - Canlı hedef kategori ve Mega Menü incelemeleri sonucunda `Kuş` (20 alt kategori), `Akvaryum` (69 alt kategori) ve `Kedi` (85 alt kategori) verileri `server-api/data/products.json` (`1.805` ürün, `1.792` benzersiz gerçek ürün görseli) ve `server-api/data/facets.json` (`364` alt kategori kaydı, 5 hayvan ağacında `0` eksik alt kategori) içerisine işlendi; `categories.json` ve `utils/navAndFooter.ts` `374` kategori görseliyle güncellendi.
+  - `server-api/dataStore.ts` içerisine `kusCategories` ve `akvaryumCategories` birleştirildi ve `relatedTiles` görselleri dolduruldu; `pages/[categorySlug].vue` üst şeridindeki ilgili kategori haplarına `28×28` görseller ve `brandSlug` filtresi bağlandı.
+  - `server-api/data/brands.json` normalize edilerek `56` fiyat/alias kaynaklı hatalı marka kaydı düzeltildi ve toplam `174` marka (`0` eksik marka) senkronize edildi.
+  - `README.md` güncel sayısal metrikler ve opsiyonel `.env` kurulum açıklamasıyla güncellendi; `package.json` `api` betiği `tsx watch` biçimine alındı.
+- **Değerlendirme ve Düzeltme:** `npm run typecheck`, `npm run build`, `npm run generate`, statik Atomic/TypeScript/matematik denetimi ve canlı Express API (`3001`) + Nuxt SSR (`3000`) uç nokta/sayfa yanıt testleri sıfır hatayla doğrulandı.
