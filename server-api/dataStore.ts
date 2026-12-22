@@ -83,6 +83,8 @@ interface RawFacetsJson {
   kopekCategories: Record<string, LiveCategoryRecord>
   kemirgenCategories: Record<string, LiveCategoryRecord>
   kediCategories: Record<string, LiveCategoryRecord>
+  kusCategories?: Record<string, LiveCategoryRecord>
+  akvaryumCategories?: Record<string, LiveCategoryRecord>
 }
 
 interface RawBrandsJson {
@@ -175,7 +177,9 @@ class PetlebiDataStore {
     this.liveCategoriesMap = {
       ...this.facetsJson.kopekCategories,
       ...this.facetsJson.kemirgenCategories,
-      ...this.facetsJson.kediCategories
+      ...this.facetsJson.kediCategories,
+      ...(this.facetsJson.kusCategories || {}),
+      ...(this.facetsJson.akvaryumCategories || {})
     }
   }
 
@@ -467,12 +471,18 @@ class PetlebiDataStore {
       ? liveCat.tree
       : this.buildSidebarTree(slug)
 
-    const relatedTiles: RelatedCategoryTile[] =
+    const rawRelatedTiles: RelatedCategoryTile[] =
       slug === 'cok-satanlar'
         ? this.categoriesJson.bestsellersTopCategories
         : liveCat
         ? liveCat.relCards || []
         : facets?.relatedCards || this.buildRelatedTiles(slug)
+
+    const mmImages = this.categoriesJson.megaMenuItemImages || {}
+    const relatedTiles: RelatedCategoryTile[] = rawRelatedTiles.map((tile) => ({
+      ...tile,
+      image: tile.image || mmImages[tile.to.replace(/^\//, '').split('?')[0]] || ''
+    }))
 
     const brandStrip = liveCat ? liveCat.brandStrip || [] : facets?.brandStrip || []
 

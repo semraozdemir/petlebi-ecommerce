@@ -11,7 +11,7 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "typecheck": "nuxt typecheck",
-    "api": "tsx server-api/index.ts",
+    "api": "tsx watch server-api/index.ts",
     "dev:all": "concurrently \"npm run api\" \"npm run dev\""
   },
   "dependencies": {

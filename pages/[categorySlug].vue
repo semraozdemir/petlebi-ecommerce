@@ -12,6 +12,7 @@ import CategoryBottomInfo from '~/components/organisms/CategoryBottomInfo.vue';
 import MobileFilterDrawer from '~/components/organisms/MobileFilterDrawer.vue';
 import { useUiStore } from '~/stores/ui';
 import { SORT_OPTIONS } from '~/utils/catalogConstants';
+import { getMegaItemImage } from '~/utils/navAndFooter';
 
 definePageMeta({
   layout: 'listing',
@@ -180,11 +181,15 @@ function clearFilters(): void {
   page.value = 1;
 }
 
-function toggleBrandStrip(brandName: string): void {
-  const exists = filters.brands.includes(brandName);
+function resolvePillImage(pill: { to: string; title: string; image?: string }): string {
+  return pill.image || getMegaItemImage(pill.to.replace(/^\//, '').split('?')[0], pill.title);
+}
+
+function toggleBrandStrip(brandSlug: string): void {
+  const exists = filters.brands.includes(brandSlug);
   filters.brands = exists
-    ? filters.brands.filter((b) => b !== brandName)
-    : [...filters.brands, brandName];
+    ? filters.brands.filter((b) => b !== brandSlug)
+    : [...filters.brands, brandSlug];
   page.value = 1;
 }
 </script>
@@ -216,6 +221,13 @@ function toggleBrandStrip(brandName: string): void {
             class="ptlb-rel-pill"
             :class="{ 'is-active': pill.to === `/${categorySlug}` }"
           >
+            <img
+              v-if="resolvePillImage(pill)"
+              :src="resolvePillImage(pill)"
+              :alt="pill.title"
+              class="ptlb-rel-pill__img"
+              referrerpolicy="no-referrer"
+            />
             <span>{{ pill.title }}</span>
           </NuxtLink>
         </div>
@@ -265,8 +277,8 @@ function toggleBrandStrip(brandName: string): void {
             :key="b.slug"
             type="button"
             class="ptlb-brand-chip"
-            :class="{ 'is-active': filters.brands.includes(b.name) }"
-            @click="toggleBrandStrip(b.name)"
+            :class="{ 'is-active': filters.brands.includes(b.slug) }"
+            @click="toggleBrandStrip(b.slug)"
           >
             <img v-if="b.logo" :src="b.logo" :alt="b.name" class="ptlb-brand-chip-img" />
             <span v-else>{{ b.name }}</span>
@@ -347,13 +359,22 @@ function toggleBrandStrip(brandName: string): void {
   border: 1px solid var(--color-border);
   background: var(--color-white);
   border-radius: 20px;
-  padding: 6px 14px;
+  padding: 5px 12px 5px 6px;
   font-size: 12.5px;
   color: var(--color-text);
   text-decoration: none;
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 7px;
+}
+
+.ptlb-rel-pill__img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  border-radius: 4px;
+  mix-blend-mode: multiply;
+  flex-shrink: 0;
 }
 
 .ptlb-rel-pill.is-active,
