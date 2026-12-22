@@ -96,4 +96,5 @@ Bu günlük, dönem projesi kapsamında yapay zekâ aracı ile yürütülen geli
   - `server-api/dataStore.ts` içerisine `kusCategories` ve `akvaryumCategories` birleştirildi ve `relatedTiles` görselleri dolduruldu; `pages/[categorySlug].vue` üst şeridindeki ilgili kategori haplarına `28×28` görseller ve `brandSlug` filtresi bağlandı.
   - `server-api/data/brands.json` normalize edilerek `56` fiyat/alias kaynaklı hatalı marka kaydı düzeltildi ve toplam `174` marka (`0` eksik marka) senkronize edildi.
   - `README.md` güncel sayısal metrikler ve opsiyonel `.env` kurulum açıklamasıyla güncellendi; `package.json` `api` betiği `tsx watch` biçimine alındı.
+  - `nuxt.config.ts` içerisine `build:before` kancası eklenerek Vite 7 ön-ısınma (`warmup`) aşamasında Nitro henüz derlenmeden önce `.nuxt/manifest/meta/dev.json` dosyasının hazır bulunması sağlandı (`#app-manifest` Pre-transform yarış durumu kalıcı olarak giderildi).
 - **Değerlendirme ve Düzeltme:** `npm run typecheck`, `npm run build`, `npm run generate`, statik Atomic/TypeScript/matematik denetimi ve canlı Express API (`3001`) + Nuxt SSR (`3000`) uç nokta/sayfa yanıt testleri sıfır hatayla doğrulandı.

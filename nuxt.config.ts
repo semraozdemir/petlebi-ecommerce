@@ -1,8 +1,30 @@
+import { existsSync } from 'node:fs'
+import { mkdir, writeFile } from 'node:fs/promises'
+import { join } from 'node:path'
+import { useNuxt } from 'nuxt/kit'
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-03-01',
   devtools: { enabled: false },
 
   modules: ['@pinia/nuxt'],
+
+  hooks: {
+    'build:before': async () => {
+      const nuxt = useNuxt()
+      const appCfg = nuxt.options.runtimeConfig.app as { buildId?: string } | undefined
+      const buildId = String(appCfg?.buildId || nuxt.options.buildId || 'dev')
+      const metaDir = join(nuxt.options.buildDir, 'manifest', 'meta')
+      await mkdir(metaDir, { recursive: true })
+      const now = Date.now()
+      for (const id of new Set([buildId, 'dev'])) {
+        const target = join(metaDir, `${id}.json`)
+        if (!existsSync(target)) {
+          await writeFile(target, JSON.stringify({ id, timestamp: now, prerendered: [] }), 'utf8')
+        }
+      }
+    }
+  },
 
   typescript: {
     strict: true,
