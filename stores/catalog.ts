@@ -55,10 +55,30 @@ export const useCatalogStore = defineStore('catalog', () => {
     }
   }
 
-  async function fetchAllProducts(limit = 100): Promise<Product[]> {
+  async function fetchAllProducts(limit = 5000): Promise<Product[]> {
     try {
       const res = await $fetch<ApiResponse<Product[]>>(`${getApiBase()}/products`, {
         query: { limit }
+      })
+      if (res.ok && Array.isArray(res.data)) {
+        mergeProducts(res.data)
+      }
+      return products.value
+    } catch {
+      return products.value
+    }
+  }
+
+  async function fetchProductsByIds(ids: number[]): Promise<Product[]> {
+    const existingIds = new Set(products.value.map((p) => p.id))
+    const missingIds = Array.from(new Set(ids.filter((id) => Number.isFinite(id) && id > 0 && !existingIds.has(id))))
+    if (!missingIds.length) return products.value
+    try {
+      const res = await $fetch<ApiResponse<Product[]>>(`${getApiBase()}/products`, {
+        query: {
+          ids: missingIds.join(','),
+          limit: missingIds.length
+        }
       })
       if (res.ok && Array.isArray(res.data)) {
         mergeProducts(res.data)
@@ -103,6 +123,7 @@ export const useCatalogStore = defineStore('catalog', () => {
     fetchCategoriesIndex,
     fetchHomeData,
     fetchAllProducts,
+    fetchProductsByIds,
     fetchBrands,
     mergeProducts
   }

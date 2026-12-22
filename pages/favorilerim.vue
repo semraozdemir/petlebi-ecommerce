@@ -1,9 +1,10 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
 import ProductCardGrid from '~/components/organisms/ProductCardGrid.vue';
 import BreadcrumbNav from '~/components/molecules/BreadcrumbNav.vue';
 import { useFavorites } from '~/composables/useFavorites';
 import { useCatalogStore } from '~/stores/catalog';
+import { useFavoritesStore } from '~/stores/favorites';
 
 definePageMeta({
   middleware: 'auth',
@@ -14,13 +15,28 @@ useSeoMeta({
 });
 
 const favorites = useFavorites();
+const favoritesStore = useFavoritesStore();
 const catalog = useCatalogStore();
 const loading = ref(true);
 
+async function loadFavoriteProducts(ids: number[]): Promise<void> {
+  if (!ids.length) return;
+  await catalog.fetchProductsByIds(ids);
+}
+
 onMounted(async () => {
-  await catalog.fetchAllProducts(1500);
+  favoritesStore.hydrate();
+  await loadFavoriteProducts(favorites.favoriteIds.value);
   loading.value = false;
 });
+
+watch(
+  () => favorites.favoriteIds.value,
+  (ids) => {
+    void loadFavoriteProducts(ids);
+  },
+  { deep: true },
+);
 
 const favoriteProducts = computed(() => {
   const idSet = new Set(favorites.favoriteIds.value);

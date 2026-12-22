@@ -53,6 +53,7 @@ export const useFavoritesStore = defineStore('favorites', () => {
   }
 
   function toggleFavorite(productId: number): boolean {
+    if (!hydrated.value) hydrate()
     if (favoriteIds.value.includes(productId)) {
       favoriteIds.value = favoriteIds.value.filter((id) => id !== productId)
       persist()
@@ -68,6 +69,7 @@ export const useFavoritesStore = defineStore('favorites', () => {
   }
 
   function togglePriceAlert(productId: number): boolean {
+    if (!hydrated.value) hydrate()
     if (priceAlerts.value.includes(productId)) {
       priceAlerts.value = priceAlerts.value.filter((id) => id !== productId)
       persist()

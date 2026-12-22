@@ -135,6 +135,7 @@ function normalizeTr(str = ''): string {
 
 export interface ProductQueryParams {
   category?: string
+  ids?: number[]
   brands?: string[]
   colors?: string[]
   sizes?: string[]
@@ -293,7 +294,7 @@ class PetlebiDataStore {
   }
 
   public paginate<T>(list: T[], page = 1, limit = 31): { items: T[]; meta: PaginationMeta } {
-    const safeLimit = Math.max(1, Math.min(100, limit))
+    const safeLimit = Math.max(1, Math.min(5000, limit))
     const total = list.length
     const totalPages = Math.max(1, Math.ceil(total / safeLimit))
     const safePage = Math.max(1, Math.min(totalPages, page))
@@ -311,6 +312,10 @@ class PetlebiDataStore {
 
   public getProductsQuery(params: ProductQueryParams): { products: Product[]; pagination: PaginationMeta } {
     let base = this.productsJson.products
+    if (params.ids?.length) {
+      const idSet = new Set(params.ids)
+      base = base.filter((p) => idSet.has(p.id))
+    }
     if (params.category) {
       const slug = this.normalizeCategorySlug(params.category)
       const liveCat = this.liveCategoriesMap[slug]

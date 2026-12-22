@@ -35,8 +35,11 @@ function parseNumberParam(val: unknown): number | undefined {
 }
 
 function parseQueryParams(query: Request['query']): ProductQueryParams {
+  const rawIds = parseArrayParam(query.ids)
+  const ids = rawIds?.map((v) => Number(v)).filter((n) => Number.isFinite(n) && n > 0)
   return {
     category: typeof query.category === 'string' ? query.category : undefined,
+    ids: ids && ids.length ? ids : undefined,
     brands: parseArrayParam(query.brands ?? query.marka),
     colors: parseArrayParam(query.colors),
     sizes: parseArrayParam(query.sizes),
