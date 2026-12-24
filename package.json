@@ -11,6 +11,7 @@
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "typecheck": "nuxt typecheck",
+    "test": "vitest run",
     "api": "tsx watch server-api/index.ts",
     "dev:all": "concurrently \"npm run api\" \"npm run dev\""
   },
@@ -32,6 +33,7 @@
     "concurrently": "^9.1.2",
     "tsx": "^4.19.2",
     "typescript": "^5.7.2",
+    "vitest": "^5.1.2",
     "vue-tsc": "^2.2.0"
   }
 }
