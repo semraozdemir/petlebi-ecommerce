@@ -94,13 +94,17 @@ function copyCode(code: string): void {
     </div>
 
     <template v-else>
-      <div class="ptlb-camp-grid">
+      <div v-if="visibleCampaigns.length" class="ptlb-camp-grid">
         <CampaignCard
           v-for="camp in visibleCampaigns"
           :key="camp.id"
           :campaign="camp"
           @copy-code="copyCode"
         />
+      </div>
+      <div v-else class="ptlb-camp-err">
+        <p>Bu kategoride aktif kampanya bulunamadı.</p>
+        <AppButton variant="outline" @click="activeTab = 'tumu'">Tüm Kampanyaları Gör</AppButton>
       </div>
 
       <section v-if="data?.installmentBanks?.length" class="ptlb-inst-sec">

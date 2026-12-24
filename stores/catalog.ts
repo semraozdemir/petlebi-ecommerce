@@ -11,6 +11,7 @@ export const useCatalogStore = defineStore('catalog', () => {
   const categoriesIndex = ref<CategoriesIndexPayload | null>(null)
   const loading = ref<boolean>(false)
   const error = ref<string | null>(null)
+  const productsByIdsError = ref<string | null>(null)
 
   function getApiBase(): string {
     return String(useRuntimeConfig().public.apiBase || 'http://localhost:3001/api')
@@ -72,6 +73,7 @@ export const useCatalogStore = defineStore('catalog', () => {
   async function fetchProductsByIds(ids: number[]): Promise<Product[]> {
     const existingIds = new Set(products.value.map((p) => p.id))
     const missingIds = Array.from(new Set(ids.filter((id) => Number.isFinite(id) && id > 0 && !existingIds.has(id))))
+    productsByIdsError.value = null
     if (!missingIds.length) return products.value
     try {
       const res = await $fetch<ApiResponse<Product[]>>(`${getApiBase()}/products`, {
@@ -84,7 +86,8 @@ export const useCatalogStore = defineStore('catalog', () => {
         mergeProducts(res.data)
       }
       return products.value
-    } catch {
+    } catch (err) {
+      productsByIdsError.value = err instanceof Error ? err.message : 'Ürün bilgileri alınamadı.'
       return products.value
     }
   }
@@ -120,6 +123,7 @@ export const useCatalogStore = defineStore('catalog', () => {
     categoriesIndex,
     loading,
     error,
+    productsByIdsError,
     fetchCategoriesIndex,
     fetchHomeData,
     fetchAllProducts,

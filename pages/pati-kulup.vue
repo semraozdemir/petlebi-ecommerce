@@ -71,10 +71,12 @@ useSeoMeta({
 
     <div v-else-if="activeTab === 'blog'" class="ptlb-blog-grid">
       <BlogCard v-for="post in data.blogPosts" :key="post.id" :post="post" />
+      <div v-if="!data.blogPosts.length" class="ptlb-club-box">Henüz blog yazısı bulunmuyor.</div>
     </div>
 
     <div v-else-if="activeTab === 'qa'" class="ptlb-qa-grid">
       <QaCard v-for="qa in data.qaItems" :key="qa.id" :item="qa" />
+      <div v-if="!data.qaItems.length" class="ptlb-club-box">Henüz soru-cevap kaydı bulunmuyor.</div>
     </div>
 
     <div v-else class="ptlb-breeds-grid">
@@ -84,6 +86,7 @@ useSeoMeta({
         <p><strong>Özellikler:</strong> {{ b.traits }}</p>
         <p><strong>Beslenme Notu:</strong> {{ b.dietNote }}</p>
       </div>
+      <div v-if="!data.breedsGuide.length" class="ptlb-club-box">Irk rehberi kaydı bulunmuyor.</div>
     </div>
   </div>
 </template>
