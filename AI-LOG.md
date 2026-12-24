@@ -49,7 +49,7 @@ Bu günlük, dönem projesi kapsamında yapay zekâ aracı ile yürütülen geli
 
 ## Kayıt 10 — Templates / Nuxt Layouts (`layouts/`) ve Sayfaların Oluşturulması (`pages/`)
 - **İstem / Görev:** Veri çekmeden arındırılmış 5 layout (`default`, `auth`, `checkout`, `account`, `listing`) ve gereksinim belgesindeki tüm alışveriş, satın alma, kimlik, hesap, bilgilendirme ve hata sayfalarının oluşturulması.
-- **Üretilen Çıktı:** 5 Nuxt layout, SSR/CSR/SSG ayrımlı 29 sayfa rotası ve kök `error.vue`.
+- **Üretilen Çıktı:** 5 Nuxt layout, SSR/CSR/SSG ayrımlı 29 sayfa rotası (sonraki adımlarda yönlendirme ve hesap sayfalarıyla 33 sayfaya genişletildi) ve kök `error.vue`.
 - **Değerlendirme ve Düzeltme:** `odeme.vue` sayfasında `definePageMeta({ layout: false })` + `<NuxtLayout name="checkout">` kullanılarak çift layout sarmalama hatası önlendi.
 
 ## Kayıt 11 — Tür Uyumu ve Derleme Hatalarının Giderilmesi
@@ -98,3 +98,12 @@ Bu günlük, dönem projesi kapsamında yapay zekâ aracı ile yürütülen geli
   - `README.md` güncel sayısal metrikler ve opsiyonel `.env` kurulum açıklamasıyla güncellendi; `package.json` `api` betiği `tsx watch` biçimine alındı.
   - `nuxt.config.ts` içerisine `build:before` kancası eklenerek Vite 7 ön-ısınma (`warmup`) aşamasında Nitro henüz derlenmeden önce `.nuxt/manifest/meta/dev.json` dosyasının hazır bulunması sağlandı (`#app-manifest` Pre-transform yarış durumu kalıcı olarak giderildi).
 - **Değerlendirme ve Düzeltme:** `npm run typecheck`, `npm run build`, `npm run generate`, statik Atomic/TypeScript/matematik denetimi ve canlı Express API (`3001`) + Nuxt SSR (`3000`) uç nokta/sayfa yanıt testleri sıfır hatayla doğrulandı.
+
+## Kayıt 18 — Gereksinim Denetimi, Ölü Bileşen Bağlantısı, Hata/Boş Durumlar ve Vitest Birim Testleri
+- **İstem / Görev:** Tüm projenin gereksinim belgesi ve öğretim üyesinin görsel açıklamasıyla tam uyumluluğunun denetlenmesi; tespit edilen küçük tutarsızlıkların giderilmesi ve bonus birim testlerinin eklenmesi.
+- **Üretilen Çıktı:**
+  - `components/molecules/CategoryTile.vue` (`variant: 'featured' | 'slider' | 'compact'`) genişletilerek `components/organisms/QuickCategoryGrid.vue` içine bağlandı; 19 molekülün tamamı aktif kullanılır hale getirildi.
+  - `stores/catalog.ts` (`productsByIdsError`) ile `pages/favorilerim.vue` ve `pages/hesabim/favorilerim.vue` sayfalarına API hata + `Tekrar Dene` ekranı; `pages/kampanyalar.vue` ve `pages/pati-kulup.vue` sayfalarına boş durum görünümleri eklendi.
+  - `vitest.config.ts` ile `tests/formatters.test.ts`, `tests/formValidation.test.ts` ve `tests/cartStore.test.ts` (3 dosya / 8 birim testi) oluşturularak `npm test` betiği eklendi.
+  - `RAPOR.md`, `AI-LOG.md` ve `README.md` güncel sayısal metriklerle (`1.805` ürün, `174` marka, `33` sayfa, `19` molekül) senkronize edildi.
+- **Değerlendirme ve Düzeltme:** `npm test` (Windows sürücü harfi uyumu doğrulandı), `npm run typecheck`, `npm run build` ve `npm run generate` sıfır hatayla çalıştırıldı.

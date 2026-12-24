@@ -12,6 +12,7 @@ Bu proje, **Petlebi.com** evcil hayvan ürünleri e-ticaret platformunu referans
 - **Durum ve Mantık:** **6** Pinia store · **8** composable · **4** route middleware
 - **Backend / Katalog API:** Yerel Express API (`server-api/`, port `3001`, **15 GET uç noktası**, `1805` ürün, `374` kategori görseli / `364` tam alt kategori kaydı, `174` marka)
 - **Kimlik & Veritabanı:** Firebase Authentication & Cloud Firestore (**6 koleksiyon** + `firestore.rules`)
+- **Birim Testleri (Bonus):** Vitest (**3 test dosyası / 8 test**: `tests/formatters.test.ts`, `tests/formValidation.test.ts`, `tests/cartStore.test.ts`)
 
 ## 3. Kurulum ve Çalıştırma
 ```bash
@@ -29,8 +30,9 @@ npm run dev:all
 npm run api       # http://localhost:3001/api/health
 npm run dev       # http://localhost:3000
 
-# Tip kontrolü, üretim derlemesi ve statik HTML üretimi:
+# Tip kontrolü, birim testleri (Vitest), üretim derlemesi ve statik HTML üretimi:
 npm run typecheck
+npm test
 npm run build
 npm run generate
 ```
